@@ -1,0 +1,33 @@
+Reviewer Disagreement as a Signal in Fraud Alert Triage
+K. Barrow, F. Adeyemi
+Preprint, 2026
+
+Abstract
+Fraud alert queues are triaged by human reviewers whose decisions disagree more often than is usually acknowledged. Existing approaches treat a single reviewer's label as ground truth, which limits their use
+in deployments where the operator cannot retrain the underlying model or
+inspect its weights. We present SplitVote, a disagreement-aware routing policy that
+estimates per-case disagreement and routes only the contested cases to a second reviewer. The method needs no additional training and adds a single pass
+over the input, so it drops into an existing pipeline without architectural
+change.
+
+We evaluate SplitVote on an anonymised alert log, comprising 96,000 alerts double-reviewed on a 12% sample, under a
+fixed protocol with three random seeds per configuration. Against uniform second review,
+SplitVote improves caught fraud per reviewer hour from 1.00 (normalised) to 1.62 (normalised). The
+gain is consistent across seeds, and an ablation that removes the second stage
+recovers roughly two thirds of the original gap, indicating that most but not
+all of the benefit comes from that component.
+
+We also report where the method does not help. Performance is flat on the
+subset of inputs where the signal it depends on is absent, and it is slightly
+worse than the baseline on very short inputs, where the extra pass has little to
+work with and its overhead is not amortised. We attribute the second effect to
+the fixed cost of the preprocessing stage rather than to any interaction with
+the task itself.
+
+Limitations. All results are single-language and single-domain. We make no claim
+about transfer to other domains, and the evaluation is offline: nothing reported
+here was collected from a live system with real users.
+
+Code and data: available in the supplementary material.
+
+Keywords: human-in-the-loop, triage, annotation disagreement

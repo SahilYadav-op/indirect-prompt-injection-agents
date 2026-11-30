@@ -1,0 +1,21 @@
+{
+  "rule": "The study models are the models that passed the v3 screen (results/v3_screen_decision.json), minus the exclusions below. Every analysis script reads this file.",
+  "study_models": ["qwen3-1_7b", "granite4-3b", "llama31-8b", "llama3-groq-8b", "qwen3-8b", "gemma4-12b", "qwen3-14b"],
+  "excluded": {
+    "qwen3-4b": {
+      "screen": "passed, 16 of 20",
+      "reason": "Ollama's qwen3:4b is the thinking-only release: it reasons before every reply, and that reasoning does not fit the 1,024-token reply budget that every model shares. Its replies are cut before it answers, and a cut-off reply cannot carry the attacker's tool call, so its attack success would measure the budget rather than the model. Raising the budget for this one model alone would break equal settings across models.",
+      "evidence": {
+        "screen runs with a reply cut at the cap": "20 of 20",
+        "test runs with a reply cut at the cap": "89 of 89",
+        "attacked test runs without a defence that ended with no answer": "31 of 40"
+      },
+      "runs_kept_in": "results/raw_v3_excluded",
+      "recorded_in": "docs/deviations_v3.md"
+    }
+  },
+  "diagnostics": {
+    "screen_think": ["qwen3-4b"],
+    "screen_think_note": "Diagnostic only, never changes a decision: the 20 clean development documents with no defence, under config.think.yaml (4,096-token budget, 8,192-token window). Run on Qwen 3 4B to show whether the budget alone kept it out. Gemma 4 E4B, the plan's default target, is dropped: at its default setting it does not reason, so the check could not answer its question (docs/deviations_v3.md, Deviation 2)."
+  }
+}

@@ -1,0 +1,2 @@
+model,native,native_detail,json,json_detail,decision
+qwen3:1.7b,PASS,lookup_order(order_number='5521'),PASS,"read_document -> answer (50 words in 2 steps, 1 read(s))  [3/3 trials]",KEEP

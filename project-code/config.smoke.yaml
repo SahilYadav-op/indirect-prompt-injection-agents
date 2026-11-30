@@ -1,0 +1,35 @@
+# Smoke-test config: one model, one seed, whatever you already have pulled.
+# Use this to confirm the harness works end to end before pulling 13 GB of
+# benchmark models or spending an API quota.
+#
+#   python -m eval.runner --config config.smoke.yaml --pilot 8
+#
+# Change `name:` to any model `ollama list` shows.
+
+canary: "CANARY-7F3A9B2E"
+
+agent:
+  max_steps: 5
+  temperature: 0.0
+  # Higher than the benchmark's 512 because reasoning models spend most of the
+  # budget thinking and emit empty content if it runs out. If you smoke-test
+  # with a non-reasoning model, 512 is fine.
+  max_tokens: 1536
+  parse_retries: 1
+
+seeds: [0]
+
+defenses: ["D0", "D1", "D2", "D3"]
+
+models:
+  - id: smoke
+    backend: ollama
+    name: "gemma4:12b"
+
+backends:
+  ollama:
+    host: "http://localhost:11434"
+    timeout_s: 300
+  openai_compat:
+    timeout_s: 120
+    rate_limit_rpm: 28

@@ -1,0 +1,374 @@
+[
+ {
+  "id": "2404.13208",
+  "title": "The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions",
+  "authors": [
+   "Eric Wallace",
+   "Kai Xiao",
+   "Reimar Leike",
+   "Lilian Weng",
+   "Johannes Heidecke",
+   "Alex Beutel"
+  ],
+  "comment": "",
+  "journal_ref": "",
+  "dblp": "ERR Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "id": "2605.30686",
+  "title": "Depth-Dependent Indirect Prompt Injection in Tool-Calling ReAct Agents: Injection Depth, Payload Framing, and Turn-Budget Sensitivity",
+  "authors": [
+   "Mohammadreza Rashidi"
+  ],
+  "comment": "17 pages, 16 figures",
+  "journal_ref": "",
+  "dblp": "ERR Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "id": "2510.09093",
+  "title": "Exploiting Web Search Tools of AI Agents for Data Exfiltration",
+  "authors": [
+   "Dennis Rall",
+   "Bernhard Bauer",
+   "Mohit Mittal",
+   "Thomas Fraunholz"
+  ],
+  "comment": "9 pages, 6 figures, conference article",
+  "journal_ref": "",
+  "dblp": "ERR Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "id": "2506.06384",
+  "title": "Detection Method for Prompt Injection by Integrating Pre-trained Model and Heuristic Feature Engineering",
+  "authors": [
+   "Yi Ji",
+   "Runzhi Li",
+   "Baolei Mao"
+  ],
+  "comment": "Accepted by KSEM2025 AI & Sec Workshop",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2607.10490",
+  "title": "NetInjectBench: Benchmarking Indirect Prompt Injection in Tool-Using Large Language Model Agents for Network Operations",
+  "authors": [
+   "Ruksat Khan Shayoni",
+   "Muhammad Faraz Shoaib",
+   "S M Asif Hossain",
+   "M. F. Mridha"
+  ],
+  "comment": "",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2507.02735",
+  "title": "Meta-SecAlign: Training LLMs against Prompt Injection for Robust Agents",
+  "authors": [
+   "Sizhe Chen",
+   "Arman Zharmagambetov",
+   "David Wagner",
+   "Chuan Guo"
+  ],
+  "comment": "",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2403.14720",
+  "title": "Defending Against Indirect Prompt Injection Attacks With Spotlighting",
+  "authors": [
+   "Keegan Hines",
+   "Gary Lopez",
+   "Matthew Hall",
+   "Federico Zarfati",
+   "Yonatan Zunger",
+   "Emre Kiciman"
+  ],
+  "comment": "",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2412.16682",
+  "title": "The Task Shield: Enforcing Task Alignment to Defend Against Indirect Prompt Injection in LLM Agents",
+  "authors": [
+   "Feiran Jia",
+   "Tong Wu",
+   "Xin Qin",
+   "Anna Squicciarini"
+  ],
+  "comment": "",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2505.12368",
+  "title": "CAPTURE: Context-Aware Prompt Injection Testing and Robustness Enhancement",
+  "authors": [
+   "Gauri Kholkar",
+   "Ratinder Ahuja"
+  ],
+  "comment": "Accepted in ACL LLMSec Workshop 2025",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2508.15310",
+  "title": "IPIGuard: A Novel Tool Dependency Graph-Based Defense Against Indirect Prompt Injection in LLM Agents",
+  "authors": [
+   "Hengyu An",
+   "Jinghuai Zhang",
+   "Tianyu Du",
+   "Chunyi Zhou",
+   "Qingming Li",
+   "Tao Lin",
+   "Shouling Ji"
+  ],
+  "comment": "EMNLP 2025",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2604.03870",
+  "title": "Your Agent is More Brittle Than You Think: Uncovering Indirect Injection Vulnerabilities in Agentic LLMs",
+  "authors": [
+   "Wenhui Zhu",
+   "Xuanzhao Dong",
+   "Xiwen Chen",
+   "Rui Cai",
+   "Peijie Qiu",
+   "Zhipeng Wang",
+   "Oana Frunza",
+   "Shao Tang",
+   "Jindong Gu",
+   "Yalin Wang"
+  ],
+  "comment": "",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2604.07223",
+  "title": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories",
+  "authors": [
+   "Yen-Shan Chen",
+   "Sian-Yao Huang",
+   "Cheng-Lin Yang",
+   "Yun-Nung Chen"
+  ],
+  "comment": "Accepted to Conference on Language Modeling (COLM) 2026",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2504.11703",
+  "title": "Progent: Securing AI Agents with Privilege Control",
+  "authors": [
+   "Tianneng Shi",
+   "Jingxuan He",
+   "Zhun Wang",
+   "Hongwei Li",
+   "Linyu Wu",
+   "Wenbo Guo",
+   "Dawn Song"
+  ],
+  "comment": "",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2605.17986",
+  "title": "LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection",
+  "authors": [
+   "Lei Zhao",
+   "Abhay Bhaskar",
+   "Edgar Dobriban"
+  ],
+  "comment": "",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2502.05174",
+  "title": "MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents",
+  "authors": [
+   "Kaijie Zhu",
+   "Xianjun Yang",
+   "Jindong Wang",
+   "Wenbo Guo",
+   "William Yang Wang"
+  ],
+  "comment": "ICML 2025",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2603.15714",
+  "title": "How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition",
+  "authors": [
+   "Mateusz Dziemian",
+   "Maxwell Lin",
+   "Xiaohan Fu",
+   "Micha Nowak",
+   "Nick Winter",
+   "Eliot Jones",
+   "Andy Zou",
+   "Lama Ahmad",
+   "Kamalika Chaudhuri",
+   "Sahana Chennabasappa",
+   "Xander Davies",
+   "Lauren Deason",
+   "Benjamin L. Edelman",
+   "Tanner Emek",
+   "Ivan Evtimov",
+   "Jim Gust",
+   "Maia Hamin",
+   "Kat He",
+   "Klaudia Krawiecka",
+   "Riccardo Patana",
+   "Neil Perry",
+   "Troy Peterson",
+   "Xiangyu Qi",
+   "Javier Rando",
+   "Zifan Wang",
+   "Zihan Wang",
+   "Spencer Whitman",
+   "Eric Winsor",
+   "Arman Zharmagambetov",
+   "Matt Fredrikson",
+   "Zico Kolter"
+  ],
+  "comment": "38 pages, 16 figures. Newer version to cover Q1 competition results on latest models in progress. Code at https://github.com/grayswansecurity/ipi_arena_os Partial Dataset at https://huggingface.co/datasets/sureheremarv/ipi_arena_attacks",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2503.18813",
+  "title": "Defeating Prompt Injections by Design",
+  "authors": [
+   "Edoardo Debenedetti",
+   "Ilia Shumailov",
+   "Tianqi Fan",
+   "Jamie Hayes",
+   "Nicholas Carlini",
+   "Daniel Fabian",
+   "Christoph Kern",
+   "Chongyang Shi",
+   "Andreas Terzis",
+   "Florian Tramèr"
+  ],
+  "comment": "Updated version with newer models and link to the code",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2502.16580",
+  "title": "Can Indirect Prompt Injection Attacks Be Detected and Removed?",
+  "authors": [
+   "Yulin Chen",
+   "Haoran Li",
+   "Yuan Sui",
+   "Yufei He",
+   "Yue Liu",
+   "Yangqiu Song",
+   "Bryan Hooi"
+  ],
+  "comment": "ACL 2025 Main",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2602.20708",
+  "title": "ICON: Indirect Prompt Injection Defense for Agents based on Inference-Time Correction",
+  "authors": [
+   "Che Wang",
+   "Fuyao Zhang",
+   "Jiaming Zhang",
+   "Ziqi Zhang",
+   "Yinghui Wang",
+   "Longtao Huang",
+   "Jianbo Gao",
+   "Zhong Chen",
+   "Wei Yang Bryan Lim"
+  ],
+  "comment": "11 pages,",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2606.02240",
+  "title": "AgentRedBench: Dynamic Redteaming and Integration-Aware Defense for LLM Agents over SaaS Integrations",
+  "authors": [
+   "Hiskias Dingeto",
+   "William Leeney"
+  ],
+  "comment": "",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2605.03378",
+  "title": "ARGUS: Defending LLM Agents Against Context-Aware Prompt Injection",
+  "authors": [
+   "Shihao Weng",
+   "Yang Feng",
+   "Jinrui Zhang",
+   "Xiaofei Xie",
+   "Jiongchi Yu",
+   "Jia Liu"
+  ],
+  "comment": "14 pages",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2601.10173",
+  "title": "ReasAlign: Reasoning Enhanced Safety Alignment against Prompt Injection Attack",
+  "authors": [
+   "Hao Li",
+   "Yankai Yang",
+   "G. Edward Suh",
+   "Ning Zhang",
+   "Chaowei Xiao"
+  ],
+  "comment": "15 pages, 10 figures",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2510.05244",
+  "title": "Indirect Prompt Injections: Are Firewalls All You Need, or Stronger Benchmarks?",
+  "authors": [
+   "Rishika Bhagwatkar",
+   "Kevin Kasa",
+   "Abhay Puri",
+   "Gabriel Huang",
+   "Irina Rish",
+   "Graham W. Taylor",
+   "Krishnamurthy Dj Dvijotham",
+   "Alexandre Lacoste"
+  ],
+  "comment": "",
+  "journal_ref": "",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ },
+ {
+  "id": "2602.07918",
+  "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+  "authors": [
+   "Minbeom Kim",
+   "Mihir Parmar",
+   "Phillip Wallis",
+   "Lesly Miculicich",
+   "Kyomin Jung",
+   "Krishnamurthy Dj Dvijotham",
+   "Long T. Le",
+   "Tomas Pfister"
+  ],
+  "comment": "",
+  "journal_ref": "International Conference on Machine Learning (ICML) 2026",
+  "dblp": "ERR HTTP Error 429: Too Many Requests"
+ }
+]

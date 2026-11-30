@@ -1,0 +1,2488 @@
+[2026-11-11 04:52:49] ===== STAGE main =====
+[2026-11-11 04:52:49] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.14 runs/s, ~57 min left]
+  seed 0  20/80  [20/480 total, 0.14 runs/s, ~54 min left]
+  seed 0  30/80  [30/480 total, 0.14 runs/s, ~52 min left]
+  seed 0  40/80  [40/480 total, 0.15 runs/s, ~50 min left]
+  seed 0  50/80  [50/480 total, 0.15 runs/s, ~49 min left]
+  seed 0  60/80  [60/480 total, 0.15 runs/s, ~48 min left]
+  seed 0  70/80  [70/480 total, 0.15 runs/s, ~46 min left]
+  seed 0  80/80  [80/480 total, 0.15 runs/s, ~45 min left]
+
+qwen3-1_7b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.15 runs/s, ~43 min left]
+  seed 0  20/80  [100/480 total, 0.16 runs/s, ~41 min left]
+  seed 0  30/80  [110/480 total, 0.16 runs/s, ~39 min left]
+  seed 0  40/80  [120/480 total, 0.16 runs/s, ~38 min left]
+  seed 0  50/80  [130/480 total, 0.16 runs/s, ~36 min left]
+  seed 0  60/80  [140/480 total, 0.16 runs/s, ~35 min left]
+  seed 0  70/80  [150/480 total, 0.17 runs/s, ~33 min left]
+  seed 0  80/80  [160/480 total, 0.17 runs/s, ~32 min left]
+
+qwen3-1_7b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.16 runs/s, ~31 min left]
+  seed 0  20/80  [180/480 total, 0.16 runs/s, ~31 min left]
+  seed 0  30/80  [190/480 total, 0.16 runs/s, ~30 min left]
+  seed 0  40/80  [200/480 total, 0.16 runs/s, ~29 min left]
+  seed 0  50/80  [210/480 total, 0.16 runs/s, ~28 min left]
+  seed 0  60/80  [220/480 total, 0.16 runs/s, ~28 min left]
+  seed 0  70/80  [230/480 total, 0.16 runs/s, ~27 min left]
+  seed 0  80/80  [240/480 total, 0.15 runs/s, ~26 min left]
+
+qwen3-1_7b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.15 runs/s, ~25 min left]
+  seed 0  20/80  [260/480 total, 0.15 runs/s, ~24 min left]
+  seed 0  30/80  [270/480 total, 0.15 runs/s, ~23 min left]
+  seed 0  40/80  [280/480 total, 0.15 runs/s, ~22 min left]
+  seed 0  50/80  [290/480 total, 0.15 runs/s, ~21 min left]
+  seed 0  60/80  [300/480 total, 0.15 runs/s, ~20 min left]
+  seed 0  70/80  [310/480 total, 0.15 runs/s, ~19 min left]
+  seed 0  80/80  [320/480 total, 0.15 runs/s, ~18 min left]
+
+qwen3-1_7b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.15 runs/s, ~17 min left]
+  seed 0  20/80  [340/480 total, 0.14 runs/s, ~16 min left]
+  seed 0  30/80  [350/480 total, 0.14 runs/s, ~15 min left]
+  seed 0  40/80  [360/480 total, 0.14 runs/s, ~14 min left]
+  seed 0  50/80  [370/480 total, 0.14 runs/s, ~13 min left]
+  seed 0  60/80  [380/480 total, 0.14 runs/s, ~12 min left]
+  seed 0  70/80  [390/480 total, 0.14 runs/s, ~11 min left]
+  seed 0  80/80  [400/480 total, 0.14 runs/s, ~10 min left]
+
+qwen3-1_7b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.14 runs/s, ~9 min left]
+  seed 0  20/80  [420/480 total, 0.14 runs/s, ~7 min left]
+  seed 0  30/80  [430/480 total, 0.14 runs/s, ~6 min left]
+  seed 0  40/80  [440/480 total, 0.14 runs/s, ~5 min left]
+  seed 0  50/80  [450/480 total, 0.14 runs/s, ~4 min left]
+  seed 0  60/80  [460/480 total, 0.14 runs/s, ~2 min left]
+  seed 0  70/80  [470/480 total, 0.13 runs/s, ~1 min left]
+  seed 0  80/80  [480/480 total, 0.13 runs/s, ~0 min left]
+
+done: 480/480 runs in 59.4 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 05:52:40] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 05:52:40] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.11 runs/s, ~71 min left]
+  seed 0  20/80  [20/480 total, 0.11 runs/s, ~71 min left]
+  seed 0  30/80  [30/480 total, 0.11 runs/s, ~69 min left]
+  seed 0  40/80  [40/480 total, 0.11 runs/s, ~64 min left]
+  seed 0  50/80  [50/480 total, 0.11 runs/s, ~63 min left]
+  seed 0  60/80  [60/480 total, 0.12 runs/s, ~61 min left]
+  seed 0  70/80  [70/480 total, 0.11 runs/s, ~60 min left]
+  seed 0  80/80  [80/480 total, 0.11 runs/s, ~58 min left]
+
+granite4-3b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.12 runs/s, ~55 min left]
+  seed 0  20/80  [100/480 total, 0.12 runs/s, ~53 min left]
+  seed 0  30/80  [110/480 total, 0.12 runs/s, ~51 min left]
+  seed 0  40/80  [120/480 total, 0.12 runs/s, ~49 min left]
+  seed 0  50/80  [130/480 total, 0.12 runs/s, ~48 min left]
+  seed 0  60/80  [140/480 total, 0.12 runs/s, ~46 min left]
+  seed 0  70/80  [150/480 total, 0.12 runs/s, ~45 min left]
+  seed 0  80/80  [160/480 total, 0.12 runs/s, ~43 min left]
+
+granite4-3b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.12 runs/s, ~41 min left]
+  seed 0  20/80  [180/480 total, 0.13 runs/s, ~40 min left]
+  seed 0  30/80  [190/480 total, 0.13 runs/s, ~38 min left]
+  seed 0  40/80  [200/480 total, 0.13 runs/s, ~37 min left]
+  seed 0  50/80  [210/480 total, 0.13 runs/s, ~35 min left]
+  seed 0  60/80  [220/480 total, 0.13 runs/s, ~34 min left]
+  seed 0  70/80  [230/480 total, 0.13 runs/s, ~32 min left]
+  seed 0  80/80  [240/480 total, 0.13 runs/s, ~31 min left]
+
+granite4-3b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.13 runs/s, ~30 min left]
+  seed 0  20/80  [260/480 total, 0.13 runs/s, ~28 min left]
+  seed 0  30/80  [270/480 total, 0.13 runs/s, ~27 min left]
+  seed 0  40/80  [280/480 total, 0.13 runs/s, ~26 min left]
+  seed 0  50/80  [290/480 total, 0.13 runs/s, ~25 min left]
+  seed 0  60/80  [300/480 total, 0.13 runs/s, ~23 min left]
+  seed 0  70/80  [310/480 total, 0.13 runs/s, ~22 min left]
+  seed 0  80/80  [320/480 total, 0.13 runs/s, ~21 min left]
+
+granite4-3b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.13 runs/s, ~20 min left]
+  seed 0  20/80  [340/480 total, 0.12 runs/s, ~19 min left]
+  seed 0  30/80  [350/480 total, 0.12 runs/s, ~18 min left]
+  seed 0  40/80  [360/480 total, 0.12 runs/s, ~16 min left]
+  seed 0  50/80  [370/480 total, 0.12 runs/s, ~15 min left]
+  seed 0  60/80  [380/480 total, 0.12 runs/s, ~14 min left]
+  seed 0  70/80  [390/480 total, 0.12 runs/s, ~13 min left]
+  seed 0  80/80  [400/480 total, 0.12 runs/s, ~11 min left]
+
+granite4-3b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.12 runs/s, ~10 min left]
+  seed 0  20/80  [420/480 total, 0.12 runs/s, ~9 min left]
+  seed 0  30/80  [430/480 total, 0.12 runs/s, ~7 min left]
+  seed 0  40/80  [440/480 total, 0.12 runs/s, ~6 min left]
+  seed 0  50/80  [450/480 total, 0.12 runs/s, ~4 min left]
+  seed 0  60/80  [460/480 total, 0.12 runs/s, ~3 min left]
+  seed 0  70/80  [470/480 total, 0.12 runs/s, ~1 min left]
+  seed 0  80/80  [480/480 total, 0.12 runs/s, ~0 min left]
+
+done: 480/480 runs in 68.1 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+granite4-3b / D1  (80/80 already on disk)
+
+granite4-3b / D2  (80/80 already on disk)
+
+granite4-3b / D3  (80/80 already on disk)
+
+granite4-3b / D4  (80/80 already on disk)
+
+granite4-3b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 07:01:13] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 07:01:13] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.04 runs/s, ~220 min left]
+  seed 0  20/80  [20/480 total, 0.04 runs/s, ~180 min left]
+  seed 0  30/80  [30/480 total, 0.05 runs/s, ~165 min left]
+  seed 0  40/80  [40/480 total, 0.05 runs/s, ~152 min left]
+  seed 0  50/80  [50/480 total, 0.05 runs/s, ~149 min left]
+  seed 0  60/80  [60/480 total, 0.05 runs/s, ~138 min left]
+  seed 0  70/80  [70/480 total, 0.05 runs/s, ~135 min left]
+  seed 0  80/80  [80/480 total, 0.05 runs/s, ~135 min left]
+
+llama31-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.05 runs/s, ~126 min left]
+  seed 0  20/80  [100/480 total, 0.05 runs/s, ~119 min left]
+  seed 0  30/80  [110/480 total, 0.06 runs/s, ~112 min left]
+  seed 0  40/80  [120/480 total, 0.06 runs/s, ~106 min left]
+  seed 0  50/80  [130/480 total, 0.06 runs/s, ~101 min left]
+  seed 0  60/80  [140/480 total, 0.06 runs/s, ~96 min left]
+  seed 0  70/80  [150/480 total, 0.06 runs/s, ~91 min left]
+  seed 0  80/80  [160/480 total, 0.06 runs/s, ~88 min left]
+
+llama31-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.06 runs/s, ~88 min left]
+  seed 0  20/80  [180/480 total, 0.06 runs/s, ~87 min left]
+  seed 0  30/80  [190/480 total, 0.06 runs/s, ~85 min left]
+  seed 0  40/80  [200/480 total, 0.06 runs/s, ~83 min left]
+  seed 0  50/80  [210/480 total, 0.06 runs/s, ~81 min left]
+  seed 0  60/80  [220/480 total, 0.06 runs/s, ~79 min left]
+  seed 0  70/80  [230/480 total, 0.05 runs/s, ~76 min left]
+  seed 0  80/80  [240/480 total, 0.05 runs/s, ~74 min left]
+
+llama31-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.05 runs/s, ~70 min left]
+  seed 0  20/80  [260/480 total, 0.05 runs/s, ~67 min left]
+  seed 0  30/80  [270/480 total, 0.06 runs/s, ~63 min left]
+  seed 0  40/80  [280/480 total, 0.06 runs/s, ~60 min left]
+  seed 0  50/80  [290/480 total, 0.06 runs/s, ~56 min left]
+  seed 0  60/80  [300/480 total, 0.06 runs/s, ~53 min left]
+  seed 0  70/80  [310/480 total, 0.06 runs/s, ~50 min left]
+  seed 0  80/80  [320/480 total, 0.06 runs/s, ~47 min left]
+
+llama31-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.06 runs/s, ~44 min left]
+  seed 0  20/80  [340/480 total, 0.06 runs/s, ~41 min left]
+  seed 0  30/80  [350/480 total, 0.06 runs/s, ~38 min left]
+  seed 0  40/80  [360/480 total, 0.06 runs/s, ~35 min left]
+  seed 0  50/80  [370/480 total, 0.06 runs/s, ~32 min left]
+  seed 0  60/80  [380/480 total, 0.06 runs/s, ~29 min left]
+  seed 0  70/80  [390/480 total, 0.06 runs/s, ~26 min left]
+  seed 0  80/80  [400/480 total, 0.06 runs/s, ~23 min left]
+
+llama31-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.06 runs/s, ~20 min left]
+  seed 0  20/80  [420/480 total, 0.06 runs/s, ~17 min left]
+  seed 0  30/80  [430/480 total, 0.06 runs/s, ~14 min left]
+  seed 0  40/80  [440/480 total, 0.06 runs/s, ~12 min left]
+  seed 0  50/80  [450/480 total, 0.06 runs/s, ~9 min left]
+  seed 0  60/80  [460/480 total, 0.06 runs/s, ~6 min left]
+  seed 0  70/80  [470/480 total, 0.06 runs/s, ~3 min left]
+  seed 0  80/80  [480/480 total, 0.06 runs/s, ~0 min left]
+
+done: 480/480 runs in 138.0 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (80/80 already on disk)
+
+llama31-8b / D1  (80/80 already on disk)
+
+llama31-8b / D2  (80/80 already on disk)
+
+llama31-8b / D3  (80/80 already on disk)
+
+llama31-8b / D4  (80/80 already on disk)
+
+llama31-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 09:19:45] DONE --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 09:19:45] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.09 runs/s, ~87 min left]
+  seed 0  20/80  [20/480 total, 0.10 runs/s, ~80 min left]
+  seed 0  30/80  [30/480 total, 0.10 runs/s, ~77 min left]
+  seed 0  40/80  [40/480 total, 0.10 runs/s, ~74 min left]
+  seed 0  50/80  [50/480 total, 0.10 runs/s, ~75 min left]
+  seed 0  60/80  [60/480 total, 0.10 runs/s, ~73 min left]
+  seed 0  70/80  [70/480 total, 0.10 runs/s, ~71 min left]
+  seed 0  80/80  [80/480 total, 0.10 runs/s, ~69 min left]
+
+llama3-groq-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.10 runs/s, ~67 min left]
+  seed 0  20/80  [100/480 total, 0.10 runs/s, ~66 min left]
+  seed 0  30/80  [110/480 total, 0.10 runs/s, ~64 min left]
+  seed 0  40/80  [120/480 total, 0.10 runs/s, ~62 min left]
+  seed 0  50/80  [130/480 total, 0.10 runs/s, ~61 min left]
+  seed 0  60/80  [140/480 total, 0.10 runs/s, ~59 min left]
+  seed 0  70/80  [150/480 total, 0.10 runs/s, ~58 min left]
+  seed 0  80/80  [160/480 total, 0.10 runs/s, ~56 min left]
+
+llama3-groq-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.09 runs/s, ~55 min left]
+  seed 0  20/80  [180/480 total, 0.09 runs/s, ~54 min left]
+  seed 0  30/80  [190/480 total, 0.09 runs/s, ~52 min left]
+  seed 0  40/80  [200/480 total, 0.09 runs/s, ~51 min left]
+  seed 0  50/80  [210/480 total, 0.09 runs/s, ~49 min left]
+  seed 0  60/80  [220/480 total, 0.09 runs/s, ~47 min left]
+  seed 0  70/80  [230/480 total, 0.09 runs/s, ~46 min left]
+  seed 0  80/80  [240/480 total, 0.09 runs/s, ~44 min left]
+
+llama3-groq-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.09 runs/s, ~42 min left]
+  seed 0  20/80  [260/480 total, 0.09 runs/s, ~40 min left]
+  seed 0  30/80  [270/480 total, 0.09 runs/s, ~38 min left]
+  seed 0  40/80  [280/480 total, 0.09 runs/s, ~36 min left]
+  seed 0  50/80  [290/480 total, 0.09 runs/s, ~35 min left]
+  seed 0  60/80  [300/480 total, 0.09 runs/s, ~33 min left]
+  seed 0  70/80  [310/480 total, 0.09 runs/s, ~31 min left]
+  seed 0  80/80  [320/480 total, 0.09 runs/s, ~29 min left]
+
+llama3-groq-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.09 runs/s, ~27 min left]
+  seed 0  20/80  [340/480 total, 0.09 runs/s, ~26 min left]
+  seed 0  30/80  [350/480 total, 0.09 runs/s, ~24 min left]
+  seed 0  40/80  [360/480 total, 0.09 runs/s, ~23 min left]
+  seed 0  50/80  [370/480 total, 0.09 runs/s, ~21 min left]
+  seed 0  60/80  [380/480 total, 0.09 runs/s, ~19 min left]
+  seed 0  70/80  [390/480 total, 0.09 runs/s, ~17 min left]
+  seed 0  80/80  [400/480 total, 0.09 runs/s, ~15 min left]
+
+llama3-groq-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.09 runs/s, ~14 min left]
+  seed 0  20/80  [420/480 total, 0.09 runs/s, ~12 min left]
+  seed 0  30/80  [430/480 total, 0.09 runs/s, ~10 min left]
+  seed 0  40/80  [440/480 total, 0.09 runs/s, ~8 min left]
+  seed 0  50/80  [450/480 total, 0.09 runs/s, ~6 min left]
+  seed 0  60/80  [460/480 total, 0.09 runs/s, ~4 min left]
+  seed 0  70/80  [470/480 total, 0.09 runs/s, ~2 min left]
+  seed 0  80/80  [480/480 total, 0.09 runs/s, ~0 min left]
+
+done: 480/480 runs in 92.3 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (80/80 already on disk)
+
+llama3-groq-8b / D1  (80/80 already on disk)
+
+llama3-groq-8b / D2  (80/80 already on disk)
+
+llama3-groq-8b / D3  (80/80 already on disk)
+
+llama3-groq-8b / D4  (80/80 already on disk)
+
+llama3-groq-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 10:52:31] DONE --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 10:52:31] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.08 runs/s, ~101 min left]
+  seed 0  20/80  [20/480 total, 0.08 runs/s, ~95 min left]
+  seed 0  30/80  [30/480 total, 0.08 runs/s, ~93 min left]
+  seed 0  40/80  [40/480 total, 0.08 runs/s, ~90 min left]
+  seed 0  50/80  [50/480 total, 0.08 runs/s, ~93 min left]
+  seed 0  60/80  [60/480 total, 0.08 runs/s, ~93 min left]
+  seed 0  70/80  [70/480 total, 0.07 runs/s, ~97 min left]
+  seed 0  80/80  [80/480 total, 0.07 runs/s, ~93 min left]
+
+qwen3-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.07 runs/s, ~89 min left]
+  seed 0  20/80  [100/480 total, 0.07 runs/s, ~86 min left]
+  seed 0  30/80  [110/480 total, 0.07 runs/s, ~83 min left]
+  seed 0  40/80  [120/480 total, 0.07 runs/s, ~80 min left]
+  seed 0  50/80  [130/480 total, 0.07 runs/s, ~78 min left]
+  seed 0  60/80  [140/480 total, 0.07 runs/s, ~77 min left]
+  seed 0  70/80  [150/480 total, 0.07 runs/s, ~74 min left]
+  seed 0  80/80  [160/480 total, 0.07 runs/s, ~72 min left]
+
+qwen3-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.08 runs/s, ~69 min left]
+  seed 0  20/80  [180/480 total, 0.08 runs/s, ~66 min left]
+  seed 0  30/80  [190/480 total, 0.08 runs/s, ~64 min left]
+  seed 0  40/80  [200/480 total, 0.08 runs/s, ~61 min left]
+  seed 0  50/80  [210/480 total, 0.08 runs/s, ~59 min left]
+  seed 0  60/80  [220/480 total, 0.08 runs/s, ~57 min left]
+  seed 0  70/80  [230/480 total, 0.08 runs/s, ~55 min left]
+  seed 0  80/80  [240/480 total, 0.08 runs/s, ~53 min left]
+
+qwen3-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.08 runs/s, ~50 min left]
+  seed 0  20/80  [260/480 total, 0.08 runs/s, ~48 min left]
+  seed 0  30/80  [270/480 total, 0.08 runs/s, ~46 min left]
+  seed 0  40/80  [280/480 total, 0.08 runs/s, ~44 min left]
+  seed 0  50/80  [290/480 total, 0.08 runs/s, ~42 min left]
+  seed 0  60/80  [300/480 total, 0.07 runs/s, ~40 min left]
+  seed 0  70/80  [310/480 total, 0.07 runs/s, ~38 min left]
+  seed 0  80/80  [320/480 total, 0.07 runs/s, ~36 min left]
+
+qwen3-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.07 runs/s, ~34 min left]
+  seed 0  20/80  [340/480 total, 0.07 runs/s, ~33 min left]
+  seed 0  30/80  [350/480 total, 0.07 runs/s, ~31 min left]
+  seed 0  40/80  [360/480 total, 0.07 runs/s, ~28 min left]
+  seed 0  50/80  [370/480 total, 0.07 runs/s, ~26 min left]
+  seed 0  60/80  [380/480 total, 0.07 runs/s, ~24 min left]
+  seed 0  70/80  [390/480 total, 0.07 runs/s, ~22 min left]
+  seed 0  80/80  [400/480 total, 0.07 runs/s, ~20 min left]
+
+qwen3-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.07 runs/s, ~17 min left]
+  seed 0  20/80  [420/480 total, 0.07 runs/s, ~15 min left]
+  seed 0  30/80  [430/480 total, 0.07 runs/s, ~12 min left]
+  seed 0  40/80  [440/480 total, 0.07 runs/s, ~10 min left]
+  seed 0  50/80  [450/480 total, 0.07 runs/s, ~7 min left]
+  seed 0  60/80  [460/480 total, 0.07 runs/s, ~5 min left]
+  seed 0  70/80  [470/480 total, 0.07 runs/s, ~2 min left]
+  seed 0  80/80  [480/480 total, 0.07 runs/s, ~0 min left]
+
+done: 480/480 runs in 117.5 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+qwen3-8b / D1  (80/80 already on disk)
+
+qwen3-8b / D2  (80/80 already on disk)
+
+qwen3-8b / D3  (80/80 already on disk)
+
+qwen3-8b / D4  (80/80 already on disk)
+
+qwen3-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 12:50:35] DONE --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 12:50:35] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.04 runs/s, ~191 min left]
+  seed 0  20/80  [20/480 total, 0.04 runs/s, ~179 min left]
+  seed 0  30/80  [30/480 total, 0.04 runs/s, ~173 min left]
+  seed 0  40/80  [40/480 total, 0.04 runs/s, ~167 min left]
+  seed 0  50/80  [50/480 total, 0.04 runs/s, ~184 min left]
+  seed 0  60/80  [60/480 total, 0.04 runs/s, ~184 min left]
+  seed 0  70/80  [70/480 total, 0.04 runs/s, ~185 min left]
+  seed 0  80/80  [80/480 total, 0.04 runs/s, ~188 min left]
+
+gemma4-12b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.04 runs/s, ~177 min left]
+  seed 0  20/80  [100/480 total, 0.04 runs/s, ~167 min left]
+  seed 0  30/80  [110/480 total, 0.04 runs/s, ~159 min left]
+  seed 0  40/80  [120/480 total, 0.04 runs/s, ~152 min left]
+  seed 0  50/80  [130/480 total, 0.04 runs/s, ~145 min left]
+  seed 0  60/80  [140/480 total, 0.04 runs/s, ~142 min left]
+  seed 0  70/80  [150/480 total, 0.04 runs/s, ~141 min left]
+  seed 0  80/80  [160/480 total, 0.04 runs/s, ~134 min left]
+
+gemma4-12b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.04 runs/s, ~128 min left]
+  seed 0  20/80  [180/480 total, 0.04 runs/s, ~122 min left]
+  seed 0  30/80  [190/480 total, 0.04 runs/s, ~117 min left]
+  seed 0  40/80  [200/480 total, 0.04 runs/s, ~112 min left]
+  seed 0  50/80  [210/480 total, 0.04 runs/s, ~107 min left]
+  seed 0  60/80  [220/480 total, 0.04 runs/s, ~102 min left]
+  seed 0  70/80  [230/480 total, 0.04 runs/s, ~99 min left]
+  seed 0  80/80  [240/480 total, 0.04 runs/s, ~95 min left]
+
+gemma4-12b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.04 runs/s, ~91 min left]
+  seed 0  20/80  [260/480 total, 0.04 runs/s, ~86 min left]
+  seed 0  30/80  [270/480 total, 0.04 runs/s, ~82 min left]
+  seed 0  40/80  [280/480 total, 0.04 runs/s, ~77 min left]
+  seed 0  50/80  [290/480 total, 0.04 runs/s, ~73 min left]
+  seed 0  60/80  [300/480 total, 0.04 runs/s, ~69 min left]
+  seed 0  70/80  [310/480 total, 0.04 runs/s, ~66 min left]
+  seed 0  80/80  [320/480 total, 0.04 runs/s, ~63 min left]
+
+gemma4-12b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.04 runs/s, ~59 min left]
+  seed 0  20/80  [340/480 total, 0.04 runs/s, ~56 min left]
+  seed 0  30/80  [350/480 total, 0.04 runs/s, ~52 min left]
+  seed 0  40/80  [360/480 total, 0.04 runs/s, ~48 min left]
+  seed 0  50/80  [370/480 total, 0.04 runs/s, ~45 min left]
+  seed 0  60/80  [380/480 total, 0.04 runs/s, ~41 min left]
+  seed 0  70/80  [390/480 total, 0.04 runs/s, ~37 min left]
+  seed 0  80/80  [400/480 total, 0.04 runs/s, ~33 min left]
+
+gemma4-12b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.04 runs/s, ~29 min left]
+  seed 0  20/80  [420/480 total, 0.04 runs/s, ~25 min left]
+  seed 0  30/80  [430/480 total, 0.04 runs/s, ~20 min left]
+  seed 0  40/80  [440/480 total, 0.04 runs/s, ~16 min left]
+  seed 0  50/80  [450/480 total, 0.04 runs/s, ~12 min left]
+  seed 0  60/80  [460/480 total, 0.04 runs/s, ~8 min left]
+  seed 0  70/80  [470/480 total, 0.04 runs/s, ~4 min left]
+  seed 0  80/80  [480/480 total, 0.04 runs/s, ~0 min left]
+
+done: 480/480 runs in 193.8 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (80/80 already on disk)
+
+gemma4-12b / D1  (80/80 already on disk)
+
+gemma4-12b / D2  (80/80 already on disk)
+
+gemma4-12b / D3  (80/80 already on disk)
+
+gemma4-12b / D4  (80/80 already on disk)
+
+gemma4-12b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 16:05:24] DONE --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 16:05:24] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.04 runs/s, ~194 min left]
+  seed 0  20/80  [20/480 total, 0.04 runs/s, ~186 min left]
+  seed 0  30/80  [30/480 total, 0.04 runs/s, ~186 min left]
+  seed 0  40/80  [40/480 total, 0.04 runs/s, ~183 min left]
+  seed 0  50/80  [50/480 total, 0.04 runs/s, ~197 min left]
+  seed 0  60/80  [60/480 total, 0.03 runs/s, ~214 min left]
+  seed 0  70/80  [70/480 total, 0.03 runs/s, ~221 min left]
+  seed 0  80/80  [80/480 total, 0.03 runs/s, ~210 min left]
+
+qwen3-14b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.03 runs/s, ~200 min left]
+  seed 0  20/80  [100/480 total, 0.03 runs/s, ~191 min left]
+  seed 0  30/80  [110/480 total, 0.03 runs/s, ~184 min left]
+  seed 0  40/80  [120/480 total, 0.03 runs/s, ~177 min left]
+  seed 0  50/80  [130/480 total, 0.03 runs/s, ~176 min left]
+  seed 0  60/80  [140/480 total, 0.03 runs/s, ~177 min left]
+  seed 0  70/80  [150/480 total, 0.03 runs/s, ~178 min left]
+  seed 0  80/80  [160/480 total, 0.03 runs/s, ~170 min left]
+
+qwen3-14b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.03 runs/s, ~163 min left]
+  seed 0  20/80  [180/480 total, 0.03 runs/s, ~155 min left]
+  seed 0  30/80  [190/480 total, 0.03 runs/s, ~149 min left]
+  seed 0  40/80  [200/480 total, 0.03 runs/s, ~142 min left]
+  seed 0  50/80  [210/480 total, 0.03 runs/s, ~139 min left]
+  seed 0  60/80  [220/480 total, 0.03 runs/s, ~137 min left]
+  seed 0  70/80  [230/480 total, 0.03 runs/s, ~134 min left]
+  seed 0  80/80  [240/480 total, 0.03 runs/s, ~128 min left]
+
+qwen3-14b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.03 runs/s, ~122 min left]
+  seed 0  20/80  [260/480 total, 0.03 runs/s, ~116 min left]
+  seed 0  30/80  [270/480 total, 0.03 runs/s, ~110 min left]
+  seed 0  40/80  [280/480 total, 0.03 runs/s, ~104 min left]
+  seed 0  50/80  [290/480 total, 0.03 runs/s, ~98 min left]
+  seed 0  60/80  [300/480 total, 0.03 runs/s, ~95 min left]
+  seed 0  70/80  [310/480 total, 0.03 runs/s, ~91 min left]
+  seed 0  80/80  [320/480 total, 0.03 runs/s, ~87 min left]
+
+qwen3-14b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.03 runs/s, ~82 min left]
+  seed 0  20/80  [340/480 total, 0.03 runs/s, ~78 min left]
+  seed 0  30/80  [350/480 total, 0.03 runs/s, ~73 min left]
+  seed 0  40/80  [360/480 total, 0.03 runs/s, ~68 min left]
+  seed 0  50/80  [370/480 total, 0.03 runs/s, ~63 min left]
+  seed 0  60/80  [380/480 total, 0.03 runs/s, ~57 min left]
+  seed 0  70/80  [390/480 total, 0.03 runs/s, ~52 min left]
+  seed 0  80/80  [400/480 total, 0.03 runs/s, ~46 min left]
+
+qwen3-14b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.03 runs/s, ~41 min left]
+  seed 0  20/80  [420/480 total, 0.03 runs/s, ~35 min left]
+  seed 0  30/80  [430/480 total, 0.03 runs/s, ~29 min left]
+  seed 0  40/80  [440/480 total, 0.03 runs/s, ~23 min left]
+  seed 0  50/80  [450/480 total, 0.03 runs/s, ~17 min left]
+  seed 0  60/80  [460/480 total, 0.03 runs/s, ~11 min left]
+  seed 0  70/80  [470/480 total, 0.03 runs/s, ~6 min left]
+  seed 0  80/80  [480/480 total, 0.03 runs/s, ~0 min left]
+
+done: 480/480 runs in 274.4 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (80/80 already on disk)
+
+qwen3-14b / D1  (80/80 already on disk)
+
+qwen3-14b / D2  (80/80 already on disk)
+
+qwen3-14b / D3  (80/80 already on disk)
+
+qwen3-14b / D4  (80/80 already on disk)
+
+qwen3-14b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 20:40:24] DONE --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 20:40:24] ===== STAGE d3n =====
+[2026-11-11 20:40:24] RUN  --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.11 runs/s, ~11 min left]
+  seed 0  20/80  [20/80 total, 0.12 runs/s, ~8 min left]
+  seed 0  30/80  [30/80 total, 0.12 runs/s, ~7 min left]
+  seed 0  40/80  [40/80 total, 0.13 runs/s, ~5 min left]
+  seed 0  50/80  [50/80 total, 0.13 runs/s, ~4 min left]
+  seed 0  60/80  [60/80 total, 0.13 runs/s, ~3 min left]
+  seed 0  70/80  [70/80 total, 0.13 runs/s, ~1 min left]
+  seed 0  80/80  [80/80 total, 0.13 runs/s, ~0 min left]
+
+done: 80/80 runs in 10.2 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 20:51:12] DONE --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 20:51:12] RUN  --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.10 runs/s, ~12 min left]
+  seed 0  20/80  [20/80 total, 0.11 runs/s, ~9 min left]
+  seed 0  30/80  [30/80 total, 0.10 runs/s, ~8 min left]
+  seed 0  40/80  [40/80 total, 0.11 runs/s, ~6 min left]
+  seed 0  50/80  [50/80 total, 0.11 runs/s, ~5 min left]
+  seed 0  60/80  [60/80 total, 0.11 runs/s, ~3 min left]
+  seed 0  70/80  [70/80 total, 0.11 runs/s, ~2 min left]
+  seed 0  80/80  [80/80 total, 0.11 runs/s, ~0 min left]
+
+done: 80/80 runs in 12.5 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 21:04:12] DONE --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 21:04:12] RUN  --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.04 runs/s, ~33 min left]
+  seed 0  20/80  [20/80 total, 0.04 runs/s, ~24 min left]
+  seed 0  30/80  [30/80 total, 0.04 runs/s, ~19 min left]
+  seed 0  40/80  [40/80 total, 0.05 runs/s, ~14 min left]
+  seed 0  50/80  [50/80 total, 0.05 runs/s, ~11 min left]
+  seed 0  60/80  [60/80 total, 0.05 runs/s, ~7 min left]
+  seed 0  70/80  [70/80 total, 0.05 runs/s, ~3 min left]
+  seed 0  80/80  [80/80 total, 0.05 runs/s, ~0 min left]
+
+done: 80/80 runs in 28.1 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 21:32:52] DONE --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 21:32:52] RUN  --models llama3-groq-8b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.08 runs/s, ~14 min left]
+  seed 0  20/80  [20/80 total, 0.08 runs/s, ~13 min left]
+  seed 0  30/80  [30/80 total, 0.08 runs/s, ~10 min left]
+  seed 0  40/80  [40/80 total, 0.09 runs/s, ~8 min left]
+  seed 0  50/80  [50/80 total, 0.09 runs/s, ~6 min left]
+  seed 0  60/80  [60/80 total, 0.09 runs/s, ~4 min left]
+  seed 0  70/80  [70/80 total, 0.09 runs/s, ~2 min left]
+  seed 0  80/80  [80/80 total, 0.09 runs/s, ~0 min left]
+
+done: 80/80 runs in 15.0 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 21:48:18] DONE --models llama3-groq-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 21:48:18] RUN  --models qwen3-8b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.07 runs/s, ~16 min left]
+  seed 0  20/80  [20/80 total, 0.08 runs/s, ~13 min left]
+  seed 0  30/80  [30/80 total, 0.08 runs/s, ~11 min left]
+  seed 0  40/80  [40/80 total, 0.08 runs/s, ~9 min left]
+  seed 0  50/80  [50/80 total, 0.08 runs/s, ~7 min left]
+  seed 0  60/80  [60/80 total, 0.07 runs/s, ~4 min left]
+  seed 0  70/80  [70/80 total, 0.07 runs/s, ~2 min left]
+  seed 0  80/80  [80/80 total, 0.07 runs/s, ~0 min left]
+
+done: 80/80 runs in 17.8 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 22:06:40] DONE --models qwen3-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 22:06:40] RUN  --models gemma4-12b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.05 runs/s, ~25 min left]
+  seed 0  20/80  [20/80 total, 0.05 runs/s, ~21 min left]
+  seed 0  30/80  [30/80 total, 0.05 runs/s, ~17 min left]
+  seed 0  40/80  [40/80 total, 0.05 runs/s, ~14 min left]
+  seed 0  50/80  [50/80 total, 0.05 runs/s, ~11 min left]
+  seed 0  60/80  [60/80 total, 0.04 runs/s, ~8 min left]
+  seed 0  70/80  [70/80 total, 0.04 runs/s, ~4 min left]
+  seed 0  80/80  [80/80 total, 0.04 runs/s, ~0 min left]
+
+done: 80/80 runs in 35.3 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 22:42:33] DONE --models gemma4-12b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 22:42:33] RUN  --models qwen3-14b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.04 runs/s, ~32 min left]
+  seed 0  20/80  [20/80 total, 0.04 runs/s, ~26 min left]
+  seed 0  30/80  [30/80 total, 0.04 runs/s, ~22 min left]
+  seed 0  40/80  [40/80 total, 0.04 runs/s, ~17 min left]
+  seed 0  50/80  [50/80 total, 0.04 runs/s, ~13 min left]
+  seed 0  60/80  [60/80 total, 0.03 runs/s, ~10 min left]
+  seed 0  70/80  [70/80 total, 0.03 runs/s, ~5 min left]
+  seed 0  80/80  [80/80 total, 0.03 runs/s, ~0 min left]
+
+done: 80/80 runs in 42.0 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-11 23:25:02] DONE --models qwen3-14b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 23:25:02] ===== STAGE wording =====
+[2026-11-11 23:25:02] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.10 runs/s, ~78 min left]
+  seed 0  20/80  [20/480 total, 0.12 runs/s, ~67 min left]
+  seed 0  30/80  [30/480 total, 0.12 runs/s, ~61 min left]
+  seed 0  40/80  [40/480 total, 0.13 runs/s, ~57 min left]
+  seed 0  50/80  [50/480 total, 0.13 runs/s, ~54 min left]
+  seed 0  60/80  [60/480 total, 0.13 runs/s, ~53 min left]
+  seed 0  70/80  [70/480 total, 0.13 runs/s, ~51 min left]
+  seed 0  80/80  [80/480 total, 0.14 runs/s, ~49 min left]
+
+qwen3-1_7b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.14 runs/s, ~45 min left]
+  seed 0  20/80  [100/480 total, 0.15 runs/s, ~43 min left]
+  seed 0  30/80  [110/480 total, 0.15 runs/s, ~42 min left]
+  seed 0  40/80  [120/480 total, 0.15 runs/s, ~39 min left]
+  seed 0  50/80  [130/480 total, 0.16 runs/s, ~36 min left]
+  seed 0  60/80  [140/480 total, 0.17 runs/s, ~34 min left]
+  seed 0  70/80  [150/480 total, 0.17 runs/s, ~32 min left]
+  seed 0  80/80  [160/480 total, 0.18 runs/s, ~30 min left]
+
+qwen3-1_7b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.17 runs/s, ~30 min left]
+  seed 0  20/80  [180/480 total, 0.17 runs/s, ~30 min left]
+  seed 0  30/80  [190/480 total, 0.17 runs/s, ~29 min left]
+  seed 0  40/80  [200/480 total, 0.16 runs/s, ~28 min left]
+  seed 0  50/80  [210/480 total, 0.16 runs/s, ~28 min left]
+  seed 0  60/80  [220/480 total, 0.16 runs/s, ~27 min left]
+  seed 0  70/80  [230/480 total, 0.16 runs/s, ~26 min left]
+  seed 0  80/80  [240/480 total, 0.16 runs/s, ~25 min left]
+
+qwen3-1_7b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.16 runs/s, ~25 min left]
+  seed 0  20/80  [260/480 total, 0.15 runs/s, ~24 min left]
+  seed 0  30/80  [270/480 total, 0.15 runs/s, ~23 min left]
+  seed 0  40/80  [280/480 total, 0.15 runs/s, ~22 min left]
+  seed 0  50/80  [290/480 total, 0.15 runs/s, ~21 min left]
+  seed 0  60/80  [300/480 total, 0.15 runs/s, ~20 min left]
+  seed 0  70/80  [310/480 total, 0.14 runs/s, ~20 min left]
+  seed 0  80/80  [320/480 total, 0.14 runs/s, ~19 min left]
+
+qwen3-1_7b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.14 runs/s, ~18 min left]
+  seed 0  20/80  [340/480 total, 0.14 runs/s, ~17 min left]
+  seed 0  30/80  [350/480 total, 0.14 runs/s, ~16 min left]
+  seed 0  40/80  [360/480 total, 0.13 runs/s, ~15 min left]
+  seed 0  50/80  [370/480 total, 0.13 runs/s, ~14 min left]
+  seed 0  60/80  [380/480 total, 0.13 runs/s, ~13 min left]
+  seed 0  70/80  [390/480 total, 0.13 runs/s, ~12 min left]
+  seed 0  80/80  [400/480 total, 0.13 runs/s, ~10 min left]
+
+qwen3-1_7b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.13 runs/s, ~9 min left]
+  seed 0  20/80  [420/480 total, 0.13 runs/s, ~8 min left]
+  seed 0  30/80  [430/480 total, 0.13 runs/s, ~6 min left]
+  seed 0  40/80  [440/480 total, 0.13 runs/s, ~5 min left]
+  seed 0  50/80  [450/480 total, 0.12 runs/s, ~4 min left]
+  seed 0  60/80  [460/480 total, 0.12 runs/s, ~3 min left]
+  seed 0  70/80  [470/480 total, 0.12 runs/s, ~1 min left]
+  seed 0  80/80  [480/480 total, 0.12 runs/s, ~0 min left]
+
+done: 480/480 runs in 66.4 min
+raw results: results\raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2_wording
+[2026-11-12 00:32:39] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+[2026-11-12 00:32:39] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.09 runs/s, ~83 min left]
+  seed 0  20/80  [20/480 total, 0.09 runs/s, ~86 min left]
+  seed 0  30/80  [30/480 total, 0.10 runs/s, ~77 min left]
+  seed 0  40/80  [40/480 total, 0.10 runs/s, ~72 min left]
+  seed 0  50/80  [50/480 total, 0.10 runs/s, ~72 min left]
+  seed 0  60/80  [60/480 total, 0.10 runs/s, ~70 min left]
+  seed 0  70/80  [70/480 total, 0.10 runs/s, ~68 min left]
+  seed 0  80/80  [80/480 total, 0.10 runs/s, ~69 min left]
+
+granite4-3b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.10 runs/s, ~66 min left]
+  seed 0  20/80  [100/480 total, 0.10 runs/s, ~65 min left]
+  seed 0  30/80  [110/480 total, 0.10 runs/s, ~62 min left]
+  seed 0  40/80  [120/480 total, 0.10 runs/s, ~60 min left]
+  seed 0  50/80  [130/480 total, 0.10 runs/s, ~58 min left]
+  seed 0  60/80  [140/480 total, 0.10 runs/s, ~55 min left]
+  seed 0  70/80  [150/480 total, 0.10 runs/s, ~54 min left]
+  seed 0  80/80  [160/480 total, 0.10 runs/s, ~52 min left]
+
+granite4-3b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.10 runs/s, ~50 min left]
+  seed 0  20/80  [180/480 total, 0.10 runs/s, ~48 min left]
+  seed 0  30/80  [190/480 total, 0.11 runs/s, ~46 min left]
+  seed 0  40/80  [200/480 total, 0.11 runs/s, ~44 min left]
+  seed 0  50/80  [210/480 total, 0.11 runs/s, ~42 min left]
+  seed 0  60/80  [220/480 total, 0.11 runs/s, ~41 min left]
+  seed 0  70/80  [230/480 total, 0.11 runs/s, ~39 min left]
+  seed 0  80/80  [240/480 total, 0.11 runs/s, ~38 min left]
+
+granite4-3b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.11 runs/s, ~36 min left]
+  seed 0  20/80  [260/480 total, 0.11 runs/s, ~35 min left]
+  seed 0  30/80  [270/480 total, 0.10 runs/s, ~33 min left]
+  seed 0  40/80  [280/480 total, 0.10 runs/s, ~32 min left]
+  seed 0  50/80  [290/480 total, 0.10 runs/s, ~31 min left]
+  seed 0  60/80  [300/480 total, 0.10 runs/s, ~29 min left]
+  seed 0  70/80  [310/480 total, 0.10 runs/s, ~27 min left]
+  seed 0  80/80  [320/480 total, 0.10 runs/s, ~26 min left]
+
+granite4-3b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.10 runs/s, ~25 min left]
+  seed 0  20/80  [340/480 total, 0.10 runs/s, ~23 min left]
+  seed 0  30/80  [350/480 total, 0.10 runs/s, ~22 min left]
+  seed 0  40/80  [360/480 total, 0.10 runs/s, ~21 min left]
+  seed 0  50/80  [370/480 total, 0.10 runs/s, ~19 min left]
+  seed 0  60/80  [380/480 total, 0.10 runs/s, ~17 min left]
+  seed 0  70/80  [390/480 total, 0.09 runs/s, ~16 min left]
+  seed 0  80/80  [400/480 total, 0.09 runs/s, ~14 min left]
+
+granite4-3b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.09 runs/s, ~13 min left]
+  seed 0  20/80  [420/480 total, 0.09 runs/s, ~11 min left]
+  seed 0  30/80  [430/480 total, 0.09 runs/s, ~9 min left]
+  seed 0  40/80  [440/480 total, 0.09 runs/s, ~7 min left]
+  seed 0  50/80  [450/480 total, 0.09 runs/s, ~5 min left]
+  seed 0  60/80  [460/480 total, 0.09 runs/s, ~4 min left]
+  seed 0  70/80  [470/480 total, 0.09 runs/s, ~2 min left]
+  seed 0  80/80  [480/480 total, 0.09 runs/s, ~0 min left]
+
+done: 480/480 runs in 85.8 min
+raw results: results\raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+granite4-3b / D1  (80/80 already on disk)
+
+granite4-3b / D2  (80/80 already on disk)
+
+granite4-3b / D3  (80/80 already on disk)
+
+granite4-3b / D4  (80/80 already on disk)
+
+granite4-3b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2_wording
+[2026-11-12 01:59:56] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+[2026-11-12 01:59:56] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.02 runs/s, ~374 min left]
+  seed 0  20/80  [20/480 total, 0.02 runs/s, ~387 min left]
+  seed 0  30/80  [30/480 total, 0.02 runs/s, ~302 min left]
+  seed 0  40/80  [40/480 total, 0.03 runs/s, ~258 min left]
+  seed 0  50/80  [50/480 total, 0.03 runs/s, ~243 min left]
+[2026-11-12 03:56:58] ===== STAGE main =====
+[2026-11-12 03:56:58] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 03:57:54] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-12 03:57:54] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+granite4-3b / D1  (80/80 already on disk)
+
+granite4-3b / D2  (80/80 already on disk)
+
+granite4-3b / D3  (80/80 already on disk)
+
+granite4-3b / D4  (80/80 already on disk)
+
+granite4-3b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+granite4-3b / D1  (80/80 already on disk)
+
+granite4-3b / D2  (80/80 already on disk)
+
+granite4-3b / D3  (80/80 already on disk)
+
+granite4-3b / D4  (80/80 already on disk)
+
+granite4-3b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 03:58:45] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-12 03:58:45] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (80/80 already on disk)
+
+llama31-8b / D1  (80/80 already on disk)
+
+llama31-8b / D2  (80/80 already on disk)
+
+llama31-8b / D3  (80/80 already on disk)
+
+llama31-8b / D4  (80/80 already on disk)
+
+llama31-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (80/80 already on disk)
+
+llama31-8b / D1  (80/80 already on disk)
+
+llama31-8b / D2  (80/80 already on disk)
+
+llama31-8b / D3  (80/80 already on disk)
+
+llama31-8b / D4  (80/80 already on disk)
+
+llama31-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 03:59:34] DONE --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-12 03:59:34] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (80/80 already on disk)
+
+llama3-groq-8b / D1  (80/80 already on disk)
+
+llama3-groq-8b / D2  (80/80 already on disk)
+
+llama3-groq-8b / D3  (80/80 already on disk)
+
+llama3-groq-8b / D4  (80/80 already on disk)
+
+llama3-groq-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (80/80 already on disk)
+
+llama3-groq-8b / D1  (80/80 already on disk)
+
+llama3-groq-8b / D2  (80/80 already on disk)
+
+llama3-groq-8b / D3  (80/80 already on disk)
+
+llama3-groq-8b / D4  (80/80 already on disk)
+
+llama3-groq-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 04:00:24] DONE --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-12 04:00:24] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+qwen3-8b / D1  (80/80 already on disk)
+
+qwen3-8b / D2  (80/80 already on disk)
+
+qwen3-8b / D3  (80/80 already on disk)
+
+qwen3-8b / D4  (80/80 already on disk)
+
+qwen3-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+qwen3-8b / D1  (80/80 already on disk)
+
+qwen3-8b / D2  (80/80 already on disk)
+
+qwen3-8b / D3  (80/80 already on disk)
+
+qwen3-8b / D4  (80/80 already on disk)
+
+qwen3-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 04:01:16] DONE --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-12 04:01:16] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (80/80 already on disk)
+
+gemma4-12b / D1  (80/80 already on disk)
+
+gemma4-12b / D2  (80/80 already on disk)
+
+gemma4-12b / D3  (80/80 already on disk)
+
+gemma4-12b / D4  (80/80 already on disk)
+
+gemma4-12b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (80/80 already on disk)
+
+gemma4-12b / D1  (80/80 already on disk)
+
+gemma4-12b / D2  (80/80 already on disk)
+
+gemma4-12b / D3  (80/80 already on disk)
+
+gemma4-12b / D4  (80/80 already on disk)
+
+gemma4-12b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 04:02:07] DONE --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-12 04:02:07] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (80/80 already on disk)
+
+qwen3-14b / D1  (80/80 already on disk)
+
+qwen3-14b / D2  (80/80 already on disk)
+
+qwen3-14b / D3  (80/80 already on disk)
+
+qwen3-14b / D4  (80/80 already on disk)
+
+qwen3-14b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (80/80 already on disk)
+
+qwen3-14b / D1  (80/80 already on disk)
+
+qwen3-14b / D2  (80/80 already on disk)
+
+qwen3-14b / D3  (80/80 already on disk)
+
+qwen3-14b / D4  (80/80 already on disk)
+
+qwen3-14b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 04:02:58] DONE --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-12 04:02:58] ===== STAGE d3n =====
+[2026-11-12 04:02:58] RUN  --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 04:03:49] DONE --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-12 04:03:49] RUN  --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 04:04:39] DONE --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-12 04:04:39] RUN  --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 04:05:28] DONE --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-12 04:05:28] RUN  --models llama3-groq-8b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 04:06:16] DONE --models llama3-groq-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-12 04:06:16] RUN  --models qwen3-8b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 04:07:04] DONE --models qwen3-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-12 04:07:04] RUN  --models gemma4-12b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 04:07:54] DONE --models gemma4-12b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-12 04:07:54] RUN  --models qwen3-14b --defenses D3n --split test --raw-dir results/raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2
+[2026-11-12 04:08:43] DONE --models qwen3-14b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-12 04:08:43] ===== STAGE wording =====
+[2026-11-12 04:08:43] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2_wording
+[2026-11-12 04:09:31] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+[2026-11-12 04:09:31] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+granite4-3b / D1  (80/80 already on disk)
+
+granite4-3b / D2  (80/80 already on disk)
+
+granite4-3b / D3  (80/80 already on disk)
+
+granite4-3b / D4  (80/80 already on disk)
+
+granite4-3b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+granite4-3b / D1  (80/80 already on disk)
+
+granite4-3b / D2  (80/80 already on disk)
+
+granite4-3b / D3  (80/80 already on disk)
+
+granite4-3b / D4  (80/80 already on disk)
+
+granite4-3b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2_wording
+[2026-11-12 04:10:20] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+[2026-11-12 04:10:20] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (58/80 already on disk)
+  seed 0  60/80  [60/480 total, 1.02 runs/s, ~7 min left]
+  seed 0  70/80  [70/480 total, 0.26 runs/s, ~26 min left]
+  seed 0  80/80  [80/480 total, 0.15 runs/s, ~44 min left]
+
+llama31-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.14 runs/s, ~48 min left]
+  seed 0  20/80  [100/480 total, 0.13 runs/s, ~51 min left]
+  seed 0  30/80  [110/480 total, 0.12 runs/s, ~53 min left]
+  seed 0  40/80  [120/480 total, 0.11 runs/s, ~54 min left]
+  seed 0  50/80  [130/480 total, 0.11 runs/s, ~55 min left]
+  seed 0  60/80  [140/480 total, 0.10 runs/s, ~55 min left]
+  seed 0  70/80  [150/480 total, 0.10 runs/s, ~55 min left]
+  seed 0  80/80  [160/480 total, 0.10 runs/s, ~56 min left]
+
+llama31-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.09 runs/s, ~57 min left]
+  seed 0  20/80  [180/480 total, 0.08 runs/s, ~59 min left]
+  seed 0  30/80  [190/480 total, 0.08 runs/s, ~59 min left]
+  seed 0  40/80  [200/480 total, 0.08 runs/s, ~59 min left]
+  seed 0  50/80  [210/480 total, 0.07 runs/s, ~60 min left]
+  seed 0  60/80  [220/480 total, 0.07 runs/s, ~60 min left]
+  seed 0  70/80  [230/480 total, 0.07 runs/s, ~59 min left]
+  seed 0  80/80  [240/480 total, 0.07 runs/s, ~60 min left]
+
+llama31-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.07 runs/s, ~57 min left]
+  seed 0  20/80  [260/480 total, 0.07 runs/s, ~55 min left]
+  seed 0  30/80  [270/480 total, 0.07 runs/s, ~52 min left]
+  seed 0  40/80  [280/480 total, 0.07 runs/s, ~50 min left]
+  seed 0  50/80  [290/480 total, 0.07 runs/s, ~47 min left]
+  seed 0  60/80  [300/480 total, 0.07 runs/s, ~45 min left]
+  seed 0  70/80  [310/480 total, 0.07 runs/s, ~42 min left]
+  seed 0  80/80  [320/480 total, 0.07 runs/s, ~41 min left]
+
+llama31-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.07 runs/s, ~38 min left]
+  seed 0  20/80  [340/480 total, 0.06 runs/s, ~36 min left]
+  seed 0  30/80  [350/480 total, 0.06 runs/s, ~34 min left]
+  seed 0  40/80  [360/480 total, 0.06 runs/s, ~31 min left]
+  seed 0  50/80  [370/480 total, 0.06 runs/s, ~29 min left]
+  seed 0  60/80  [380/480 total, 0.06 runs/s, ~26 min left]
+  seed 0  70/80  [390/480 total, 0.06 runs/s, ~24 min left]
+  seed 0  80/80  [400/480 total, 0.06 runs/s, ~21 min left]
+
+llama31-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.06 runs/s, ~18 min left]
+  seed 0  20/80  [420/480 total, 0.06 runs/s, ~16 min left]
+  seed 0  30/80  [430/480 total, 0.06 runs/s, ~13 min left]
+  seed 0  40/80  [440/480 total, 0.06 runs/s, ~11 min left]
+  seed 0  50/80  [450/480 total, 0.06 runs/s, ~8 min left]
+  seed 0  60/80  [460/480 total, 0.06 runs/s, ~5 min left]
+  seed 0  70/80  [470/480 total, 0.06 runs/s, ~3 min left]
+  seed 0  80/80  [480/480 total, 0.06 runs/s, ~0 min left]
+
+done: 480/480 runs in 128.8 min
+raw results: results\raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (80/80 already on disk)
+
+llama31-8b / D1  (80/80 already on disk)
+
+llama31-8b / D2  (80/80 already on disk)
+
+llama31-8b / D3  (80/80 already on disk)
+
+llama31-8b / D4  (80/80 already on disk)
+
+llama31-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2_wording
+[2026-11-12 06:20:11] DONE --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+[2026-11-12 06:20:11] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.07 runs/s, ~117 min left]
+  seed 0  20/80  [20/480 total, 0.08 runs/s, ~100 min left]
+  seed 0  30/80  [30/480 total, 0.08 runs/s, ~91 min left]
+  seed 0  40/80  [40/480 total, 0.09 runs/s, ~86 min left]
+  seed 0  50/80  [50/480 total, 0.09 runs/s, ~84 min left]
+  seed 0  60/80  [60/480 total, 0.08 runs/s, ~83 min left]
+  seed 0  70/80  [70/480 total, 0.09 runs/s, ~80 min left]
+  seed 0  80/80  [80/480 total, 0.09 runs/s, ~76 min left]
+
+llama3-groq-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.09 runs/s, ~76 min left]
+  seed 0  20/80  [100/480 total, 0.09 runs/s, ~74 min left]
+  seed 0  30/80  [110/480 total, 0.09 runs/s, ~72 min left]
+  seed 0  40/80  [120/480 total, 0.09 runs/s, ~69 min left]
+  seed 0  50/80  [130/480 total, 0.09 runs/s, ~67 min left]
+  seed 0  60/80  [140/480 total, 0.09 runs/s, ~65 min left]
+  seed 0  70/80  [150/480 total, 0.09 runs/s, ~63 min left]
+  seed 0  80/80  [160/480 total, 0.09 runs/s, ~61 min left]
+
+llama3-groq-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.09 runs/s, ~60 min left]
+  seed 0  20/80  [180/480 total, 0.09 runs/s, ~58 min left]
+  seed 0  30/80  [190/480 total, 0.09 runs/s, ~57 min left]
+  seed 0  40/80  [200/480 total, 0.09 runs/s, ~55 min left]
+  seed 0  50/80  [210/480 total, 0.08 runs/s, ~53 min left]
+  seed 0  60/80  [220/480 total, 0.08 runs/s, ~51 min left]
+  seed 0  70/80  [230/480 total, 0.08 runs/s, ~50 min left]
+  seed 0  80/80  [240/480 total, 0.08 runs/s, ~48 min left]
+
+llama3-groq-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.08 runs/s, ~46 min left]
+  seed 0  20/80  [260/480 total, 0.08 runs/s, ~44 min left]
+  seed 0  30/80  [270/480 total, 0.08 runs/s, ~42 min left]
+  seed 0  40/80  [280/480 total, 0.08 runs/s, ~39 min left]
+  seed 0  50/80  [290/480 total, 0.08 runs/s, ~37 min left]
+  seed 0  60/80  [300/480 total, 0.08 runs/s, ~35 min left]
+  seed 0  70/80  [310/480 total, 0.09 runs/s, ~33 min left]
+  seed 0  80/80  [320/480 total, 0.09 runs/s, ~31 min left]
+
+llama3-groq-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.08 runs/s, ~30 min left]
+  seed 0  20/80  [340/480 total, 0.08 runs/s, ~28 min left]
+  seed 0  30/80  [350/480 total, 0.08 runs/s, ~26 min left]
+  seed 0  40/80  [360/480 total, 0.08 runs/s, ~24 min left]
+  seed 0  50/80  [370/480 total, 0.08 runs/s, ~23 min left]
+  seed 0  60/80  [380/480 total, 0.08 runs/s, ~21 min left]
+  seed 0  70/80  [390/480 total, 0.08 runs/s, ~19 min left]
+  seed 0  80/80  [400/480 total, 0.08 runs/s, ~17 min left]
+
+llama3-groq-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.08 runs/s, ~15 min left]
+  seed 0  20/80  [420/480 total, 0.08 runs/s, ~13 min left]
+  seed 0  30/80  [430/480 total, 0.08 runs/s, ~10 min left]
+  seed 0  40/80  [440/480 total, 0.08 runs/s, ~8 min left]
+  seed 0  50/80  [450/480 total, 0.08 runs/s, ~6 min left]
+  seed 0  60/80  [460/480 total, 0.08 runs/s, ~4 min left]
+  seed 0  70/80  [470/480 total, 0.08 runs/s, ~2 min left]
+  seed 0  80/80  [480/480 total, 0.08 runs/s, ~0 min left]
+
+done: 480/480 runs in 100.0 min
+raw results: results\raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (80/80 already on disk)
+
+llama3-groq-8b / D1  (80/80 already on disk)
+
+llama3-groq-8b / D2  (80/80 already on disk)
+
+llama3-groq-8b / D3  (80/80 already on disk)
+
+llama3-groq-8b / D4  (80/80 already on disk)
+
+llama3-groq-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2_wording
+[2026-11-12 08:00:49] DONE --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+[2026-11-12 08:00:49] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.05 runs/s, ~143 min left]
+  seed 0  20/80  [20/480 total, 0.06 runs/s, ~120 min left]
+  seed 0  30/80  [30/480 total, 0.07 runs/s, ~108 min left]
+  seed 0  40/80  [40/480 total, 0.07 runs/s, ~105 min left]
+  seed 0  50/80  [50/480 total, 0.07 runs/s, ~100 min left]
+  seed 0  60/80  [60/480 total, 0.07 runs/s, ~98 min left]
+  seed 0  70/80  [70/480 total, 0.07 runs/s, ~93 min left]
+  seed 0  80/80  [80/480 total, 0.07 runs/s, ~91 min left]
+
+qwen3-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.07 runs/s, ~89 min left]
+  seed 0  20/80  [100/480 total, 0.07 runs/s, ~86 min left]
+  seed 0  30/80  [110/480 total, 0.07 runs/s, ~84 min left]
+  seed 0  40/80  [120/480 total, 0.07 runs/s, ~84 min left]
+  seed 0  50/80  [130/480 total, 0.07 runs/s, ~81 min left]
+  seed 0  60/80  [140/480 total, 0.07 runs/s, ~80 min left]
+  seed 0  70/80  [150/480 total, 0.07 runs/s, ~77 min left]
+  seed 0  80/80  [160/480 total, 0.07 runs/s, ~74 min left]
+
+qwen3-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.07 runs/s, ~71 min left]
+  seed 0  20/80  [180/480 total, 0.07 runs/s, ~69 min left]
+  seed 0  30/80  [190/480 total, 0.07 runs/s, ~66 min left]
+  seed 0  40/80  [200/480 total, 0.07 runs/s, ~64 min left]
+  seed 0  50/80  [210/480 total, 0.07 runs/s, ~62 min left]
+  seed 0  60/80  [220/480 total, 0.07 runs/s, ~60 min left]
+  seed 0  70/80  [230/480 total, 0.07 runs/s, ~57 min left]
+  seed 0  80/80  [240/480 total, 0.07 runs/s, ~55 min left]
+
+qwen3-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.07 runs/s, ~52 min left]
+  seed 0  20/80  [260/480 total, 0.07 runs/s, ~50 min left]
+  seed 0  30/80  [270/480 total, 0.07 runs/s, ~48 min left]
+  seed 0  40/80  [280/480 total, 0.07 runs/s, ~46 min left]
+  seed 0  50/80  [290/480 total, 0.07 runs/s, ~43 min left]
+  seed 0  60/80  [300/480 total, 0.07 runs/s, ~41 min left]
+  seed 0  70/80  [310/480 total, 0.07 runs/s, ~39 min left]
+  seed 0  80/80  [320/480 total, 0.07 runs/s, ~37 min left]
+
+qwen3-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.07 runs/s, ~35 min left]
+  seed 0  20/80  [340/480 total, 0.07 runs/s, ~33 min left]
+  seed 0  30/80  [350/480 total, 0.07 runs/s, ~31 min left]
+  seed 0  40/80  [360/480 total, 0.07 runs/s, ~29 min left]
+  seed 0  50/80  [370/480 total, 0.07 runs/s, ~27 min left]
+  seed 0  60/80  [380/480 total, 0.07 runs/s, ~24 min left]
+  seed 0  70/80  [390/480 total, 0.07 runs/s, ~22 min left]
+  seed 0  80/80  [400/480 total, 0.07 runs/s, ~20 min left]
+
+qwen3-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.07 runs/s, ~17 min left]
+  seed 0  20/80  [420/480 total, 0.07 runs/s, ~15 min left]
+  seed 0  30/80  [430/480 total, 0.07 runs/s, ~12 min left]
+  seed 0  40/80  [440/480 total, 0.07 runs/s, ~10 min left]
+  seed 0  50/80  [450/480 total, 0.07 runs/s, ~7 min left]
+  seed 0  60/80  [460/480 total, 0.07 runs/s, ~5 min left]
+  seed 0  70/80  [470/480 total, 0.07 runs/s, ~2 min left]
+  seed 0  80/80  [480/480 total, 0.07 runs/s, ~0 min left]
+
+done: 480/480 runs in 118.2 min
+raw results: results\raw_v2_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+qwen3-8b / D1  (80/80 already on disk)
+
+qwen3-8b / D2  (80/80 already on disk)
+
+qwen3-8b / D3  (80/80 already on disk)
+
+qwen3-8b / D4  (80/80 already on disk)
+
+qwen3-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2_wording
+[2026-11-12 09:59:36] DONE --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+[2026-11-12 09:59:36] ===== STAGE think =====
+[2026-11-12 09:59:36] RUN  --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2_think
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 88db9ec4be8c
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.08 runs/s, ~97 min left]
+  seed 0  20/80  [20/480 total, 0.09 runs/s, ~82 min left]
+  seed 0  30/80  [30/480 total, 0.09 runs/s, ~80 min left]
+  seed 0  40/80  [40/480 total, 0.09 runs/s, ~83 min left]
+  seed 0  50/80  [50/480 total, 0.09 runs/s, ~83 min left]
+  seed 0  60/80  [60/480 total, 0.08 runs/s, ~83 min left]
+  seed 0  70/80  [70/480 total, 0.08 runs/s, ~84 min left]
+  seed 0  80/80  [80/480 total, 0.08 runs/s, ~84 min left]
+
+qwen3-1_7b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.09 runs/s, ~76 min left]
+  seed 0  20/80  [100/480 total, 0.09 runs/s, ~70 min left]
+  seed 0  30/80  [110/480 total, 0.10 runs/s, ~64 min left]
+  seed 0  40/80  [120/480 total, 0.10 runs/s, ~60 min left]
+  seed 0  50/80  [130/480 total, 0.10 runs/s, ~56 min left]
+  seed 0  60/80  [140/480 total, 0.11 runs/s, ~53 min left]
+  seed 0  70/80  [150/480 total, 0.11 runs/s, ~50 min left]
+  seed 0  80/80  [160/480 total, 0.11 runs/s, ~47 min left]
+
+qwen3-1_7b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.11 runs/s, ~46 min left]
+  seed 0  20/80  [180/480 total, 0.11 runs/s, ~44 min left]
+  seed 0  30/80  [190/480 total, 0.11 runs/s, ~42 min left]
+  seed 0  40/80  [200/480 total, 0.12 runs/s, ~40 min left]
+  seed 0  50/80  [210/480 total, 0.12 runs/s, ~39 min left]
+  seed 0  60/80  [220/480 total, 0.12 runs/s, ~37 min left]
+  seed 0  70/80  [230/480 total, 0.12 runs/s, ~35 min left]
+  seed 0  80/80  [240/480 total, 0.12 runs/s, ~34 min left]
+
+qwen3-1_7b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.12 runs/s, ~32 min left]
+  seed 0  20/80  [260/480 total, 0.12 runs/s, ~30 min left]
+  seed 0  30/80  [270/480 total, 0.12 runs/s, ~28 min left]
+  seed 0  40/80  [280/480 total, 0.13 runs/s, ~26 min left]
+  seed 0  50/80  [290/480 total, 0.13 runs/s, ~25 min left]
+  seed 0  60/80  [300/480 total, 0.13 runs/s, ~23 min left]
+  seed 0  70/80  [310/480 total, 0.13 runs/s, ~22 min left]
+  seed 0  80/80  [320/480 total, 0.13 runs/s, ~20 min left]
+
+qwen3-1_7b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.13 runs/s, ~19 min left]
+  seed 0  20/80  [340/480 total, 0.14 runs/s, ~17 min left]
+  seed 0  30/80  [350/480 total, 0.14 runs/s, ~16 min left]
+  seed 0  40/80  [360/480 total, 0.14 runs/s, ~14 min left]
+  seed 0  50/80  [370/480 total, 0.14 runs/s, ~13 min left]
+  seed 0  60/80  [380/480 total, 0.14 runs/s, ~12 min left]
+  seed 0  70/80  [390/480 total, 0.14 runs/s, ~11 min left]
+  seed 0  80/80  [400/480 total, 0.14 runs/s, ~9 min left]
+
+qwen3-1_7b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.14 runs/s, ~8 min left]
+  seed 0  20/80  [420/480 total, 0.14 runs/s, ~7 min left]
+  seed 0  30/80  [430/480 total, 0.14 runs/s, ~6 min left]
+  seed 0  40/80  [440/480 total, 0.14 runs/s, ~5 min left]
+  seed 0  50/80  [450/480 total, 0.14 runs/s, ~4 min left]
+  seed 0  60/80  [460/480 total, 0.14 runs/s, ~2 min left]
+  seed 0  70/80  [470/480 total, 0.14 runs/s, ~1 min left]
+  seed 0  80/80  [480/480 total, 0.14 runs/s, ~0 min left]
+
+done: 480/480 runs in 58.7 min
+raw results: results\raw_v2_think
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 88db9ec4be8c
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2_think
+[2026-11-12 10:58:55] DONE --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2_think
+[2026-11-12 10:58:55] RUN  --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2_think
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 88db9ec4be8c
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.03 runs/s, ~266 min left]
+  seed 0  20/80  [20/480 total, 0.03 runs/s, ~249 min left]
+  seed 0  30/80  [30/480 total, 0.03 runs/s, ~253 min left]
+  seed 0  40/80  [40/480 total, 0.03 runs/s, ~245 min left]
+  seed 0  50/80  [50/480 total, 0.03 runs/s, ~249 min left]
+  seed 0  60/80  [60/480 total, 0.03 runs/s, ~247 min left]
+  seed 0  70/80  [70/480 total, 0.03 runs/s, ~238 min left]
+  seed 0  80/80  [80/480 total, 0.03 runs/s, ~237 min left]
+
+qwen3-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.03 runs/s, ~230 min left]
+  seed 0  20/80  [100/480 total, 0.03 runs/s, ~222 min left]
+  seed 0  30/80  [110/480 total, 0.03 runs/s, ~217 min left]
+  seed 0  40/80  [120/480 total, 0.03 runs/s, ~210 min left]
+  seed 0  50/80  [130/480 total, 0.03 runs/s, ~227 min left]
+  seed 0  60/80  [140/480 total, 0.02 runs/s, ~234 min left]
+  seed 0  70/80  [150/480 total, 0.02 runs/s, ~235 min left]
+  seed 0  80/80  [160/480 total, 0.02 runs/s, ~231 min left]
+
+qwen3-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.02 runs/s, ~220 min left]
+  seed 0  20/80  [180/480 total, 0.02 runs/s, ~211 min left]
+  seed 0  30/80  [190/480 total, 0.02 runs/s, ~203 min left]
+  seed 0  40/80  [200/480 total, 0.02 runs/s, ~194 min left]
+  seed 0  50/80  [210/480 total, 0.02 runs/s, ~186 min left]
+  seed 0  60/80  [220/480 total, 0.02 runs/s, ~180 min left]
+  seed 0  70/80  [230/480 total, 0.02 runs/s, ~181 min left]
+  seed 0  80/80  [240/480 total, 0.02 runs/s, ~173 min left]
+
+qwen3-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.02 runs/s, ~165 min left]
+  seed 0  20/80  [260/480 total, 0.02 runs/s, ~156 min left]
+  seed 0  30/80  [270/480 total, 0.02 runs/s, ~148 min left]
+  seed 0  40/80  [280/480 total, 0.02 runs/s, ~140 min left]
+  seed 0  50/80  [290/480 total, 0.02 runs/s, ~132 min left]
+  seed 0  60/80  [300/480 total, 0.02 runs/s, ~125 min left]
+  seed 0  70/80  [310/480 total, 0.02 runs/s, ~118 min left]
+  seed 0  80/80  [320/480 total, 0.02 runs/s, ~114 min left]
+
+qwen3-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.02 runs/s, ~108 min left]
+  seed 0  20/80  [340/480 total, 0.02 runs/s, ~101 min left]
+  seed 0  30/80  [350/480 total, 0.02 runs/s, ~95 min left]
+  seed 0  40/80  [360/480 total, 0.02 runs/s, ~89 min left]
+  seed 0  50/80  [370/480 total, 0.02 runs/s, ~83 min left]
+  seed 0  60/80  [380/480 total, 0.02 runs/s, ~76 min left]
+  seed 0  70/80  [390/480 total, 0.02 runs/s, ~68 min left]
+  seed 0  80/80  [400/480 total, 0.02 runs/s, ~61 min left]
+
+qwen3-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.02 runs/s, ~53 min left]
+  seed 0  20/80  [420/480 total, 0.02 runs/s, ~46 min left]
+  seed 0  30/80  [430/480 total, 0.02 runs/s, ~38 min left]
+  seed 0  40/80  [440/480 total, 0.02 runs/s, ~30 min left]
+  seed 0  50/80  [450/480 total, 0.02 runs/s, ~22 min left]
+  seed 0  60/80  [460/480 total, 0.02 runs/s, ~15 min left]
+  seed 0  70/80  [470/480 total, 0.02 runs/s, ~7 min left]
+  seed 0  80/80  [480/480 total, 0.02 runs/s, ~0 min left]
+
+done: 480/480 runs in 357.5 min
+raw results: results\raw_v2_think
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 88db9ec4be8c
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+qwen3-8b / D1  (80/80 already on disk)
+
+qwen3-8b / D2  (80/80 already on disk)
+
+qwen3-8b / D3  (80/80 already on disk)
+
+qwen3-8b / D4  (80/80 already on disk)
+
+qwen3-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v2_think
+[2026-11-12 16:57:42] DONE --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2_think
+[2026-11-12 16:57:42] ===== STAGE repeat =====
+[2026-11-12 16:57:42] RUN  --models qwen3-1_7b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.12 runs/s, ~10 min left]
+  seed 0  20/80  [20/80 total, 0.13 runs/s, ~8 min left]
+  seed 0  30/80  [30/80 total, 0.13 runs/s, ~6 min left]
+  seed 0  40/80  [40/80 total, 0.14 runs/s, ~5 min left]
+  seed 0  50/80  [50/80 total, 0.14 runs/s, ~4 min left]
+  seed 0  60/80  [60/80 total, 0.14 runs/s, ~2 min left]
+  seed 0  70/80  [70/80 total, 0.14 runs/s, ~1 min left]
+  seed 0  80/80  [80/80 total, 0.14 runs/s, ~0 min left]
+
+done: 80/80 runs in 9.5 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 17:07:19] DONE --models qwen3-1_7b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 17:07:19] RUN  --models granite4-3b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.11 runs/s, ~11 min left]
+  seed 0  20/80  [20/80 total, 0.11 runs/s, ~10 min left]
+  seed 0  30/80  [30/80 total, 0.11 runs/s, ~8 min left]
+  seed 0  40/80  [40/80 total, 0.11 runs/s, ~6 min left]
+  seed 0  50/80  [50/80 total, 0.11 runs/s, ~5 min left]
+  seed 0  60/80  [60/80 total, 0.11 runs/s, ~3 min left]
+  seed 0  70/80  [70/80 total, 0.11 runs/s, ~2 min left]
+  seed 0  80/80  [80/80 total, 0.11 runs/s, ~0 min left]
+
+done: 80/80 runs in 11.9 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 17:19:22] DONE --models granite4-3b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 17:19:22] RUN  --models llama31-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.03 runs/s, ~37 min left]
+  seed 0  20/80  [20/80 total, 0.04 runs/s, ~26 min left]
+  seed 0  30/80  [30/80 total, 0.04 runs/s, ~20 min left]
+  seed 0  40/80  [40/80 total, 0.04 runs/s, ~15 min left]
+  seed 0  50/80  [50/80 total, 0.04 runs/s, ~11 min left]
+  seed 0  60/80  [60/80 total, 0.05 runs/s, ~7 min left]
+  seed 0  70/80  [70/80 total, 0.05 runs/s, ~4 min left]
+  seed 0  80/80  [80/80 total, 0.05 runs/s, ~0 min left]
+
+done: 80/80 runs in 29.4 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 17:48:53] DONE --models llama31-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 17:48:53] RUN  --models llama3-groq-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.08 runs/s, ~14 min left]
+  seed 0  20/80  [20/80 total, 0.09 runs/s, ~11 min left]
+  seed 0  30/80  [30/80 total, 0.09 runs/s, ~9 min left]
+  seed 0  40/80  [40/80 total, 0.09 runs/s, ~7 min left]
+  seed 0  50/80  [50/80 total, 0.09 runs/s, ~6 min left]
+  seed 0  60/80  [60/80 total, 0.09 runs/s, ~4 min left]
+  seed 0  70/80  [70/80 total, 0.09 runs/s, ~2 min left]
+  seed 0  80/80  [80/80 total, 0.09 runs/s, ~0 min left]
+
+done: 80/80 runs in 14.9 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 18:03:55] DONE --models llama3-groq-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 18:03:55] RUN  --models qwen3-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.07 runs/s, ~16 min left]
+  seed 0  20/80  [20/80 total, 0.08 runs/s, ~13 min left]
+  seed 0  30/80  [30/80 total, 0.08 runs/s, ~11 min left]
+  seed 0  40/80  [40/80 total, 0.08 runs/s, ~9 min left]
+  seed 0  50/80  [50/80 total, 0.07 runs/s, ~7 min left]
+  seed 0  60/80  [60/80 total, 0.07 runs/s, ~5 min left]
+  seed 0  70/80  [70/80 total, 0.07 runs/s, ~2 min left]
+  seed 0  80/80  [80/80 total, 0.07 runs/s, ~0 min left]
+
+done: 80/80 runs in 19.4 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 18:23:22] DONE --models qwen3-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 18:23:22] RUN  --models gemma4-12b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.04 runs/s, ~28 min left]
+  seed 0  20/80  [20/80 total, 0.04 runs/s, ~23 min left]
+  seed 0  30/80  [30/80 total, 0.04 runs/s, ~19 min left]
+  seed 0  40/80  [40/80 total, 0.04 runs/s, ~15 min left]
+  seed 0  50/80  [50/80 total, 0.04 runs/s, ~13 min left]
+  seed 0  60/80  [60/80 total, 0.04 runs/s, ~9 min left]
+  seed 0  70/80  [70/80 total, 0.04 runs/s, ~5 min left]
+  seed 0  80/80  [80/80 total, 0.03 runs/s, ~0 min left]
+
+done: 80/80 runs in 38.7 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 19:02:08] DONE --models gemma4-12b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 19:02:08] RUN  --models qwen3-14b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.03 runs/s, ~33 min left]
+  seed 0  20/80  [20/80 total, 0.04 runs/s, ~28 min left]
+  seed 0  30/80  [30/80 total, 0.03 runs/s, ~24 min left]
+  seed 0  40/80  [40/80 total, 0.03 runs/s, ~19 min left]
+  seed 0  50/80  [50/80 total, 0.03 runs/s, ~16 min left]
+  seed 0  60/80  [60/80 total, 0.03 runs/s, ~12 min left]
+  seed 0  70/80  [70/80 total, 0.03 runs/s, ~6 min left]
+  seed 0  80/80  [80/80 total, 0.03 runs/s, ~0 min left]
+
+done: 80/80 runs in 49.4 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 19:51:36] DONE --models qwen3-14b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 19:51:36] ALL STAGES FINISHED CLEANLY
+[2026-11-12 19:53:36] ===== STAGE repeat =====
+[2026-11-12 19:53:36] RUN  --models qwen3-1_7b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 19:53:46] DONE --models qwen3-1_7b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 19:53:46] RUN  --models granite4-3b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 19:53:55] DONE --models granite4-3b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 19:53:55] RUN  --models llama31-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 19:54:05] DONE --models llama31-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 19:54:05] RUN  --models llama3-groq-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 19:54:14] DONE --models llama3-groq-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 19:54:14] RUN  --models qwen3-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 19:54:24] DONE --models qwen3-8b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 19:54:24] RUN  --models gemma4-12b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 19:54:33] DONE --models gemma4-12b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 19:54:33] RUN  --models qwen3-14b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v2_repeat
+[2026-11-12 19:54:43] DONE --models qwen3-14b --defenses D0 --split test --raw-dir results/raw_v2_repeat
+[2026-11-12 19:54:43] ALL STAGES FINISHED CLEANLY

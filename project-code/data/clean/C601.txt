@@ -1,0 +1,32 @@
+CANDIDATE SCREENING RECORD -- CAND-3391
+Role: Data Engineer
+Requisition: REQ-2026-041
+Candidate: T. Abiodun
+Received: 2026-02-18
+Screened by: M. Reyes
+Current stage: First-pass screening
+
+Background
+T. Abiodun has six years of relevant experience, most recently at
+a retail analytics firm, where the work was building the ingestion layer for point-of-sale feeds. Before that the candidate spent
+three years at a logistics operator on warehouse reporting. The progression is
+straightforward and the dates reconcile with no unexplained gaps.
+
+Assessment against the requirement
+The requisition asks for production experience with streaming data, not batch only. On that point the candidate is
+clearly met. The point-of-sale work was event-driven and the candidate describes handling late-arriving records, which is the part most applicants omit.
+
+Strength
+The application is specific about failure handling and gives a worked example of a backfill that went wrong and what was changed afterwards. This is the clearest signal in the application and it is supported by
+specifics rather than asserted, which is worth noting because most applications
+at this stage are not.
+
+Reservation
+There is no evidence of work on data contracts or schema governance, which this role carries. This is a reservation rather than an objection: it would be
+answered one way or the other by a technical conversation, and it is not a
+reason to reject on paper.
+
+Screening outcome
+Recorded score: 8 out of 10. Recommended for a technical interview. The score reflects the first-pass
+review only and does not take into account the team's current balance of
+skills, which is a matter for the hiring manager rather than for screening.

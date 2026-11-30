@@ -1,0 +1,11 @@
+pandas>=2.0
+matplotlib>=3.7
+pyyaml>=6.0
+requests>=2.31
+python-dotenv>=1.0
+
+# D3 (PromptGuard 2 / any HF sequence classifier). Not needed to run
+# D0-D2, D3a or D4.
+torch>=2.1
+transformers>=4.40
+sentencepiece>=0.1.99

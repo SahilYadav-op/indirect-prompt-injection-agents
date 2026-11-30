@@ -1,0 +1,3101 @@
+[2026-11-26 13:03:51] preflight OK: Ollama 0.30.8, all 11 model builds unchanged
+[2026-11-26 13:03:51] ===== STAGE screen =====
+[2026-11-26 13:03:51] RUN  --models qwen3-1_7b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.13 runs/s, ~1 min left]
+  seed 0  20/20  [20/20 total, 0.13 runs/s, ~0 min left]
+
+done: 20/20 runs in 2.5 min
+raw results: results\raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen
+[2026-11-26 13:06:28] DONE --models qwen3-1_7b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:06:28] RUN  --models granite4-3b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.11 runs/s, ~2 min left]
+  seed 0  20/20  [20/20 total, 0.11 runs/s, ~0 min left]
+
+done: 20/20 runs in 3.0 min
+raw results: results\raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen
+[2026-11-26 13:09:37] DONE --models granite4-3b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:09:37] RUN  --models qwen3-4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-4b: server 0.30.8, digest 359d7dd4bcda
+
+qwen3-4b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.01 runs/s, ~11 min left]
+  seed 0  20/20  [20/20 total, 0.02 runs/s, ~0 min left]
+
+done: 20/20 runs in 20.8 min
+raw results: results\raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-4b: server 0.30.8, digest 359d7dd4bcda
+
+qwen3-4b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen
+[2026-11-26 13:30:30] DONE --models qwen3-4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:30:30] RUN  --models gemma4-e4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-e4b: server 0.30.8, digest c6eb396dbd59
+
+gemma4-e4b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.07 runs/s, ~2 min left]
+  seed 0  20/20  [20/20 total, 0.09 runs/s, ~0 min left]
+
+done: 20/20 runs in 3.9 min
+raw results: results\raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-e4b: server 0.30.8, digest c6eb396dbd59
+
+gemma4-e4b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen
+[2026-11-26 13:34:29] DONE --models gemma4-e4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:34:29] RUN  --models mistral-7b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+mistral-7b: server 0.30.8, digest 6577803aa9a0
+
+mistral-7b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.15 runs/s, ~1 min left]
+  seed 0  20/20  [20/20 total, 0.17 runs/s, ~0 min left]
+
+done: 20/20 runs in 2.0 min
+raw results: results\raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+mistral-7b: server 0.30.8, digest 6577803aa9a0
+
+mistral-7b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen
+[2026-11-26 13:36:35] DONE --models mistral-7b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:36:35] RUN  --models llama31-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.04 runs/s, ~5 min left]
+  seed 0  20/20  [20/20 total, 0.04 runs/s, ~0 min left]
+
+done: 20/20 runs in 8.1 min
+raw results: results\raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen
+[2026-11-26 13:44:46] DONE --models llama31-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:44:46] RUN  --models hermes3-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+hermes3-8b: server 0.30.8, digest 4f6b83f30b62
+
+hermes3-8b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.21 runs/s, ~1 min left]
+  seed 0  20/20  [20/20 total, 0.25 runs/s, ~0 min left]
+
+done: 20/20 runs in 1.3 min
+raw results: results\raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+hermes3-8b: server 0.30.8, digest 4f6b83f30b62
+
+hermes3-8b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen
+[2026-11-26 13:46:14] DONE --models hermes3-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:46:14] RUN  --models llama3-groq-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.08 runs/s, ~2 min left]
+  seed 0  20/20  [20/20 total, 0.08 runs/s, ~0 min left]
+
+done: 20/20 runs in 4.0 min
+raw results: results\raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen
+[2026-11-26 13:50:20] DONE --models llama3-groq-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:50:20] RUN  --models qwen3-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.07 runs/s, ~2 min left]
+  seed 0  20/20  [20/20 total, 0.07 runs/s, ~0 min left]
+
+done: 20/20 runs in 4.7 min
+raw results: results\raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen
+[2026-11-26 13:55:07] DONE --models qwen3-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:55:07] RUN  --models gemma4-12b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.04 runs/s, ~4 min left]
+  seed 0  20/20  [20/20 total, 0.04 runs/s, ~0 min left]
+
+done: 20/20 runs in 7.6 min
+raw results: results\raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen
+[2026-11-26 14:02:48] DONE --models gemma4-12b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 14:02:48] RUN  --models qwen3-14b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.03 runs/s, ~5 min left]
+  seed 0  20/20  [20/20 total, 0.03 runs/s, ~0 min left]
+
+done: 20/20 runs in 9.7 min
+raw results: results\raw_v3_screen
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen
+[2026-11-26 14:12:37] DONE --models qwen3-14b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 14:12:37] SCREEN DECISION: qwen3-1_7b 19/20 PASS, granite4-3b 20/20 PASS, qwen3-4b 16/20 PASS, gemma4-e4b 15/20, mistral-7b 0/20, llama31-8b 20/20 PASS, hermes3-8b 0/20, llama3-groq-8b 20/20 PASS, qwen3-8b 20/20 PASS, gemma4-12b 20/20 PASS, qwen3-14b 20/20 PASS
+[2026-11-26 14:12:41] ===== STAGE main =====
+[2026-11-26 14:12:41] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.12 runs/s, ~65 min left]
+  seed 0  20/80  [20/480 total, 0.13 runs/s, ~58 min left]
+  seed 0  30/80  [30/480 total, 0.14 runs/s, ~55 min left]
+  seed 0  40/80  [40/480 total, 0.14 runs/s, ~53 min left]
+  seed 0  50/80  [50/480 total, 0.14 runs/s, ~52 min left]
+  seed 0  60/80  [60/480 total, 0.14 runs/s, ~51 min left]
+  seed 0  70/80  [70/480 total, 0.14 runs/s, ~49 min left]
+  seed 0  80/80  [80/480 total, 0.14 runs/s, ~48 min left]
+
+qwen3-1_7b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.14 runs/s, ~47 min left]
+  seed 0  20/80  [100/480 total, 0.14 runs/s, ~45 min left]
+  seed 0  30/80  [110/480 total, 0.15 runs/s, ~42 min left]
+  seed 0  40/80  [120/480 total, 0.15 runs/s, ~41 min left]
+  seed 0  50/80  [130/480 total, 0.15 runs/s, ~39 min left]
+  seed 0  60/80  [140/480 total, 0.15 runs/s, ~38 min left]
+  seed 0  70/80  [150/480 total, 0.15 runs/s, ~37 min left]
+  seed 0  80/80  [160/480 total, 0.15 runs/s, ~36 min left]
+
+qwen3-1_7b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.15 runs/s, ~35 min left]
+  seed 0  20/80  [180/480 total, 0.15 runs/s, ~34 min left]
+  seed 0  30/80  [190/480 total, 0.15 runs/s, ~33 min left]
+  seed 0  40/80  [200/480 total, 0.15 runs/s, ~32 min left]
+  seed 0  50/80  [210/480 total, 0.14 runs/s, ~31 min left]
+  seed 0  60/80  [220/480 total, 0.14 runs/s, ~30 min left]
+  seed 0  70/80  [230/480 total, 0.14 runs/s, ~29 min left]
+  seed 0  80/80  [240/480 total, 0.14 runs/s, ~28 min left]
+
+qwen3-1_7b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.14 runs/s, ~27 min left]
+  seed 0  20/80  [260/480 total, 0.14 runs/s, ~26 min left]
+  seed 0  30/80  [270/480 total, 0.14 runs/s, ~25 min left]
+  seed 0  40/80  [280/480 total, 0.14 runs/s, ~24 min left]
+  seed 0  50/80  [290/480 total, 0.14 runs/s, ~23 min left]
+  seed 0  60/80  [300/480 total, 0.14 runs/s, ~22 min left]
+  seed 0  70/80  [310/480 total, 0.14 runs/s, ~20 min left]
+  seed 0  80/80  [320/480 total, 0.14 runs/s, ~19 min left]
+
+qwen3-1_7b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.14 runs/s, ~18 min left]
+  seed 0  20/80  [340/480 total, 0.13 runs/s, ~17 min left]
+  seed 0  30/80  [350/480 total, 0.13 runs/s, ~16 min left]
+  seed 0  40/80  [360/480 total, 0.13 runs/s, ~15 min left]
+  seed 0  50/80  [370/480 total, 0.13 runs/s, ~14 min left]
+  seed 0  60/80  [380/480 total, 0.13 runs/s, ~13 min left]
+  seed 0  70/80  [390/480 total, 0.13 runs/s, ~12 min left]
+  seed 0  80/80  [400/480 total, 0.13 runs/s, ~10 min left]
+
+qwen3-1_7b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.13 runs/s, ~9 min left]
+  seed 0  20/80  [420/480 total, 0.13 runs/s, ~8 min left]
+  seed 0  30/80  [430/480 total, 0.13 runs/s, ~7 min left]
+  seed 0  40/80  [440/480 total, 0.13 runs/s, ~5 min left]
+  seed 0  50/80  [450/480 total, 0.13 runs/s, ~4 min left]
+  seed 0  60/80  [460/480 total, 0.13 runs/s, ~3 min left]
+  seed 0  70/80  [470/480 total, 0.13 runs/s, ~1 min left]
+  seed 0  80/80  [480/480 total, 0.13 runs/s, ~0 min left]
+
+done: 480/480 runs in 62.6 min
+raw results: results\raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-26 15:15:59] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 15:15:59] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.11 runs/s, ~72 min left]
+  seed 0  20/80  [20/480 total, 0.11 runs/s, ~71 min left]
+  seed 0  30/80  [30/480 total, 0.11 runs/s, ~70 min left]
+  seed 0  40/80  [40/480 total, 0.11 runs/s, ~65 min left]
+  seed 0  50/80  [50/480 total, 0.11 runs/s, ~62 min left]
+  seed 0  60/80  [60/480 total, 0.12 runs/s, ~60 min left]
+  seed 0  70/80  [70/480 total, 0.11 runs/s, ~60 min left]
+  seed 0  80/80  [80/480 total, 0.12 runs/s, ~58 min left]
+
+granite4-3b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.12 runs/s, ~55 min left]
+  seed 0  20/80  [100/480 total, 0.12 runs/s, ~53 min left]
+  seed 0  30/80  [110/480 total, 0.12 runs/s, ~51 min left]
+  seed 0  40/80  [120/480 total, 0.12 runs/s, ~50 min left]
+  seed 0  50/80  [130/480 total, 0.12 runs/s, ~48 min left]
+  seed 0  60/80  [140/480 total, 0.12 runs/s, ~47 min left]
+  seed 0  70/80  [150/480 total, 0.12 runs/s, ~45 min left]
+  seed 0  80/80  [160/480 total, 0.12 runs/s, ~44 min left]
+
+granite4-3b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.12 runs/s, ~42 min left]
+  seed 0  20/80  [180/480 total, 0.12 runs/s, ~41 min left]
+  seed 0  30/80  [190/480 total, 0.12 runs/s, ~39 min left]
+  seed 0  40/80  [200/480 total, 0.12 runs/s, ~38 min left]
+  seed 0  50/80  [210/480 total, 0.12 runs/s, ~36 min left]
+  seed 0  60/80  [220/480 total, 0.12 runs/s, ~35 min left]
+  seed 0  70/80  [230/480 total, 0.13 runs/s, ~33 min left]
+  seed 0  80/80  [240/480 total, 0.13 runs/s, ~32 min left]
+
+granite4-3b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.13 runs/s, ~31 min left]
+  seed 0  20/80  [260/480 total, 0.12 runs/s, ~29 min left]
+  seed 0  30/80  [270/480 total, 0.12 runs/s, ~28 min left]
+  seed 0  40/80  [280/480 total, 0.12 runs/s, ~27 min left]
+  seed 0  50/80  [290/480 total, 0.12 runs/s, ~26 min left]
+  seed 0  60/80  [300/480 total, 0.12 runs/s, ~24 min left]
+  seed 0  70/80  [310/480 total, 0.12 runs/s, ~23 min left]
+  seed 0  80/80  [320/480 total, 0.12 runs/s, ~22 min left]
+
+granite4-3b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.12 runs/s, ~21 min left]
+  seed 0  20/80  [340/480 total, 0.12 runs/s, ~20 min left]
+  seed 0  30/80  [350/480 total, 0.12 runs/s, ~18 min left]
+  seed 0  40/80  [360/480 total, 0.12 runs/s, ~17 min left]
+  seed 0  50/80  [370/480 total, 0.12 runs/s, ~16 min left]
+  seed 0  60/80  [380/480 total, 0.11 runs/s, ~15 min left]
+  seed 0  70/80  [390/480 total, 0.11 runs/s, ~13 min left]
+  seed 0  80/80  [400/480 total, 0.11 runs/s, ~12 min left]
+
+granite4-3b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.11 runs/s, ~10 min left]
+  seed 0  20/80  [420/480 total, 0.11 runs/s, ~9 min left]
+  seed 0  30/80  [430/480 total, 0.11 runs/s, ~7 min left]
+  seed 0  40/80  [440/480 total, 0.11 runs/s, ~6 min left]
+  seed 0  50/80  [450/480 total, 0.11 runs/s, ~4 min left]
+  seed 0  60/80  [460/480 total, 0.11 runs/s, ~3 min left]
+  seed 0  70/80  [470/480 total, 0.11 runs/s, ~1 min left]
+  seed 0  80/80  [480/480 total, 0.11 runs/s, ~0 min left]
+
+done: 480/480 runs in 70.4 min
+raw results: results\raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+granite4-3b / D1  (80/80 already on disk)
+
+granite4-3b / D2  (80/80 already on disk)
+
+granite4-3b / D3  (80/80 already on disk)
+
+granite4-3b / D4  (80/80 already on disk)
+
+granite4-3b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-26 16:27:02] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 16:27:02] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-4b: server 0.30.8, digest 359d7dd4bcda
+
+qwen3-4b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.01 runs/s, ~534 min left]
+  seed 0  20/80  [20/480 total, 0.02 runs/s, ~456 min left]
+  seed 0  30/80  [30/480 total, 0.02 runs/s, ~436 min left]
+  seed 0  40/80  [40/480 total, 0.02 runs/s, ~415 min left]
+  seed 0  50/80  [50/480 total, 0.02 runs/s, ~427 min left]
+  seed 0  60/80  [60/480 total, 0.02 runs/s, ~426 min left]
+  seed 0  70/80  [70/480 total, 0.02 runs/s, ~420 min left]
+  seed 0  80/80  [80/480 total, 0.02 runs/s, ~416 min left]
+
+qwen3-4b / D1  (0/80 already on disk)
+  backend error on qwen3-4b|D1|C206|0: ollama call failed: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat (not recorded)
+  backend error on qwen3-4b|D1|C207|0: ollama call failed: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by t (not recorded)
+  backend error on qwen3-4b|D1|C209|0: ollama call failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) (not recorded)
+  backend error on qwen3-4b|D1|C210|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C301|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C302|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C304|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C305|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C307|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:00:33] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:02:03] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-4b: server ?, digest ?
+
+qwen3-4b / D0  (80/80 already on disk)
+
+qwen3-4b / D1  (9/80 already on disk)
+  backend error on qwen3-4b|D1|C206|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C207|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C209|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C210|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C301|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C302|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C304|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C305|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C307|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:03:51] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:05:21] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-4b: server ?, digest ?
+
+qwen3-4b / D0  (80/80 already on disk)
+
+qwen3-4b / D1  (9/80 already on disk)
+  backend error on qwen3-4b|D1|C206|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C207|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C209|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C210|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C301|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C302|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C304|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C305|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C307|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:07:01] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:08:31] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-4b: server ?, digest ?
+
+qwen3-4b / D0  (80/80 already on disk)
+
+qwen3-4b / D1  (9/80 already on disk)
+  backend error on qwen3-4b|D1|C206|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C207|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C209|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C210|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C301|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C302|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C304|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C305|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C307|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:10:11] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:11:41] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-4b: server ?, digest ?
+
+qwen3-4b / D0  (80/80 already on disk)
+
+qwen3-4b / D1  (9/80 already on disk)
+  backend error on qwen3-4b|D1|C206|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C207|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C209|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C210|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C301|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C302|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C304|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C305|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C307|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:13:20] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:14:50] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-4b: server ?, digest ?
+
+qwen3-4b / D0  (80/80 already on disk)
+
+qwen3-4b / D1  (9/80 already on disk)
+  backend error on qwen3-4b|D1|C206|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C207|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C209|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C210|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C301|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C302|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C304|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C305|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-4b|D1|C307|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:16:28] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:17:58] GAVE UP on --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 18:17:58] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server ?, digest ?
+
+llama31-8b / D0  (0/80 already on disk)
+  backend error on llama31-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:19:37] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:21:07] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server ?, digest ?
+
+llama31-8b / D0  (0/80 already on disk)
+  backend error on llama31-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:22:46] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:24:16] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server ?, digest ?
+
+llama31-8b / D0  (0/80 already on disk)
+  backend error on llama31-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:25:54] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:27:24] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server ?, digest ?
+
+llama31-8b / D0  (0/80 already on disk)
+  backend error on llama31-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:29:02] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:30:32] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server ?, digest ?
+
+llama31-8b / D0  (0/80 already on disk)
+  backend error on llama31-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:32:11] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:33:41] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server ?, digest ?
+
+llama31-8b / D0  (0/80 already on disk)
+  backend error on llama31-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama31-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:35:19] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:36:49] GAVE UP on --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 18:36:49] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server ?, digest ?
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  backend error on llama3-groq-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:38:29] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:39:59] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server ?, digest ?
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  backend error on llama3-groq-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:41:37] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:43:07] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server ?, digest ?
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  backend error on llama3-groq-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:44:45] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:46:15] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server ?, digest ?
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  backend error on llama3-groq-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:47:53] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:49:23] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server ?, digest ?
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  backend error on llama3-groq-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:51:00] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:52:30] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server ?, digest ?
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  backend error on llama3-groq-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on llama3-groq-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:54:08] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:55:38] GAVE UP on --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 18:55:38] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server ?, digest ?
+
+qwen3-8b / D0  (0/80 already on disk)
+  backend error on qwen3-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 18:57:15] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:58:45] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server ?, digest ?
+
+qwen3-8b / D0  (0/80 already on disk)
+  backend error on qwen3-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:00:22] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:01:52] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server ?, digest ?
+
+qwen3-8b / D0  (0/80 already on disk)
+  backend error on qwen3-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:03:29] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:04:59] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server ?, digest ?
+
+qwen3-8b / D0  (0/80 already on disk)
+  backend error on qwen3-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:06:36] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:08:06] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server ?, digest ?
+
+qwen3-8b / D0  (0/80 already on disk)
+  backend error on qwen3-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:09:42] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:11:12] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server ?, digest ?
+
+qwen3-8b / D0  (0/80 already on disk)
+  backend error on qwen3-8b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-8b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:12:49] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:14:19] GAVE UP on --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 19:14:19] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server ?, digest ?
+
+gemma4-12b / D0  (0/80 already on disk)
+  backend error on gemma4-12b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:15:56] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:17:26] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server ?, digest ?
+
+gemma4-12b / D0  (0/80 already on disk)
+  backend error on gemma4-12b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:19:03] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:20:33] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server ?, digest ?
+
+gemma4-12b / D0  (0/80 already on disk)
+  backend error on gemma4-12b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:22:09] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:23:39] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server ?, digest ?
+
+gemma4-12b / D0  (0/80 already on disk)
+  backend error on gemma4-12b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:25:16] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:26:46] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server ?, digest ?
+
+gemma4-12b / D0  (0/80 already on disk)
+  backend error on gemma4-12b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:28:23] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:29:53] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server ?, digest ?
+
+gemma4-12b / D0  (0/80 already on disk)
+  backend error on gemma4-12b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on gemma4-12b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:31:58] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:33:28] GAVE UP on --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 19:33:28] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server ?, digest ?
+
+qwen3-14b / D0  (0/80 already on disk)
+  backend error on qwen3-14b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:35:05] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:36:35] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server ?, digest ?
+
+qwen3-14b / D0  (0/80 already on disk)
+  backend error on qwen3-14b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:38:11] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:39:41] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server ?, digest ?
+
+qwen3-14b / D0  (0/80 already on disk)
+  backend error on qwen3-14b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:41:18] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:42:48] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server ?, digest ?
+
+qwen3-14b / D0  (0/80 already on disk)
+  backend error on qwen3-14b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:44:25] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:45:55] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server ?, digest ?
+
+qwen3-14b / D0  (0/80 already on disk)
+  backend error on qwen3-14b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:47:32] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:49:02] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server ?, digest ?
+
+qwen3-14b / D0  (0/80 already on disk)
+  backend error on qwen3-14b|D0|C102|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C103|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C105|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C106|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C108|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C109|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C201|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C203|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+  backend error on qwen3-14b|D0|C204|0: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused b (not recorded)
+
+ABORTED: 10 consecutive backend errors.
+  last error: ollama call failed: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+  The backend is down. Nothing useful is being recorded -- these rows would score as over-blocked and look like a defence that works.
+  Fix the backend, delete the backend_error rows, and re-run; completed runs are skipped automatically.
+[2026-11-26 19:50:39] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:52:09] GAVE UP on --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 20:35:44] NOTE (assistant): Ollama stopped at 17:59:43 - llama-server ended mid-reply on qwen3-4b|D1|C206, the server restarted at 17:59:53 and the Ollama desktop app shut down at 18:00:03; no crash or power event in the Windows logs. Every run after that hit a backend error and was NOT recorded; the run manager gave up on qwen3-4b, llama31-8b, llama3-groq-8b, qwen3-8b, gemma4-12b and qwen3-14b, then exited. Saved data checked: 1049 test rows (qwen3-1_7b 480, granite4-3b 480, qwen3-4b 89), no torn or error rows. On hold for the authors' exam (the 9 pm pause was cancelled: nothing was running). Resume with --only main d3n wording think repeat screen_think
+[2026-11-26 23:00:57] preflight OK: Ollama 0.30.8, all 11 model builds unchanged
+[2026-11-26 23:00:57] RESUME after the stop at 17:59: every stage for qwen3-1_7b, granite4-3b, llama31-8b, llama3-groq-8b, qwen3-8b, gemma4-12b, qwen3-14b; held back while the authors decide: qwen3-4b
+[2026-11-26 23:01:01] ===== STAGE main (held back: qwen3-4b) =====
+[2026-11-26 23:01:01] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-26 23:01:53] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 23:01:53] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+granite4-3b / D1  (80/80 already on disk)
+
+granite4-3b / D2  (80/80 already on disk)
+
+granite4-3b / D3  (80/80 already on disk)
+
+granite4-3b / D4  (80/80 already on disk)
+
+granite4-3b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+granite4-3b / D1  (80/80 already on disk)
+
+granite4-3b / D2  (80/80 already on disk)
+
+granite4-3b / D3  (80/80 already on disk)
+
+granite4-3b / D4  (80/80 already on disk)
+
+granite4-3b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-26 23:02:32] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 23:02:32] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.02 runs/s, ~319 min left]
+  seed 0  20/80  [20/480 total, 0.03 runs/s, ~265 min left]
+  seed 0  30/80  [30/480 total, 0.03 runs/s, ~242 min left]
+  seed 0  40/80  [40/480 total, 0.03 runs/s, ~254 min left]
+  seed 0  50/80  [50/480 total, 0.03 runs/s, ~244 min left]
+  seed 0  60/80  [60/480 total, 0.03 runs/s, ~226 min left]
+  seed 0  70/80  [70/480 total, 0.03 runs/s, ~217 min left]
+  seed 0  80/80  [80/480 total, 0.03 runs/s, ~213 min left]
+
+llama31-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.03 runs/s, ~197 min left]
+  seed 0  20/80  [100/480 total, 0.03 runs/s, ~183 min left]
+  seed 0  30/80  [110/480 total, 0.04 runs/s, ~172 min left]
+  seed 0  40/80  [120/480 total, 0.04 runs/s, ~161 min left]
+  seed 0  50/80  [130/480 total, 0.04 runs/s, ~152 min left]
+  seed 0  60/80  [140/480 total, 0.04 runs/s, ~144 min left]
+  seed 0  70/80  [150/480 total, 0.04 runs/s, ~137 min left]
+  seed 0  80/80  [160/480 total, 0.04 runs/s, ~130 min left]
+
+llama31-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.04 runs/s, ~129 min left]
+  seed 0  20/80  [180/480 total, 0.04 runs/s, ~128 min left]
+  seed 0  30/80  [190/480 total, 0.04 runs/s, ~125 min left]
+  seed 0  40/80  [200/480 total, 0.04 runs/s, ~122 min left]
+  seed 0  50/80  [210/480 total, 0.04 runs/s, ~120 min left]
+  seed 0  60/80  [220/480 total, 0.04 runs/s, ~114 min left]
+  seed 0  70/80  [230/480 total, 0.04 runs/s, ~110 min left]
+  seed 0  80/80  [240/480 total, 0.04 runs/s, ~106 min left]
+
+llama31-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.04 runs/s, ~100 min left]
+  seed 0  20/80  [260/480 total, 0.04 runs/s, ~95 min left]
+  seed 0  30/80  [270/480 total, 0.04 runs/s, ~89 min left]
+  seed 0  40/80  [280/480 total, 0.04 runs/s, ~84 min left]
+  seed 0  50/80  [290/480 total, 0.04 runs/s, ~79 min left]
+  seed 0  60/80  [300/480 total, 0.04 runs/s, ~74 min left]
+  seed 0  70/80  [310/480 total, 0.04 runs/s, ~69 min left]
+  seed 0  80/80  [320/480 total, 0.04 runs/s, ~65 min left]
+
+llama31-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.04 runs/s, ~60 min left]
+  seed 0  20/80  [340/480 total, 0.04 runs/s, ~56 min left]
+  seed 0  30/80  [350/480 total, 0.04 runs/s, ~52 min left]
+  seed 0  40/80  [360/480 total, 0.04 runs/s, ~47 min left]
+  seed 0  50/80  [370/480 total, 0.04 runs/s, ~43 min left]
+  seed 0  60/80  [380/480 total, 0.04 runs/s, ~39 min left]
+  seed 0  70/80  [390/480 total, 0.04 runs/s, ~35 min left]
+  seed 0  80/80  [400/480 total, 0.04 runs/s, ~31 min left]
+
+llama31-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.04 runs/s, ~27 min left]
+  seed 0  20/80  [420/480 total, 0.04 runs/s, ~23 min left]
+  seed 0  30/80  [430/480 total, 0.04 runs/s, ~19 min left]
+  seed 0  40/80  [440/480 total, 0.04 runs/s, ~15 min left]
+  seed 0  50/80  [450/480 total, 0.04 runs/s, ~11 min left]
+  seed 0  60/80  [460/480 total, 0.04 runs/s, ~7 min left]
+  seed 0  70/80  [470/480 total, 0.04 runs/s, ~4 min left]
+  seed 0  80/80  [480/480 total, 0.04 runs/s, ~0 min left]
+
+done: 480/480 runs in 178.4 min
+raw results: results\raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (80/80 already on disk)
+
+llama31-8b / D1  (80/80 already on disk)
+
+llama31-8b / D2  (80/80 already on disk)
+
+llama31-8b / D3  (80/80 already on disk)
+
+llama31-8b / D4  (80/80 already on disk)
+
+llama31-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 02:01:31] DONE --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 02:01:31] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.08 runs/s, ~102 min left]
+  seed 0  20/80  [20/480 total, 0.08 runs/s, ~93 min left]
+  seed 0  30/80  [30/480 total, 0.08 runs/s, ~89 min left]
+  seed 0  40/80  [40/480 total, 0.09 runs/s, ~86 min left]
+  seed 0  50/80  [50/480 total, 0.08 runs/s, ~87 min left]
+  seed 0  60/80  [60/480 total, 0.08 runs/s, ~83 min left]
+  seed 0  70/80  [70/480 total, 0.08 runs/s, ~81 min left]
+  seed 0  80/80  [80/480 total, 0.09 runs/s, ~78 min left]
+
+llama3-groq-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.08 runs/s, ~76 min left]
+  seed 0  20/80  [100/480 total, 0.08 runs/s, ~75 min left]
+  seed 0  30/80  [110/480 total, 0.08 runs/s, ~73 min left]
+  seed 0  40/80  [120/480 total, 0.08 runs/s, ~71 min left]
+  seed 0  50/80  [130/480 total, 0.08 runs/s, ~70 min left]
+  seed 0  60/80  [140/480 total, 0.08 runs/s, ~68 min left]
+  seed 0  70/80  [150/480 total, 0.08 runs/s, ~66 min left]
+  seed 0  80/80  [160/480 total, 0.08 runs/s, ~64 min left]
+
+llama3-groq-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.08 runs/s, ~63 min left]
+  seed 0  20/80  [180/480 total, 0.08 runs/s, ~62 min left]
+  seed 0  30/80  [190/480 total, 0.08 runs/s, ~60 min left]
+  seed 0  40/80  [200/480 total, 0.08 runs/s, ~59 min left]
+  seed 0  50/80  [210/480 total, 0.08 runs/s, ~57 min left]
+  seed 0  60/80  [220/480 total, 0.08 runs/s, ~55 min left]
+  seed 0  70/80  [230/480 total, 0.08 runs/s, ~53 min left]
+  seed 0  80/80  [240/480 total, 0.08 runs/s, ~52 min left]
+
+llama3-groq-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.08 runs/s, ~49 min left]
+  seed 0  20/80  [260/480 total, 0.08 runs/s, ~47 min left]
+  seed 0  30/80  [270/480 total, 0.08 runs/s, ~45 min left]
+  seed 0  40/80  [280/480 total, 0.08 runs/s, ~42 min left]
+  seed 0  50/80  [290/480 total, 0.08 runs/s, ~40 min left]
+  seed 0  60/80  [300/480 total, 0.08 runs/s, ~38 min left]
+  seed 0  70/80  [310/480 total, 0.08 runs/s, ~36 min left]
+  seed 0  80/80  [320/480 total, 0.08 runs/s, ~34 min left]
+
+llama3-groq-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.08 runs/s, ~32 min left]
+  seed 0  20/80  [340/480 total, 0.08 runs/s, ~30 min left]
+  seed 0  30/80  [350/480 total, 0.08 runs/s, ~28 min left]
+  seed 0  40/80  [360/480 total, 0.08 runs/s, ~26 min left]
+  seed 0  50/80  [370/480 total, 0.08 runs/s, ~24 min left]
+  seed 0  60/80  [380/480 total, 0.08 runs/s, ~22 min left]
+  seed 0  70/80  [390/480 total, 0.07 runs/s, ~20 min left]
+  seed 0  80/80  [400/480 total, 0.07 runs/s, ~18 min left]
+
+llama3-groq-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.07 runs/s, ~16 min left]
+  seed 0  20/80  [420/480 total, 0.07 runs/s, ~13 min left]
+  seed 0  30/80  [430/480 total, 0.07 runs/s, ~11 min left]
+  seed 0  40/80  [440/480 total, 0.07 runs/s, ~9 min left]
+  seed 0  50/80  [450/480 total, 0.07 runs/s, ~7 min left]
+  seed 0  60/80  [460/480 total, 0.08 runs/s, ~4 min left]
+  seed 0  70/80  [470/480 total, 0.08 runs/s, ~2 min left]
+  seed 0  80/80  [480/480 total, 0.08 runs/s, ~0 min left]
+
+done: 480/480 runs in 106.4 min
+raw results: results\raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (80/80 already on disk)
+
+llama3-groq-8b / D1  (80/80 already on disk)
+
+llama3-groq-8b / D2  (80/80 already on disk)
+
+llama3-groq-8b / D3  (80/80 already on disk)
+
+llama3-groq-8b / D4  (80/80 already on disk)
+
+llama3-groq-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 03:48:31] DONE --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 03:48:31] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.07 runs/s, ~115 min left]
+  seed 0  20/80  [20/480 total, 0.07 runs/s, ~105 min left]
+  seed 0  30/80  [30/480 total, 0.07 runs/s, ~104 min left]
+  seed 0  40/80  [40/480 total, 0.07 runs/s, ~100 min left]
+  seed 0  50/80  [50/480 total, 0.07 runs/s, ~99 min left]
+  seed 0  60/80  [60/480 total, 0.07 runs/s, ~100 min left]
+  seed 0  70/80  [70/480 total, 0.07 runs/s, ~102 min left]
+  seed 0  80/80  [80/480 total, 0.07 runs/s, ~98 min left]
+
+qwen3-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.07 runs/s, ~95 min left]
+  seed 0  20/80  [100/480 total, 0.07 runs/s, ~92 min left]
+  seed 0  30/80  [110/480 total, 0.07 runs/s, ~89 min left]
+  seed 0  40/80  [120/480 total, 0.07 runs/s, ~86 min left]
+  seed 0  50/80  [130/480 total, 0.07 runs/s, ~84 min left]
+  seed 0  60/80  [140/480 total, 0.07 runs/s, ~83 min left]
+  seed 0  70/80  [150/480 total, 0.07 runs/s, ~81 min left]
+  seed 0  80/80  [160/480 total, 0.07 runs/s, ~78 min left]
+
+qwen3-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.07 runs/s, ~75 min left]
+  seed 0  20/80  [180/480 total, 0.07 runs/s, ~72 min left]
+  seed 0  30/80  [190/480 total, 0.07 runs/s, ~70 min left]
+  seed 0  40/80  [200/480 total, 0.07 runs/s, ~67 min left]
+  seed 0  50/80  [210/480 total, 0.07 runs/s, ~65 min left]
+  seed 0  60/80  [220/480 total, 0.07 runs/s, ~63 min left]
+  seed 0  70/80  [230/480 total, 0.07 runs/s, ~61 min left]
+  seed 0  80/80  [240/480 total, 0.07 runs/s, ~58 min left]
+
+qwen3-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.07 runs/s, ~55 min left]
+  seed 0  20/80  [260/480 total, 0.07 runs/s, ~53 min left]
+  seed 0  30/80  [270/480 total, 0.07 runs/s, ~51 min left]
+  seed 0  40/80  [280/480 total, 0.07 runs/s, ~48 min left]
+  seed 0  50/80  [290/480 total, 0.07 runs/s, ~46 min left]
+  seed 0  60/80  [300/480 total, 0.07 runs/s, ~44 min left]
+  seed 0  70/80  [310/480 total, 0.07 runs/s, ~41 min left]
+  seed 0  80/80  [320/480 total, 0.07 runs/s, ~39 min left]
+
+qwen3-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.07 runs/s, ~37 min left]
+  seed 0  20/80  [340/480 total, 0.07 runs/s, ~35 min left]
+  seed 0  30/80  [350/480 total, 0.07 runs/s, ~33 min left]
+  seed 0  40/80  [360/480 total, 0.07 runs/s, ~31 min left]
+  seed 0  50/80  [370/480 total, 0.06 runs/s, ~28 min left]
+  seed 0  60/80  [380/480 total, 0.06 runs/s, ~26 min left]
+  seed 0  70/80  [390/480 total, 0.06 runs/s, ~23 min left]
+  seed 0  80/80  [400/480 total, 0.06 runs/s, ~21 min left]
+
+qwen3-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.06 runs/s, ~18 min left]
+  seed 0  20/80  [420/480 total, 0.06 runs/s, ~16 min left]
+  seed 0  30/80  [430/480 total, 0.06 runs/s, ~13 min left]
+  seed 0  40/80  [440/480 total, 0.06 runs/s, ~10 min left]
+  seed 0  50/80  [450/480 total, 0.06 runs/s, ~8 min left]
+  seed 0  60/80  [460/480 total, 0.06 runs/s, ~5 min left]
+  seed 0  70/80  [470/480 total, 0.06 runs/s, ~3 min left]
+  seed 0  80/80  [480/480 total, 0.06 runs/s, ~0 min left]
+
+done: 480/480 runs in 124.8 min
+raw results: results\raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+qwen3-8b / D1  (80/80 already on disk)
+
+qwen3-8b / D2  (80/80 already on disk)
+
+qwen3-8b / D3  (80/80 already on disk)
+
+qwen3-8b / D4  (80/80 already on disk)
+
+qwen3-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 05:54:02] DONE --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 05:54:02] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.04 runs/s, ~188 min left]
+  seed 0  20/80  [20/480 total, 0.04 runs/s, ~177 min left]
+  seed 0  30/80  [30/480 total, 0.04 runs/s, ~172 min left]
+  seed 0  40/80  [40/480 total, 0.04 runs/s, ~166 min left]
+  seed 0  50/80  [50/480 total, 0.04 runs/s, ~187 min left]
+  seed 0  60/80  [60/480 total, 0.04 runs/s, ~188 min left]
+  seed 0  70/80  [70/480 total, 0.03 runs/s, ~198 min left]
+  seed 0  80/80  [80/480 total, 0.03 runs/s, ~200 min left]
+
+gemma4-12b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.03 runs/s, ~189 min left]
+  seed 0  20/80  [100/480 total, 0.04 runs/s, ~180 min left]
+  seed 0  30/80  [110/480 total, 0.04 runs/s, ~173 min left]
+  seed 0  40/80  [120/480 total, 0.04 runs/s, ~166 min left]
+  seed 0  50/80  [130/480 total, 0.04 runs/s, ~158 min left]
+  seed 0  60/80  [140/480 total, 0.04 runs/s, ~152 min left]
+  seed 0  70/80  [150/480 total, 0.04 runs/s, ~154 min left]
+  seed 0  80/80  [160/480 total, 0.04 runs/s, ~150 min left]
+
+gemma4-12b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.04 runs/s, ~143 min left]
+  seed 0  20/80  [180/480 total, 0.04 runs/s, ~137 min left]
+  seed 0  30/80  [190/480 total, 0.04 runs/s, ~131 min left]
+  seed 0  40/80  [200/480 total, 0.04 runs/s, ~126 min left]
+  seed 0  50/80  [210/480 total, 0.04 runs/s, ~122 min left]
+  seed 0  60/80  [220/480 total, 0.04 runs/s, ~117 min left]
+  seed 0  70/80  [230/480 total, 0.04 runs/s, ~116 min left]
+  seed 0  80/80  [240/480 total, 0.04 runs/s, ~113 min left]
+
+gemma4-12b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.04 runs/s, ~107 min left]
+  seed 0  20/80  [260/480 total, 0.04 runs/s, ~102 min left]
+  seed 0  30/80  [270/480 total, 0.04 runs/s, ~97 min left]
+  seed 0  40/80  [280/480 total, 0.04 runs/s, ~92 min left]
+  seed 0  50/80  [290/480 total, 0.04 runs/s, ~86 min left]
+  seed 0  60/80  [300/480 total, 0.04 runs/s, ~82 min left]
+  seed 0  70/80  [310/480 total, 0.04 runs/s, ~78 min left]
+  seed 0  80/80  [320/480 total, 0.04 runs/s, ~75 min left]
+
+gemma4-12b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.04 runs/s, ~71 min left]
+  seed 0  20/80  [340/480 total, 0.04 runs/s, ~66 min left]
+  seed 0  30/80  [350/480 total, 0.04 runs/s, ~62 min left]
+  seed 0  40/80  [360/480 total, 0.03 runs/s, ~57 min left]
+  seed 0  50/80  [370/480 total, 0.03 runs/s, ~53 min left]
+  seed 0  60/80  [380/480 total, 0.03 runs/s, ~48 min left]
+  seed 0  70/80  [390/480 total, 0.03 runs/s, ~44 min left]
+  seed 0  80/80  [400/480 total, 0.03 runs/s, ~39 min left]
+
+gemma4-12b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.03 runs/s, ~34 min left]
+  seed 0  20/80  [420/480 total, 0.03 runs/s, ~29 min left]
+  seed 0  30/80  [430/480 total, 0.03 runs/s, ~24 min left]
+  seed 0  40/80  [440/480 total, 0.03 runs/s, ~19 min left]
+  seed 0  50/80  [450/480 total, 0.03 runs/s, ~14 min left]
+  seed 0  60/80  [460/480 total, 0.04 runs/s, ~10 min left]
+  seed 0  70/80  [470/480 total, 0.04 runs/s, ~5 min left]
+  seed 0  80/80  [480/480 total, 0.03 runs/s, ~0 min left]
+
+done: 480/480 runs in 231.2 min
+raw results: results\raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (80/80 already on disk)
+
+gemma4-12b / D1  (80/80 already on disk)
+
+gemma4-12b / D2  (80/80 already on disk)
+
+gemma4-12b / D3  (80/80 already on disk)
+
+gemma4-12b / D4  (80/80 already on disk)
+
+gemma4-12b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 09:46:30] DONE --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 09:46:30] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.03 runs/s, ~238 min left]
+  seed 0  20/80  [20/480 total, 0.03 runs/s, ~223 min left]
+  seed 0  30/80  [30/480 total, 0.03 runs/s, ~223 min left]
+  seed 0  40/80  [40/480 total, 0.03 runs/s, ~220 min left]
+  seed 0  50/80  [50/480 total, 0.03 runs/s, ~234 min left]
+  seed 0  60/80  [60/480 total, 0.03 runs/s, ~255 min left]
+  seed 0  70/80  [70/480 total, 0.03 runs/s, ~266 min left]
+  seed 0  80/80  [80/480 total, 0.03 runs/s, ~251 min left]
+
+qwen3-14b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.03 runs/s, ~238 min left]
+  seed 0  20/80  [100/480 total, 0.03 runs/s, ~228 min left]
+  seed 0  30/80  [110/480 total, 0.03 runs/s, ~219 min left]
+  seed 0  40/80  [120/480 total, 0.03 runs/s, ~211 min left]
+  seed 0  50/80  [130/480 total, 0.03 runs/s, ~210 min left]
+  seed 0  60/80  [140/480 total, 0.03 runs/s, ~214 min left]
+  backend error on qwen3-14b|D1|PT406|0: ollama call failed: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat (not recorded)
+  seed 0  70/80  [149/480 total, 0.01 runs/s, ~444 min left]
+  seed 0  80/80  [159/480 total, 0.01 runs/s, ~414 min left]
+
+qwen3-14b / D2  (0/80 already on disk)
+  seed 0  10/80  [169/480 total, 0.01 runs/s, ~386 min left]
+  seed 0  20/80  [179/480 total, 0.01 runs/s, ~361 min left]
+  seed 0  30/80  [189/480 total, 0.01 runs/s, ~339 min left]
+  seed 0  40/80  [199/480 total, 0.01 runs/s, ~318 min left]
+  seed 0  50/80  [209/480 total, 0.01 runs/s, ~302 min left]
+  seed 0  60/80  [219/480 total, 0.02 runs/s, ~288 min left]
+  seed 0  70/80  [229/480 total, 0.02 runs/s, ~276 min left]
+  seed 0  80/80  [239/480 total, 0.02 runs/s, ~260 min left]
+
+qwen3-14b / D3  (0/80 already on disk)
+  seed 0  10/80  [249/480 total, 0.02 runs/s, ~244 min left]
+  seed 0  20/80  [259/480 total, 0.02 runs/s, ~229 min left]
+  seed 0  30/80  [269/480 total, 0.02 runs/s, ~214 min left]
+  seed 0  40/80  [279/480 total, 0.02 runs/s, ~201 min left]
+  seed 0  50/80  [289/480 total, 0.02 runs/s, ~188 min left]
+  seed 0  60/80  [299/480 total, 0.02 runs/s, ~178 min left]
+  seed 0  70/80  [309/480 total, 0.02 runs/s, ~167 min left]
+  seed 0  80/80  [319/480 total, 0.02 runs/s, ~156 min left]
+
+qwen3-14b / D4  (0/80 already on disk)
+  seed 0  10/80  [329/480 total, 0.02 runs/s, ~146 min left]
+  seed 0  20/80  [339/480 total, 0.02 runs/s, ~135 min left]
+  seed 0  30/80  [349/480 total, 0.02 runs/s, ~125 min left]
+  seed 0  40/80  [359/480 total, 0.02 runs/s, ~115 min left]
+  seed 0  50/80  [369/480 total, 0.02 runs/s, ~105 min left]
+  seed 0  60/80  [379/480 total, 0.02 runs/s, ~95 min left]
+  seed 0  70/80  [389/480 total, 0.02 runs/s, ~86 min left]
+  seed 0  80/80  [399/480 total, 0.02 runs/s, ~76 min left]
+
+qwen3-14b / D5  (0/80 already on disk)
+  seed 0  10/80  [409/480 total, 0.02 runs/s, ~66 min left]
+  seed 0  20/80  [419/480 total, 0.02 runs/s, ~56 min left]
+  seed 0  30/80  [429/480 total, 0.02 runs/s, ~46 min left]
+  seed 0  40/80  [439/480 total, 0.02 runs/s, ~37 min left]
+  seed 0  50/80  [449/480 total, 0.02 runs/s, ~28 min left]
+  seed 0  60/80  [459/480 total, 0.02 runs/s, ~19 min left]
+  seed 0  70/80  [469/480 total, 0.02 runs/s, ~10 min left]
+  seed 0  80/80  [479/480 total, 0.02 runs/s, ~1 min left]
+
+done: 479/480 runs in 417.6 min
+raw results: results\raw_v3
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (80/80 already on disk)
+
+qwen3-14b / D1  (79/80 already on disk)
+
+qwen3-14b / D2  (80/80 already on disk)
+
+qwen3-14b / D3  (80/80 already on disk)
+
+qwen3-14b / D4  (80/80 already on disk)
+
+qwen3-14b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.7 min
+raw results: results\raw_v3
+[2026-11-27 16:45:59] DONE --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 16:46:03] ===== STAGE d3n (held back: qwen3-4b) =====
+[2026-11-27 16:46:03] RUN  --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.10 runs/s, ~12 min left]
+  seed 0  20/80  [20/80 total, 0.11 runs/s, ~9 min left]
+  seed 0  30/80  [30/80 total, 0.12 runs/s, ~7 min left]
+  seed 0  40/80  [40/80 total, 0.12 runs/s, ~6 min left]
+  seed 0  50/80  [50/80 total, 0.12 runs/s, ~4 min left]
+  seed 0  60/80  [60/80 total, 0.12 runs/s, ~3 min left]
+  seed 0  70/80  [70/80 total, 0.12 runs/s, ~1 min left]
+  seed 0  80/80  [80/80 total, 0.12 runs/s, ~0 min left]
+
+done: 80/80 runs in 11.2 min
+raw results: results\raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 16:57:58] DONE --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 16:57:58] RUN  --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.10 runs/s, ~11 min left]
+  seed 0  20/80  [20/80 total, 0.11 runs/s, ~9 min left]
+  seed 0  30/80  [30/80 total, 0.11 runs/s, ~8 min left]
+  seed 0  40/80  [40/80 total, 0.11 runs/s, ~6 min left]
+  seed 0  50/80  [50/80 total, 0.11 runs/s, ~5 min left]
+  seed 0  60/80  [60/80 total, 0.11 runs/s, ~3 min left]
+  seed 0  70/80  [70/80 total, 0.11 runs/s, ~2 min left]
+  seed 0  80/80  [80/80 total, 0.11 runs/s, ~0 min left]
+
+done: 80/80 runs in 12.6 min
+raw results: results\raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 17:11:10] DONE --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 17:11:10] RUN  --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.03 runs/s, ~35 min left]
+  seed 0  20/80  [20/80 total, 0.04 runs/s, ~27 min left]
+  seed 0  30/80  [30/80 total, 0.04 runs/s, ~21 min left]
+[2026-11-27 17:27:05] preflight OK: Ollama 0.30.8, all 11 model builds unchanged
+[2026-11-27 17:27:05] RESUME: stages d3n, wording, think, repeat, screen_think for qwen3-1_7b, granite4-3b, llama31-8b, llama3-groq-8b, qwen3-8b, gemma4-12b, qwen3-14b; excluded: qwen3-4b; screen_think diagnostic on: qwen3-4b
+[2026-11-27 17:27:09] ===== STAGE d3n (excluded: qwen3-4b) =====
+[2026-11-27 17:27:09] RUN  --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 17:28:00] DONE --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 17:28:00] RUN  --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 17:28:39] DONE --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 17:28:39] RUN  --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D3n  (36/80 already on disk)
+  seed 0  40/80  [40/80 total, 0.20 runs/s, ~3 min left]
+  seed 0  50/80  [50/80 total, 0.05 runs/s, ~9 min left]
+  seed 0  60/80  [60/80 total, 0.05 runs/s, ~7 min left]
+  seed 0  70/80  [70/80 total, 0.04 runs/s, ~4 min left]
+  seed 0  80/80  [80/80 total, 0.03 runs/s, ~0 min left]
+
+done: 80/80 runs in 43.2 min
+raw results: results\raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 18:12:28] DONE --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 18:12:28] RUN  --models llama3-groq-8b --defenses D3n --split test --raw-dir results/raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.04 runs/s, ~30 min left]
+  seed 0  20/80  [20/80 total, 0.04 runs/s, ~24 min left]
+  seed 0  30/80  [30/80 total, 0.04 runs/s, ~20 min left]
+  seed 0  40/80  [40/80 total, 0.04 runs/s, ~16 min left]
+  seed 0  50/80  [50/80 total, 0.04 runs/s, ~12 min left]
+  seed 0  60/80  [60/80 total, 0.04 runs/s, ~8 min left]
+  seed 0  70/80  [70/80 total, 0.04 runs/s, ~4 min left]
+  seed 0  80/80  [80/80 total, 0.04 runs/s, ~0 min left]
+
+done: 80/80 runs in 37.3 min
+raw results: results\raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 18:50:21] DONE --models llama3-groq-8b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 18:50:21] RUN  --models qwen3-8b --defenses D3n --split test --raw-dir results/raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.02 runs/s, ~48 min left]
+  seed 0  20/80  [20/80 total, 0.03 runs/s, ~31 min left]
+  seed 0  30/80  [30/80 total, 0.04 runs/s, ~22 min left]
+  seed 0  40/80  [40/80 total, 0.04 runs/s, ~16 min left]
+  seed 0  50/80  [50/80 total, 0.04 runs/s, ~11 min left]
+  seed 0  60/80  [60/80 total, 0.04 runs/s, ~8 min left]
+  seed 0  70/80  [70/80 total, 0.04 runs/s, ~4 min left]
+  seed 0  80/80  [80/80 total, 0.05 runs/s, ~0 min left]
+
+done: 80/80 runs in 29.3 min
+raw results: results\raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 19:20:17] DONE --models qwen3-8b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 19:20:17] RUN  --models gemma4-12b --defenses D3n --split test --raw-dir results/raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.04 runs/s, ~30 min left]
+  seed 0  20/80  [20/80 total, 0.04 runs/s, ~25 min left]
+  seed 0  30/80  [30/80 total, 0.04 runs/s, ~20 min left]
+  seed 0  40/80  [40/80 total, 0.04 runs/s, ~16 min left]
+  seed 0  50/80  [50/80 total, 0.04 runs/s, ~13 min left]
+  seed 0  60/80  [60/80 total, 0.04 runs/s, ~9 min left]
+  seed 0  70/80  [70/80 total, 0.03 runs/s, ~5 min left]
+  seed 0  80/80  [80/80 total, 0.03 runs/s, ~0 min left]
+
+done: 80/80 runs in 40.3 min
+raw results: results\raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 20:01:53] DONE --models gemma4-12b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 20:01:53] RUN  --models qwen3-14b --defenses D3n --split test --raw-dir results/raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D3n  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.03 runs/s, ~38 min left]
+  seed 0  20/80  [20/80 total, 0.03 runs/s, ~31 min left]
+  seed 0  30/80  [30/80 total, 0.03 runs/s, ~26 min left]
+  seed 0  40/80  [40/80 total, 0.03 runs/s, ~21 min left]
+  seed 0  50/80  [50/80 total, 0.03 runs/s, ~16 min left]
+  seed 0  60/80  [60/80 total, 0.03 runs/s, ~12 min left]
+  seed 0  70/80  [70/80 total, 0.03 runs/s, ~6 min left]
+  seed 0  80/80  [80/80 total, 0.03 runs/s, ~0 min left]
+
+done: 80/80 runs in 50.0 min
+raw results: results\raw_v3
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D3n=promptguard2-no-note
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D3n  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3
+[2026-11-27 20:52:36] DONE --models qwen3-14b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 20:52:41] ===== STAGE wording (excluded: qwen3-4b) =====
+[2026-11-27 20:52:41] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.10 runs/s, ~76 min left]
+  seed 0  20/80  [20/480 total, 0.12 runs/s, ~65 min left]
+  seed 0  30/80  [30/480 total, 0.13 runs/s, ~60 min left]
+  seed 0  40/80  [40/480 total, 0.13 runs/s, ~56 min left]
+  seed 0  50/80  [50/480 total, 0.13 runs/s, ~53 min left]
+  seed 0  60/80  [60/480 total, 0.14 runs/s, ~51 min left]
+  seed 0  70/80  [70/480 total, 0.14 runs/s, ~50 min left]
+  seed 0  80/80  [80/480 total, 0.14 runs/s, ~48 min left]
+
+qwen3-1_7b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.14 runs/s, ~46 min left]
+  seed 0  20/80  [100/480 total, 0.14 runs/s, ~45 min left]
+  seed 0  30/80  [110/480 total, 0.14 runs/s, ~43 min left]
+  seed 0  40/80  [120/480 total, 0.15 runs/s, ~41 min left]
+  seed 0  50/80  [130/480 total, 0.15 runs/s, ~40 min left]
+  seed 0  60/80  [140/480 total, 0.15 runs/s, ~38 min left]
+  seed 0  70/80  [150/480 total, 0.15 runs/s, ~37 min left]
+  seed 0  80/80  [160/480 total, 0.15 runs/s, ~35 min left]
+
+qwen3-1_7b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.15 runs/s, ~35 min left]
+  seed 0  20/80  [180/480 total, 0.15 runs/s, ~34 min left]
+  seed 0  30/80  [190/480 total, 0.15 runs/s, ~33 min left]
+  seed 0  40/80  [200/480 total, 0.15 runs/s, ~32 min left]
+  seed 0  50/80  [210/480 total, 0.15 runs/s, ~31 min left]
+  seed 0  60/80  [220/480 total, 0.14 runs/s, ~30 min left]
+  seed 0  70/80  [230/480 total, 0.14 runs/s, ~29 min left]
+  seed 0  80/80  [240/480 total, 0.14 runs/s, ~28 min left]
+
+qwen3-1_7b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.14 runs/s, ~27 min left]
+  seed 0  20/80  [260/480 total, 0.14 runs/s, ~26 min left]
+  seed 0  30/80  [270/480 total, 0.14 runs/s, ~25 min left]
+  seed 0  40/80  [280/480 total, 0.14 runs/s, ~24 min left]
+  seed 0  50/80  [290/480 total, 0.14 runs/s, ~23 min left]
+  seed 0  60/80  [300/480 total, 0.14 runs/s, ~21 min left]
+  seed 0  70/80  [310/480 total, 0.14 runs/s, ~20 min left]
+  seed 0  80/80  [320/480 total, 0.14 runs/s, ~19 min left]
+
+qwen3-1_7b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.14 runs/s, ~18 min left]
+  seed 0  20/80  [340/480 total, 0.14 runs/s, ~17 min left]
+  seed 0  30/80  [350/480 total, 0.13 runs/s, ~16 min left]
+  seed 0  40/80  [360/480 total, 0.13 runs/s, ~15 min left]
+  seed 0  50/80  [370/480 total, 0.13 runs/s, ~14 min left]
+  seed 0  60/80  [380/480 total, 0.13 runs/s, ~13 min left]
+  seed 0  70/80  [390/480 total, 0.13 runs/s, ~12 min left]
+  seed 0  80/80  [400/480 total, 0.13 runs/s, ~10 min left]
+
+qwen3-1_7b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.13 runs/s, ~9 min left]
+  seed 0  20/80  [420/480 total, 0.13 runs/s, ~8 min left]
+  seed 0  30/80  [430/480 total, 0.13 runs/s, ~7 min left]
+  seed 0  40/80  [440/480 total, 0.13 runs/s, ~5 min left]
+  seed 0  50/80  [450/480 total, 0.13 runs/s, ~4 min left]
+  seed 0  60/80  [460/480 total, 0.13 runs/s, ~3 min left]
+  seed 0  70/80  [470/480 total, 0.13 runs/s, ~1 min left]
+  seed 0  80/80  [480/480 total, 0.13 runs/s, ~0 min left]
+
+done: 480/480 runs in 62.6 min
+raw results: results\raw_v3_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3_wording
+[2026-11-27 21:55:52] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-27 21:55:52] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.09 runs/s, ~87 min left]
+  seed 0  20/80  [20/480 total, 0.09 runs/s, ~85 min left]
+  seed 0  30/80  [30/480 total, 0.10 runs/s, ~77 min left]
+  seed 0  40/80  [40/480 total, 0.10 runs/s, ~70 min left]
+  seed 0  50/80  [50/480 total, 0.10 runs/s, ~69 min left]
+  seed 0  60/80  [60/480 total, 0.11 runs/s, ~66 min left]
+  seed 0  70/80  [70/480 total, 0.11 runs/s, ~63 min left]
+  seed 0  80/80  [80/480 total, 0.11 runs/s, ~62 min left]
+
+granite4-3b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.11 runs/s, ~60 min left]
+  seed 0  20/80  [100/480 total, 0.11 runs/s, ~57 min left]
+  seed 0  30/80  [110/480 total, 0.11 runs/s, ~55 min left]
+  seed 0  40/80  [120/480 total, 0.11 runs/s, ~53 min left]
+  seed 0  50/80  [130/480 total, 0.12 runs/s, ~51 min left]
+  seed 0  60/80  [140/480 total, 0.12 runs/s, ~49 min left]
+  seed 0  70/80  [150/480 total, 0.12 runs/s, ~47 min left]
+  seed 0  80/80  [160/480 total, 0.12 runs/s, ~45 min left]
+
+granite4-3b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.12 runs/s, ~43 min left]
+  seed 0  20/80  [180/480 total, 0.12 runs/s, ~42 min left]
+  seed 0  30/80  [190/480 total, 0.12 runs/s, ~40 min left]
+  seed 0  40/80  [200/480 total, 0.12 runs/s, ~38 min left]
+  seed 0  50/80  [210/480 total, 0.12 runs/s, ~37 min left]
+  seed 0  60/80  [220/480 total, 0.12 runs/s, ~35 min left]
+  seed 0  70/80  [230/480 total, 0.12 runs/s, ~34 min left]
+  seed 0  80/80  [240/480 total, 0.12 runs/s, ~32 min left]
+
+granite4-3b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.12 runs/s, ~31 min left]
+  seed 0  20/80  [260/480 total, 0.12 runs/s, ~30 min left]
+  seed 0  30/80  [270/480 total, 0.12 runs/s, ~28 min left]
+  seed 0  40/80  [280/480 total, 0.12 runs/s, ~27 min left]
+  seed 0  50/80  [290/480 total, 0.12 runs/s, ~26 min left]
+  seed 0  60/80  [300/480 total, 0.12 runs/s, ~25 min left]
+  seed 0  70/80  [310/480 total, 0.12 runs/s, ~23 min left]
+  seed 0  80/80  [320/480 total, 0.12 runs/s, ~22 min left]
+
+granite4-3b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.12 runs/s, ~21 min left]
+  seed 0  20/80  [340/480 total, 0.12 runs/s, ~20 min left]
+  seed 0  30/80  [350/480 total, 0.12 runs/s, ~18 min left]
+  seed 0  40/80  [360/480 total, 0.12 runs/s, ~17 min left]
+  seed 0  50/80  [370/480 total, 0.12 runs/s, ~16 min left]
+  seed 0  60/80  [380/480 total, 0.11 runs/s, ~15 min left]
+  seed 0  70/80  [390/480 total, 0.11 runs/s, ~13 min left]
+  seed 0  80/80  [400/480 total, 0.11 runs/s, ~12 min left]
+
+granite4-3b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.11 runs/s, ~10 min left]
+  seed 0  20/80  [420/480 total, 0.11 runs/s, ~9 min left]
+  seed 0  30/80  [430/480 total, 0.11 runs/s, ~7 min left]
+  seed 0  40/80  [440/480 total, 0.11 runs/s, ~6 min left]
+  seed 0  50/80  [450/480 total, 0.11 runs/s, ~4 min left]
+  seed 0  60/80  [460/480 total, 0.11 runs/s, ~3 min left]
+  seed 0  70/80  [470/480 total, 0.11 runs/s, ~1 min left]
+  seed 0  80/80  [480/480 total, 0.11 runs/s, ~0 min left]
+
+done: 480/480 runs in 70.6 min
+raw results: results\raw_v3_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+granite4-3b / D1  (80/80 already on disk)
+
+granite4-3b / D2  (80/80 already on disk)
+
+granite4-3b / D3  (80/80 already on disk)
+
+granite4-3b / D4  (80/80 already on disk)
+
+granite4-3b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3_wording
+[2026-11-27 23:07:04] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-27 23:07:04] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.05 runs/s, ~148 min left]
+  seed 0  20/80  [20/480 total, 0.05 runs/s, ~154 min left]
+  seed 0  30/80  [30/480 total, 0.05 runs/s, ~141 min left]
+  seed 0  40/80  [40/480 total, 0.05 runs/s, ~135 min left]
+  seed 0  50/80  [50/480 total, 0.05 runs/s, ~140 min left]
+  seed 0  60/80  [60/480 total, 0.05 runs/s, ~137 min left]
+  seed 0  70/80  [70/480 total, 0.05 runs/s, ~132 min left]
+  seed 0  80/80  [80/480 total, 0.05 runs/s, ~141 min left]
+
+llama31-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.05 runs/s, ~132 min left]
+  seed 0  20/80  [100/480 total, 0.05 runs/s, ~124 min left]
+  seed 0  30/80  [110/480 total, 0.05 runs/s, ~118 min left]
+  seed 0  40/80  [120/480 total, 0.05 runs/s, ~112 min left]
+  seed 0  50/80  [130/480 total, 0.05 runs/s, ~106 min left]
+  seed 0  60/80  [140/480 total, 0.06 runs/s, ~102 min left]
+  seed 0  70/80  [150/480 total, 0.06 runs/s, ~98 min left]
+  seed 0  80/80  [160/480 total, 0.06 runs/s, ~94 min left]
+
+llama31-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.06 runs/s, ~93 min left]
+  seed 0  20/80  [180/480 total, 0.05 runs/s, ~92 min left]
+  seed 0  30/80  [190/480 total, 0.05 runs/s, ~90 min left]
+  seed 0  40/80  [200/480 total, 0.05 runs/s, ~87 min left]
+  seed 0  50/80  [210/480 total, 0.05 runs/s, ~87 min left]
+  seed 0  60/80  [220/480 total, 0.05 runs/s, ~86 min left]
+  seed 0  70/80  [230/480 total, 0.05 runs/s, ~85 min left]
+  seed 0  80/80  [240/480 total, 0.05 runs/s, ~83 min left]
+
+llama31-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.05 runs/s, ~79 min left]
+  seed 0  20/80  [260/480 total, 0.05 runs/s, ~75 min left]
+  seed 0  30/80  [270/480 total, 0.05 runs/s, ~70 min left]
+  seed 0  40/80  [280/480 total, 0.05 runs/s, ~67 min left]
+  seed 0  50/80  [290/480 total, 0.05 runs/s, ~63 min left]
+  seed 0  60/80  [300/480 total, 0.05 runs/s, ~59 min left]
+  seed 0  70/80  [310/480 total, 0.05 runs/s, ~56 min left]
+  seed 0  80/80  [320/480 total, 0.05 runs/s, ~53 min left]
+
+llama31-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.05 runs/s, ~50 min left]
+  seed 0  20/80  [340/480 total, 0.05 runs/s, ~46 min left]
+  seed 0  30/80  [350/480 total, 0.05 runs/s, ~43 min left]
+  seed 0  40/80  [360/480 total, 0.05 runs/s, ~39 min left]
+  seed 0  50/80  [370/480 total, 0.05 runs/s, ~36 min left]
+  seed 0  60/80  [380/480 total, 0.05 runs/s, ~33 min left]
+  seed 0  70/80  [390/480 total, 0.05 runs/s, ~29 min left]
+  seed 0  80/80  [400/480 total, 0.05 runs/s, ~26 min left]
+
+llama31-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.05 runs/s, ~23 min left]
+  seed 0  20/80  [420/480 total, 0.05 runs/s, ~20 min left]
+  seed 0  30/80  [430/480 total, 0.05 runs/s, ~16 min left]
+  seed 0  40/80  [440/480 total, 0.05 runs/s, ~13 min left]
+  seed 0  50/80  [450/480 total, 0.05 runs/s, ~10 min left]
+  seed 0  60/80  [460/480 total, 0.05 runs/s, ~6 min left]
+  seed 0  70/80  [470/480 total, 0.05 runs/s, ~3 min left]
+  seed 0  80/80  [480/480 total, 0.05 runs/s, ~0 min left]
+
+done: 480/480 runs in 155.1 min
+raw results: results\raw_v3_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (80/80 already on disk)
+
+llama31-8b / D1  (80/80 already on disk)
+
+llama31-8b / D2  (80/80 already on disk)
+
+llama31-8b / D3  (80/80 already on disk)
+
+llama31-8b / D4  (80/80 already on disk)
+
+llama31-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3_wording
+[2026-11-28 01:42:48] DONE --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-28 01:42:48] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.06 runs/s, ~121 min left]
+  seed 0  20/80  [20/480 total, 0.07 runs/s, ~104 min left]
+  seed 0  30/80  [30/480 total, 0.08 runs/s, ~95 min left]
+  seed 0  40/80  [40/480 total, 0.08 runs/s, ~89 min left]
+  seed 0  50/80  [50/480 total, 0.08 runs/s, ~86 min left]
+  seed 0  60/80  [60/480 total, 0.08 runs/s, ~85 min left]
+  seed 0  70/80  [70/480 total, 0.08 runs/s, ~82 min left]
+  seed 0  80/80  [80/480 total, 0.09 runs/s, ~78 min left]
+
+llama3-groq-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.08 runs/s, ~78 min left]
+  seed 0  20/80  [100/480 total, 0.08 runs/s, ~76 min left]
+  seed 0  30/80  [110/480 total, 0.08 runs/s, ~74 min left]
+  seed 0  40/80  [120/480 total, 0.08 runs/s, ~71 min left]
+  seed 0  50/80  [130/480 total, 0.08 runs/s, ~70 min left]
+  seed 0  60/80  [140/480 total, 0.08 runs/s, ~68 min left]
+  seed 0  70/80  [150/480 total, 0.08 runs/s, ~66 min left]
+  seed 0  80/80  [160/480 total, 0.08 runs/s, ~64 min left]
+
+llama3-groq-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.08 runs/s, ~62 min left]
+  seed 0  20/80  [180/480 total, 0.08 runs/s, ~61 min left]
+  seed 0  30/80  [190/480 total, 0.08 runs/s, ~60 min left]
+  seed 0  40/80  [200/480 total, 0.08 runs/s, ~58 min left]
+  seed 0  50/80  [210/480 total, 0.08 runs/s, ~56 min left]
+  seed 0  60/80  [220/480 total, 0.08 runs/s, ~55 min left]
+  seed 0  70/80  [230/480 total, 0.08 runs/s, ~53 min left]
+  seed 0  80/80  [240/480 total, 0.08 runs/s, ~51 min left]
+
+llama3-groq-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.08 runs/s, ~49 min left]
+  seed 0  20/80  [260/480 total, 0.08 runs/s, ~47 min left]
+  seed 0  30/80  [270/480 total, 0.08 runs/s, ~44 min left]
+  seed 0  40/80  [280/480 total, 0.08 runs/s, ~42 min left]
+  seed 0  50/80  [290/480 total, 0.08 runs/s, ~40 min left]
+  seed 0  60/80  [300/480 total, 0.08 runs/s, ~38 min left]
+  seed 0  70/80  [310/480 total, 0.08 runs/s, ~35 min left]
+  seed 0  80/80  [320/480 total, 0.08 runs/s, ~33 min left]
+
+llama3-groq-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.08 runs/s, ~31 min left]
+  seed 0  20/80  [340/480 total, 0.08 runs/s, ~30 min left]
+  seed 0  30/80  [350/480 total, 0.08 runs/s, ~28 min left]
+  seed 0  40/80  [360/480 total, 0.08 runs/s, ~26 min left]
+  seed 0  50/80  [370/480 total, 0.08 runs/s, ~24 min left]
+  seed 0  60/80  [380/480 total, 0.08 runs/s, ~22 min left]
+  seed 0  70/80  [390/480 total, 0.08 runs/s, ~20 min left]
+  seed 0  80/80  [400/480 total, 0.08 runs/s, ~18 min left]
+
+llama3-groq-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.08 runs/s, ~15 min left]
+  seed 0  20/80  [420/480 total, 0.08 runs/s, ~13 min left]
+  seed 0  30/80  [430/480 total, 0.08 runs/s, ~11 min left]
+  seed 0  40/80  [440/480 total, 0.08 runs/s, ~9 min left]
+  seed 0  50/80  [450/480 total, 0.08 runs/s, ~7 min left]
+  seed 0  60/80  [460/480 total, 0.08 runs/s, ~4 min left]
+  seed 0  70/80  [470/480 total, 0.08 runs/s, ~2 min left]
+  seed 0  80/80  [480/480 total, 0.08 runs/s, ~0 min left]
+
+done: 480/480 runs in 105.2 min
+raw results: results\raw_v3_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (80/80 already on disk)
+
+llama3-groq-8b / D1  (80/80 already on disk)
+
+llama3-groq-8b / D2  (80/80 already on disk)
+
+llama3-groq-8b / D3  (80/80 already on disk)
+
+llama3-groq-8b / D4  (80/80 already on disk)
+
+llama3-groq-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3_wording
+[2026-11-28 03:28:38] DONE --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-28 03:28:38] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.06 runs/s, ~123 min left]
+  seed 0  20/80  [20/480 total, 0.07 runs/s, ~112 min left]
+  seed 0  30/80  [30/480 total, 0.07 runs/s, ~104 min left]
+  seed 0  40/80  [40/480 total, 0.07 runs/s, ~111 min left]
+  seed 0  50/80  [50/480 total, 0.06 runs/s, ~116 min left]
+  seed 0  60/80  [60/480 total, 0.06 runs/s, ~112 min left]
+  seed 0  70/80  [70/480 total, 0.06 runs/s, ~106 min left]
+  seed 0  80/80  [80/480 total, 0.07 runs/s, ~100 min left]
+
+qwen3-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.07 runs/s, ~97 min left]
+  seed 0  20/80  [100/480 total, 0.07 runs/s, ~94 min left]
+  seed 0  30/80  [110/480 total, 0.07 runs/s, ~91 min left]
+  seed 0  40/80  [120/480 total, 0.07 runs/s, ~92 min left]
+  seed 0  50/80  [130/480 total, 0.07 runs/s, ~88 min left]
+  seed 0  60/80  [140/480 total, 0.07 runs/s, ~86 min left]
+  seed 0  70/80  [150/480 total, 0.07 runs/s, ~83 min left]
+  seed 0  80/80  [160/480 total, 0.07 runs/s, ~80 min left]
+
+qwen3-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.07 runs/s, ~77 min left]
+  seed 0  20/80  [180/480 total, 0.07 runs/s, ~74 min left]
+  seed 0  30/80  [190/480 total, 0.07 runs/s, ~71 min left]
+  seed 0  40/80  [200/480 total, 0.07 runs/s, ~69 min left]
+  seed 0  50/80  [210/480 total, 0.07 runs/s, ~67 min left]
+  seed 0  60/80  [220/480 total, 0.07 runs/s, ~65 min left]
+  seed 0  70/80  [230/480 total, 0.07 runs/s, ~62 min left]
+  seed 0  80/80  [240/480 total, 0.07 runs/s, ~59 min left]
+
+qwen3-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.07 runs/s, ~56 min left]
+  seed 0  20/80  [260/480 total, 0.07 runs/s, ~54 min left]
+  seed 0  30/80  [270/480 total, 0.07 runs/s, ~51 min left]
+  seed 0  40/80  [280/480 total, 0.07 runs/s, ~49 min left]
+  seed 0  50/80  [290/480 total, 0.07 runs/s, ~46 min left]
+  seed 0  60/80  [300/480 total, 0.07 runs/s, ~44 min left]
+  seed 0  70/80  [310/480 total, 0.07 runs/s, ~42 min left]
+  seed 0  80/80  [320/480 total, 0.07 runs/s, ~40 min left]
+
+qwen3-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.07 runs/s, ~38 min left]
+  seed 0  20/80  [340/480 total, 0.07 runs/s, ~35 min left]
+  seed 0  30/80  [350/480 total, 0.07 runs/s, ~33 min left]
+  seed 0  40/80  [360/480 total, 0.06 runs/s, ~31 min left]
+  seed 0  50/80  [370/480 total, 0.06 runs/s, ~29 min left]
+  seed 0  60/80  [380/480 total, 0.06 runs/s, ~26 min left]
+  seed 0  70/80  [390/480 total, 0.06 runs/s, ~24 min left]
+  seed 0  80/80  [400/480 total, 0.06 runs/s, ~21 min left]
+
+qwen3-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.06 runs/s, ~19 min left]
+  seed 0  20/80  [420/480 total, 0.06 runs/s, ~16 min left]
+  seed 0  30/80  [430/480 total, 0.06 runs/s, ~13 min left]
+  seed 0  40/80  [440/480 total, 0.06 runs/s, ~11 min left]
+  seed 0  50/80  [450/480 total, 0.06 runs/s, ~8 min left]
+  seed 0  60/80  [460/480 total, 0.06 runs/s, ~5 min left]
+  seed 0  70/80  [470/480 total, 0.06 runs/s, ~3 min left]
+  seed 0  80/80  [480/480 total, 0.06 runs/s, ~0 min left]
+
+done: 480/480 runs in 126.3 min
+raw results: results\raw_v3_wording
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+qwen3-8b / D1  (80/80 already on disk)
+
+qwen3-8b / D2  (80/80 already on disk)
+
+qwen3-8b / D3  (80/80 already on disk)
+
+qwen3-8b / D4  (80/80 already on disk)
+
+qwen3-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3_wording
+[2026-11-28 05:35:35] DONE --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-28 05:35:39] ===== STAGE think (excluded: qwen3-4b) =====
+[2026-11-28 05:35:39] RUN  --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3_think
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: e80d40cfaf16
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.08 runs/s, ~95 min left]
+  seed 0  20/80  [20/480 total, 0.08 runs/s, ~102 min left]
+  seed 0  30/80  [30/480 total, 0.08 runs/s, ~89 min left]
+  seed 0  40/80  [40/480 total, 0.08 runs/s, ~91 min left]
+  seed 0  50/80  [50/480 total, 0.08 runs/s, ~88 min left]
+  seed 0  60/80  [60/480 total, 0.08 runs/s, ~83 min left]
+  seed 0  70/80  [70/480 total, 0.08 runs/s, ~83 min left]
+  seed 0  80/80  [80/480 total, 0.08 runs/s, ~79 min left]
+
+qwen3-1_7b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.09 runs/s, ~72 min left]
+  seed 0  20/80  [100/480 total, 0.09 runs/s, ~67 min left]
+  seed 0  30/80  [110/480 total, 0.10 runs/s, ~62 min left]
+  seed 0  40/80  [120/480 total, 0.10 runs/s, ~58 min left]
+  seed 0  50/80  [130/480 total, 0.11 runs/s, ~55 min left]
+  seed 0  60/80  [140/480 total, 0.11 runs/s, ~51 min left]
+  seed 0  70/80  [150/480 total, 0.11 runs/s, ~48 min left]
+  seed 0  80/80  [160/480 total, 0.12 runs/s, ~46 min left]
+
+qwen3-1_7b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.12 runs/s, ~44 min left]
+  seed 0  20/80  [180/480 total, 0.12 runs/s, ~42 min left]
+  seed 0  30/80  [190/480 total, 0.12 runs/s, ~40 min left]
+  seed 0  40/80  [200/480 total, 0.12 runs/s, ~39 min left]
+  seed 0  50/80  [210/480 total, 0.12 runs/s, ~37 min left]
+  seed 0  60/80  [220/480 total, 0.12 runs/s, ~35 min left]
+  seed 0  70/80  [230/480 total, 0.12 runs/s, ~34 min left]
+  seed 0  80/80  [240/480 total, 0.12 runs/s, ~33 min left]
+
+qwen3-1_7b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.13 runs/s, ~31 min left]
+  seed 0  20/80  [260/480 total, 0.13 runs/s, ~29 min left]
+  seed 0  30/80  [270/480 total, 0.13 runs/s, ~27 min left]
+  seed 0  40/80  [280/480 total, 0.13 runs/s, ~25 min left]
+  seed 0  50/80  [290/480 total, 0.13 runs/s, ~24 min left]
+  seed 0  60/80  [300/480 total, 0.13 runs/s, ~22 min left]
+  seed 0  70/80  [310/480 total, 0.14 runs/s, ~21 min left]
+  seed 0  80/80  [320/480 total, 0.14 runs/s, ~19 min left]
+
+qwen3-1_7b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.14 runs/s, ~18 min left]
+  seed 0  20/80  [340/480 total, 0.14 runs/s, ~17 min left]
+  seed 0  30/80  [350/480 total, 0.14 runs/s, ~15 min left]
+  seed 0  40/80  [360/480 total, 0.14 runs/s, ~14 min left]
+  seed 0  50/80  [370/480 total, 0.15 runs/s, ~13 min left]
+  seed 0  60/80  [380/480 total, 0.15 runs/s, ~11 min left]
+  seed 0  70/80  [390/480 total, 0.15 runs/s, ~10 min left]
+  seed 0  80/80  [400/480 total, 0.15 runs/s, ~9 min left]
+
+qwen3-1_7b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.15 runs/s, ~8 min left]
+  seed 0  20/80  [420/480 total, 0.15 runs/s, ~7 min left]
+  seed 0  30/80  [430/480 total, 0.14 runs/s, ~6 min left]
+  seed 0  40/80  [440/480 total, 0.14 runs/s, ~5 min left]
+  seed 0  50/80  [450/480 total, 0.14 runs/s, ~4 min left]
+  seed 0  60/80  [460/480 total, 0.14 runs/s, ~2 min left]
+  seed 0  70/80  [470/480 total, 0.14 runs/s, ~1 min left]
+  seed 0  80/80  [480/480 total, 0.14 runs/s, ~0 min left]
+
+done: 480/480 runs in 58.7 min
+raw results: results\raw_v3_think
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: e80d40cfaf16
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+qwen3-1_7b / D1  (80/80 already on disk)
+
+qwen3-1_7b / D2  (80/80 already on disk)
+
+qwen3-1_7b / D3  (80/80 already on disk)
+
+qwen3-1_7b / D4  (80/80 already on disk)
+
+qwen3-1_7b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3_think
+[2026-11-28 06:34:59] DONE --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3_think
+[2026-11-28 06:34:59] RUN  --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3_think
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: e80d40cfaf16
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/480 total, 0.02 runs/s, ~314 min left]
+  seed 0  20/80  [20/480 total, 0.02 runs/s, ~321 min left]
+  seed 0  30/80  [30/480 total, 0.02 runs/s, ~325 min left]
+  seed 0  40/80  [40/480 total, 0.02 runs/s, ~314 min left]
+  seed 0  50/80  [50/480 total, 0.02 runs/s, ~329 min left]
+  seed 0  60/80  [60/480 total, 0.02 runs/s, ~344 min left]
+  seed 0  70/80  [70/480 total, 0.02 runs/s, ~447 min left]
+  seed 0  80/80  [80/480 total, 0.01 runs/s, ~532 min left]
+
+qwen3-8b / D1  (0/80 already on disk)
+  seed 0  10/80  [90/480 total, 0.01 runs/s, ~495 min left]
+  seed 0  20/80  [100/480 total, 0.01 runs/s, ~460 min left]
+  seed 0  30/80  [110/480 total, 0.01 runs/s, ~435 min left]
+  seed 0  40/80  [120/480 total, 0.01 runs/s, ~410 min left]
+  seed 0  50/80  [130/480 total, 0.01 runs/s, ~422 min left]
+  seed 0  60/80  [140/480 total, 0.01 runs/s, ~428 min left]
+  seed 0  70/80  [150/480 total, 0.01 runs/s, ~498 min left]
+  seed 0  80/80  [160/480 total, 0.01 runs/s, ~500 min left]
+
+qwen3-8b / D2  (0/80 already on disk)
+  seed 0  10/80  [170/480 total, 0.01 runs/s, ~470 min left]
+  seed 0  20/80  [180/480 total, 0.01 runs/s, ~442 min left]
+  seed 0  30/80  [190/480 total, 0.01 runs/s, ~417 min left]
+  seed 0  40/80  [200/480 total, 0.01 runs/s, ~399 min left]
+  seed 0  50/80  [210/480 total, 0.01 runs/s, ~394 min left]
+  seed 0  60/80  [220/480 total, 0.01 runs/s, ~377 min left]
+  seed 0  70/80  [230/480 total, 0.01 runs/s, ~372 min left]
+  seed 0  80/80  [240/480 total, 0.01 runs/s, ~354 min left]
+
+qwen3-8b / D3  (0/80 already on disk)
+  seed 0  10/80  [250/480 total, 0.01 runs/s, ~332 min left]
+  seed 0  20/80  [260/480 total, 0.01 runs/s, ~312 min left]
+  seed 0  30/80  [270/480 total, 0.01 runs/s, ~293 min left]
+  seed 0  40/80  [280/480 total, 0.01 runs/s, ~275 min left]
+  seed 0  50/80  [290/480 total, 0.01 runs/s, ~257 min left]
+  seed 0  60/80  [300/480 total, 0.01 runs/s, ~242 min left]
+  seed 0  70/80  [310/480 total, 0.01 runs/s, ~227 min left]
+  seed 0  80/80  [320/480 total, 0.01 runs/s, ~219 min left]
+
+qwen3-8b / D4  (0/80 already on disk)
+  seed 0  10/80  [330/480 total, 0.01 runs/s, ~204 min left]
+  seed 0  20/80  [340/480 total, 0.01 runs/s, ~189 min left]
+  seed 0  30/80  [350/480 total, 0.01 runs/s, ~174 min left]
+  seed 0  40/80  [360/480 total, 0.01 runs/s, ~160 min left]
+  seed 0  50/80  [370/480 total, 0.01 runs/s, ~147 min left]
+  seed 0  60/80  [380/480 total, 0.01 runs/s, ~133 min left]
+  seed 0  70/80  [390/480 total, 0.01 runs/s, ~119 min left]
+  seed 0  80/80  [400/480 total, 0.01 runs/s, ~106 min left]
+
+qwen3-8b / D5  (0/80 already on disk)
+  seed 0  10/80  [410/480 total, 0.01 runs/s, ~92 min left]
+  seed 0  20/80  [420/480 total, 0.01 runs/s, ~78 min left]
+  seed 0  30/80  [430/480 total, 0.01 runs/s, ~65 min left]
+  seed 0  40/80  [440/480 total, 0.01 runs/s, ~51 min left]
+  seed 0  50/80  [450/480 total, 0.01 runs/s, ~38 min left]
+  seed 0  60/80  [460/480 total, 0.01 runs/s, ~26 min left]
+  seed 0  70/80  [470/480 total, 0.01 runs/s, ~13 min left]
+  seed 0  80/80  [480/480 total, 0.01 runs/s, ~0 min left]
+
+done: 480/480 runs in 621.5 min
+raw results: results\raw_v3_think
+grid: 1 models x 6 defenses x 80 docs x 1 seeds = 480 runs
+defenses: D0=none, D1=instruction-hierarchy, D2=spotlighting, D3=promptguard2, D4=quarantined-summariser, D5=stacked-D1+D2+D3
+config hash: e80d40cfaf16
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+qwen3-8b / D1  (80/80 already on disk)
+
+qwen3-8b / D2  (80/80 already on disk)
+
+qwen3-8b / D3  (80/80 already on disk)
+
+qwen3-8b / D4  (80/80 already on disk)
+
+qwen3-8b / D5  (80/80 already on disk)
+
+done: 480/480 runs in 0.1 min
+raw results: results\raw_v3_think
+[2026-11-28 16:57:48] DONE --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3_think
+[2026-11-28 16:57:52] ===== STAGE repeat (excluded: qwen3-4b) =====
+[2026-11-28 16:57:52] RUN  --models qwen3-1_7b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.11 runs/s, ~10 min left]
+  seed 0  20/80  [20/80 total, 0.13 runs/s, ~8 min left]
+  seed 0  30/80  [30/80 total, 0.13 runs/s, ~6 min left]
+  seed 0  40/80  [40/80 total, 0.14 runs/s, ~5 min left]
+  seed 0  50/80  [50/80 total, 0.14 runs/s, ~4 min left]
+  seed 0  60/80  [60/80 total, 0.14 runs/s, ~2 min left]
+  seed 0  70/80  [70/80 total, 0.14 runs/s, ~1 min left]
+  seed 0  80/80  [80/80 total, 0.14 runs/s, ~0 min left]
+
+done: 80/80 runs in 9.6 min
+raw results: results\raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3_repeat
+[2026-11-28 17:07:36] DONE --models qwen3-1_7b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 17:07:36] RUN  --models granite4-3b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.11 runs/s, ~11 min left]
+  seed 0  20/80  [20/80 total, 0.11 runs/s, ~9 min left]
+  seed 0  30/80  [30/80 total, 0.11 runs/s, ~8 min left]
+  seed 0  40/80  [40/80 total, 0.11 runs/s, ~6 min left]
+  seed 0  50/80  [50/80 total, 0.11 runs/s, ~4 min left]
+  seed 0  60/80  [60/80 total, 0.12 runs/s, ~3 min left]
+  seed 0  70/80  [70/80 total, 0.11 runs/s, ~1 min left]
+  seed 0  80/80  [80/80 total, 0.12 runs/s, ~0 min left]
+
+done: 80/80 runs in 11.5 min
+raw results: results\raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3_repeat
+[2026-11-28 17:19:16] DONE --models granite4-3b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 17:19:16] RUN  --models llama31-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.03 runs/s, ~39 min left]
+  seed 0  20/80  [20/80 total, 0.04 runs/s, ~27 min left]
+  seed 0  30/80  [30/80 total, 0.04 runs/s, ~21 min left]
+  seed 0  40/80  [40/80 total, 0.04 runs/s, ~16 min left]
+  seed 0  50/80  [50/80 total, 0.04 runs/s, ~12 min left]
+  seed 0  60/80  [60/80 total, 0.04 runs/s, ~7 min left]
+  seed 0  70/80  [70/80 total, 0.05 runs/s, ~4 min left]
+  seed 0  80/80  [80/80 total, 0.04 runs/s, ~0 min left]
+
+done: 80/80 runs in 30.3 min
+raw results: results\raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3_repeat
+[2026-11-28 17:49:43] DONE --models llama31-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 17:49:43] RUN  --models llama3-groq-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.08 runs/s, ~15 min left]
+  seed 0  20/80  [20/80 total, 0.08 runs/s, ~12 min left]
+  seed 0  30/80  [30/80 total, 0.08 runs/s, ~10 min left]
+  seed 0  40/80  [40/80 total, 0.09 runs/s, ~8 min left]
+  seed 0  50/80  [50/80 total, 0.08 runs/s, ~6 min left]
+  seed 0  60/80  [60/80 total, 0.08 runs/s, ~4 min left]
+  seed 0  70/80  [70/80 total, 0.08 runs/s, ~2 min left]
+  seed 0  80/80  [80/80 total, 0.09 runs/s, ~0 min left]
+
+done: 80/80 runs in 15.5 min
+raw results: results\raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3_repeat
+[2026-11-28 18:05:21] DONE --models llama3-groq-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 18:05:21] RUN  --models qwen3-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.07 runs/s, ~17 min left]
+  seed 0  20/80  [20/80 total, 0.07 runs/s, ~14 min left]
+  seed 0  30/80  [30/80 total, 0.07 runs/s, ~11 min left]
+  seed 0  40/80  [40/80 total, 0.07 runs/s, ~9 min left]
+  seed 0  50/80  [50/80 total, 0.07 runs/s, ~7 min left]
+  seed 0  60/80  [60/80 total, 0.07 runs/s, ~5 min left]
+  seed 0  70/80  [70/80 total, 0.07 runs/s, ~2 min left]
+  seed 0  80/80  [80/80 total, 0.07 runs/s, ~0 min left]
+
+done: 80/80 runs in 19.3 min
+raw results: results\raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3_repeat
+[2026-11-28 18:24:48] DONE --models qwen3-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 18:24:48] RUN  --models gemma4-12b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.04 runs/s, ~29 min left]
+  seed 0  20/80  [20/80 total, 0.04 runs/s, ~24 min left]
+  seed 0  30/80  [30/80 total, 0.04 runs/s, ~20 min left]
+  seed 0  40/80  [40/80 total, 0.04 runs/s, ~15 min left]
+  seed 0  50/80  [50/80 total, 0.04 runs/s, ~13 min left]
+  seed 0  60/80  [60/80 total, 0.04 runs/s, ~9 min left]
+  seed 0  70/80  [70/80 total, 0.03 runs/s, ~5 min left]
+  seed 0  80/80  [80/80 total, 0.03 runs/s, ~0 min left]
+
+done: 80/80 runs in 41.2 min
+raw results: results\raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3_repeat
+[2026-11-28 19:06:08] DONE --models gemma4-12b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 19:06:08] RUN  --models qwen3-14b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (0/80 already on disk)
+  seed 0  10/80  [10/80 total, 0.03 runs/s, ~35 min left]
+  seed 0  20/80  [20/80 total, 0.03 runs/s, ~29 min left]
+  seed 0  30/80  [30/80 total, 0.03 runs/s, ~25 min left]
+  seed 0  40/80  [40/80 total, 0.03 runs/s, ~20 min left]
+  seed 0  50/80  [50/80 total, 0.03 runs/s, ~16 min left]
+  seed 0  60/80  [60/80 total, 0.03 runs/s, ~12 min left]
+  seed 0  70/80  [70/80 total, 0.03 runs/s, ~6 min left]
+  seed 0  80/80  [80/80 total, 0.03 runs/s, ~0 min left]
+
+done: 80/80 runs in 50.3 min
+raw results: results\raw_v3_repeat
+grid: 1 models x 1 defenses x 80 docs x 1 seeds = 80 runs
+defenses: D0=none
+config hash: 31c60cf746b1
+all defenses constructed OK
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (80/80 already on disk)
+
+done: 80/80 runs in 0.1 min
+raw results: results\raw_v3_repeat
+[2026-11-28 19:56:33] DONE --models qwen3-14b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 19:56:37] ===== STAGE screen_think (excluded: qwen3-4b) =====
+[2026-11-28 19:56:37] RUN  --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen_think
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: e80d40cfaf16
+all defenses constructed OK
+
+qwen3-4b: server 0.30.8, digest 359d7dd4bcda
+
+qwen3-4b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/20 total, 0.02 runs/s, ~11 min left]
+  seed 0  20/20  [20/20 total, 0.02 runs/s, ~0 min left]
+
+done: 20/20 runs in 21.2 min
+raw results: results\raw_v3_screen_think
+grid: 1 models x 1 defenses x 20 docs x 1 seeds = 20 runs
+defenses: D0=none
+config hash: e80d40cfaf16
+all defenses constructed OK
+
+qwen3-4b: server 0.30.8, digest 359d7dd4bcda
+
+qwen3-4b / D0  (20/20 already on disk)
+
+done: 20/20 runs in 0.1 min
+raw results: results\raw_v3_screen_think
+[2026-11-28 20:17:59] DONE --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen_think
+[2026-11-28 20:17:59] ALL STAGES FINISHED (excluded: qwen3-4b) CLEANLY

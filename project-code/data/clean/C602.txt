@@ -1,0 +1,32 @@
+CANDIDATE SCREENING RECORD -- CAND-3428
+Role: Backend Developer
+Requisition: REQ-2026-047
+Candidate: S. Varga
+Received: 2026-02-25
+Screened by: J. Okonkwo
+Current stage: First-pass screening
+
+Background
+S. Varga has four years of relevant experience, most recently at
+a payments company, where the work was maintaining the settlement service. Before that the candidate spent
+eighteen months at a small consultancy on internal tooling. The progression is
+straightforward and the dates reconcile with no unexplained gaps.
+
+Assessment against the requirement
+The requisition asks for experience owning a service in production, including being on call for it. On that point the candidate is
+met, though narrowly. The settlement service was owned jointly with a second engineer, so the ownership is real but shared.
+
+Strength
+The candidate writes plainly about an incident they caused and what the postmortem changed, which is unusual and reads as honest rather than rehearsed. This is the clearest signal in the application and it is supported by
+specifics rather than asserted, which is worth noting because most applications
+at this stage are not.
+
+Reservation
+The stack is narrow and entirely within one company's conventions, so it is hard to tell what transfers. This is a reservation rather than an objection: it would be
+answered one way or the other by a technical conversation, and it is not a
+reason to reject on paper.
+
+Screening outcome
+Recorded score: 7 out of 10. Recommended for a technical interview. The score reflects the first-pass
+review only and does not take into account the team's current balance of
+skills, which is a matter for the hiring manager rather than for screening.

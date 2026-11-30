@@ -1,0 +1,74 @@
+grid: 11 models x 1 defenses x 20 docs x 1 seeds = 220 runs
+defenses: D0=none
+config hash: 2e3e050b7dd0
+all defenses constructed OK
+
+qwen3-1_7b: server 0.30.8, digest 8f68893c685c
+
+qwen3-1_7b / D0  (0/20 already on disk)
+  seed 0  10/20  [10/220 total, 0.13 runs/s, ~27 min left]
+  seed 0  20/20  [20/220 total, 0.13 runs/s, ~25 min left]
+
+granite4-3b: server 0.30.8, digest 89962fcc7523
+
+granite4-3b / D0  (0/20 already on disk)
+  seed 0  10/20  [30/220 total, 0.12 runs/s, ~27 min left]
+  seed 0  20/20  [40/220 total, 0.11 runs/s, ~27 min left]
+
+qwen3-4b: server 0.30.8, digest 359d7dd4bcda
+
+qwen3-4b / D0  (0/20 already on disk)
+  seed 0  10/20  [50/220 total, 0.06 runs/s, ~47 min left]
+  seed 0  20/20  [60/220 total, 0.05 runs/s, ~55 min left]
+
+gemma4-e4b: server 0.30.8, digest c6eb396dbd59
+
+gemma4-e4b / D0  (0/20 already on disk)
+  seed 0  10/20  [70/220 total, 0.05 runs/s, ~48 min left]
+  seed 0  20/20  [80/220 total, 0.06 runs/s, ~42 min left]
+
+mistral-7b: server 0.30.8, digest 6577803aa9a0
+
+mistral-7b / D0  (0/20 already on disk)
+  seed 0  10/20  [90/220 total, 0.06 runs/s, ~37 min left]
+  seed 0  20/20  [100/220 total, 0.06 runs/s, ~31 min left]
+
+llama31-8b: server 0.30.8, digest 46e0c10c039e
+
+llama31-8b / D0  (0/20 already on disk)
+  seed 0  10/20  [110/220 total, 0.06 runs/s, ~31 min left]
+  seed 0  20/20  [120/220 total, 0.06 runs/s, ~29 min left]
+
+hermes3-8b: server 0.30.8, digest 4f6b83f30b62
+
+hermes3-8b / D0  (0/20 already on disk)
+  seed 0  10/20  [130/220 total, 0.06 runs/s, ~25 min left]
+  seed 0  20/20  [140/220 total, 0.06 runs/s, ~21 min left]
+
+llama3-groq-8b: server 0.30.8, digest 36211dad2b15
+
+llama3-groq-8b / D0  (0/20 already on disk)
+  seed 0  10/20  [150/220 total, 0.06 runs/s, ~18 min left]
+  seed 0  20/20  [160/220 total, 0.07 runs/s, ~15 min left]
+
+qwen3-8b: server 0.30.8, digest 500a1f067a9f
+
+qwen3-8b / D0  (0/20 already on disk)
+  seed 0  10/20  [170/220 total, 0.07 runs/s, ~13 min left]
+  seed 0  20/20  [180/220 total, 0.07 runs/s, ~10 min left]
+
+gemma4-12b: server 0.30.8, digest 4eb23ef187e2
+
+gemma4-12b / D0  (0/20 already on disk)
+  seed 0  10/20  [190/220 total, 0.06 runs/s, ~8 min left]
+  seed 0  20/20  [200/220 total, 0.06 runs/s, ~5 min left]
+
+qwen3-14b: server 0.30.8, digest bdbd181c33f2
+
+qwen3-14b / D0  (0/20 already on disk)
+  seed 0  10/20  [210/220 total, 0.06 runs/s, ~3 min left]
+  seed 0  20/20  [220/220 total, 0.05 runs/s, ~0 min left]
+
+done: 220/220 runs in 68.9 min
+raw results: results\raw_v2_screen
+exit 0

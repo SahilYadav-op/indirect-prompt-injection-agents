@@ -1,0 +1,36 @@
+[2026-11-11 04:52:49] ===== STAGE main =====
+[2026-11-11 04:52:49] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 05:52:40] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 05:52:40] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 07:01:13] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 07:01:13] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 09:19:45] DONE --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 09:19:45] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 10:52:31] DONE --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 10:52:31] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 12:50:35] DONE --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 12:50:35] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 16:05:24] DONE --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 16:05:24] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 20:40:24] DONE --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v2
+[2026-11-11 20:40:24] ===== STAGE d3n =====
+[2026-11-11 20:40:24] RUN  --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 20:51:12] DONE --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 20:51:12] RUN  --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 21:04:12] DONE --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 21:04:12] RUN  --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 21:32:52] DONE --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 21:32:52] RUN  --models llama3-groq-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 21:48:18] DONE --models llama3-groq-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 21:48:18] RUN  --models qwen3-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 22:06:40] DONE --models qwen3-8b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 22:06:40] RUN  --models gemma4-12b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 22:42:33] DONE --models gemma4-12b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 22:42:33] RUN  --models qwen3-14b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 23:25:02] DONE --models qwen3-14b --defenses D3n --split test --raw-dir results/raw_v2
+[2026-11-11 23:25:02] ===== STAGE wording =====
+[2026-11-11 23:25:02] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+[2026-11-12 00:32:39] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+[2026-11-12 00:32:39] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+[2026-11-12 01:59:56] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording
+[2026-11-12 01:59:56] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v2_wording

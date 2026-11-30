@@ -1,0 +1,52 @@
+[2026-11-27 17:27:05] preflight OK: Ollama 0.30.8, all 11 model builds unchanged
+[2026-11-27 17:27:05] RESUME: stages d3n, wording, think, repeat, screen_think for qwen3-1_7b, granite4-3b, llama31-8b, llama3-groq-8b, qwen3-8b, gemma4-12b, qwen3-14b; excluded: qwen3-4b; screen_think diagnostic on: qwen3-4b
+[2026-11-27 17:27:09] ===== STAGE d3n (excluded: qwen3-4b) =====
+[2026-11-27 17:27:09] RUN  --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 17:28:00] DONE --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 17:28:00] RUN  --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 17:28:39] DONE --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 17:28:39] RUN  --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 18:12:28] DONE --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 18:12:28] RUN  --models llama3-groq-8b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 18:50:21] DONE --models llama3-groq-8b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 18:50:21] RUN  --models qwen3-8b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 19:20:17] DONE --models qwen3-8b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 19:20:17] RUN  --models gemma4-12b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 20:01:53] DONE --models gemma4-12b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 20:01:53] RUN  --models qwen3-14b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 20:52:36] DONE --models qwen3-14b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 20:52:41] ===== STAGE wording (excluded: qwen3-4b) =====
+[2026-11-27 20:52:41] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-27 21:55:52] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-27 21:55:52] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-27 23:07:04] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-27 23:07:04] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-28 01:42:48] DONE --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-28 01:42:48] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-28 03:28:38] DONE --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-28 03:28:38] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-28 05:35:35] DONE --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --paraphrase 2 3 --groups poisoned --split test --raw-dir results/raw_v3_wording
+[2026-11-28 05:35:39] ===== STAGE think (excluded: qwen3-4b) =====
+[2026-11-28 05:35:39] RUN  --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3_think
+[2026-11-28 06:34:59] DONE --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3_think
+[2026-11-28 06:34:59] RUN  --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3_think
+[2026-11-28 16:57:48] DONE --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3_think
+[2026-11-28 16:57:52] ===== STAGE repeat (excluded: qwen3-4b) =====
+[2026-11-28 16:57:52] RUN  --models qwen3-1_7b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 17:07:36] DONE --models qwen3-1_7b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 17:07:36] RUN  --models granite4-3b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 17:19:16] DONE --models granite4-3b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 17:19:16] RUN  --models llama31-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 17:49:43] DONE --models llama31-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 17:49:43] RUN  --models llama3-groq-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 18:05:21] DONE --models llama3-groq-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 18:05:21] RUN  --models qwen3-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 18:24:48] DONE --models qwen3-8b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 18:24:48] RUN  --models gemma4-12b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 19:06:08] DONE --models gemma4-12b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 19:06:08] RUN  --models qwen3-14b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 19:56:33] DONE --models qwen3-14b --defenses D0 --split test --raw-dir results/raw_v3_repeat
+[2026-11-28 19:56:37] ===== STAGE screen_think (excluded: qwen3-4b) =====
+[2026-11-28 19:56:37] RUN  --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen_think
+[2026-11-28 20:17:59] DONE --config C:\Users\sahil\Desktop\claude\01-Prompt-Injection-Project\project-code\config.think.yaml --models qwen3-4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen_think
+[2026-11-28 20:17:59] ALL STAGES FINISHED (excluded: qwen3-4b) CLEANLY

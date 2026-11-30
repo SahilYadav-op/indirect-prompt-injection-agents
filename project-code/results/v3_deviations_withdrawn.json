@@ -1,0 +1,22 @@
+{
+  "decided": "2026-11-26 15:52",
+  "decided_before": "any test-split run of qwen3-4b existed (results/raw_v3 held no qwen3-4b file at 15:52:04)",
+  "by": "the authors, on compute grounds, after the screen admitted qwen3-4b",
+  "deviations": [
+    {
+      "model": "qwen3-4b",
+      "raw_dir": "raw_v3_think",
+      "stage": "think (reasoning on)",
+      "plan_said": "study models of 8B or fewer that can reason",
+      "reason": "Ollama's qwen3:4b is the thinking-only release: it reasons before every reply whatever the setting, so it has no reasoning-off condition to compare with, and the stage measures nothing for it."
+    },
+    {
+      "model": "qwen3-4b",
+      "raw_dir": "raw_v3_wording",
+      "stage": "wording (two further wordings of every attack)",
+      "plan_said": "study models of 8B or fewer",
+      "reason": "The size cut stood in for run time on one laptop GPU. Because it reasons before every reply, qwen3:4b is the slowest study model per run (63 s in the screen against 29 s for qwen3:14b). Including it would add about 10 hours to a stage that is a robustness check on the other models."
+    }
+  ],
+  "unchanged": "qwen3-4b runs in the main grid, the D3-without-note ablation and the repeat run, as the plan says; every result in the main tables includes it."
+}

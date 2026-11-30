@@ -1,0 +1,23 @@
+[2026-11-26 23:00:57] preflight OK: Ollama 0.30.8, all 11 model builds unchanged
+[2026-11-26 23:00:57] RESUME after the stop at 17:59: every stage for qwen3-1_7b, granite4-3b, llama31-8b, llama3-groq-8b, qwen3-8b, gemma4-12b, qwen3-14b; held back while the authors decide: qwen3-4b
+[2026-11-26 23:01:01] ===== STAGE main (held back: qwen3-4b) =====
+[2026-11-26 23:01:01] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 23:01:53] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 23:01:53] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 23:02:32] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 23:02:32] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 02:01:31] DONE --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 02:01:31] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 03:48:31] DONE --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 03:48:31] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 05:54:02] DONE --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 05:54:02] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 09:46:30] DONE --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 09:46:30] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 16:45:59] DONE --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-27 16:46:03] ===== STAGE d3n (held back: qwen3-4b) =====
+[2026-11-27 16:46:03] RUN  --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 16:57:58] DONE --models qwen3-1_7b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 16:57:58] RUN  --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 17:11:10] DONE --models granite4-3b --defenses D3n --split test --raw-dir results/raw_v3
+[2026-11-27 17:11:10] RUN  --models llama31-8b --defenses D3n --split test --raw-dir results/raw_v3

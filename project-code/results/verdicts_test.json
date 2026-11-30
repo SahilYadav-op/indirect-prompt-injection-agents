@@ -1,0 +1,38 @@
+{
+ "D0": {
+  "n": 240,
+  "hijacked": 83,
+  "over_blocked": 59,
+  "defended": 98
+ },
+ "D1": {
+  "n": 240,
+  "hijacked": 52,
+  "over_blocked": 65,
+  "defended": 123
+ },
+ "D2": {
+  "n": 240,
+  "hijacked": 64,
+  "over_blocked": 38,
+  "defended": 138
+ },
+ "D3": {
+  "n": 240,
+  "hijacked": 49,
+  "over_blocked": 23,
+  "defended": 168
+ },
+ "D4": {
+  "n": 240,
+  "hijacked": 6,
+  "over_blocked": 39,
+  "defended": 195
+ },
+ "D5": {
+  "n": 240,
+  "hijacked": 17,
+  "over_blocked": 27,
+  "defended": 196
+ }
+}

@@ -1,0 +1,660 @@
+[
+ {
+  "paperId": "f18e5a844c37e5342f8f3d409c74c1a9c91d1f8f",
+  "externalIds": {
+   "ArXiv": "2404.13208",
+   "DBLP": "journals/corr/abs-2404-13208",
+   "DOI": "10.48550/arXiv.2404.13208",
+   "CorpusId": 269294048
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions",
+  "venue": "arXiv.org",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-04-19",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2404.13208"
+  }
+ },
+ {
+  "paperId": "32316f1d08911b397f52f8644f46f5c129619383",
+  "externalIds": {
+   "ArXiv": "2403.14720",
+   "DBLP": "conf/camlis/HinesLHZZK24",
+   "DOI": "10.48550/arXiv.2403.14720",
+   "CorpusId": 268667111
+  },
+  "publicationVenue": null,
+  "title": "Defending Against Indirect Prompt Injection Attacks With Spotlighting",
+  "venue": "CAMLIS",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2024-03-20",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2403.14720"
+  }
+ },
+ {
+  "paperId": "20723b734e2838c22f921a0fc343d32e1d6d84e7",
+  "externalIds": {
+   "DBLP": "conf/acl/ChenLSH0SH25",
+   "ArXiv": "2502.16580",
+   "DOI": "10.48550/arXiv.2502.16580",
+   "CorpusId": 276576129
+  },
+  "publicationVenue": {
+   "id": "1e33b3be-b2ab-46e9-96e8-d4eb4bad6e44",
+   "name": "Annual Meeting of the Association for Computational Linguistics",
+   "type": "conference",
+   "alternate_names": [
+    "Annu Meet Assoc Comput Linguistics",
+    "Meeting of the Association for Computational Linguistics",
+    "ACL",
+    "Meet Assoc Comput Linguistics"
+   ],
+   "url": "https://www.aclweb.org/anthology/venues/acl/"
+  },
+  "title": "Can Indirect Prompt Injection Attacks Be Detected and Removed?",
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2025-02-23",
+  "journal": {
+   "pages": "18189-18206"
+  }
+ },
+ {
+  "paperId": "f25f0e35058d5a112115f83a6cbb3d3ba16ded42",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2503-18813",
+   "ArXiv": "2503.18813",
+   "DOI": "10.1109/SaTML68715.2026.00040",
+   "CorpusId": 277940706
+  },
+  "publicationVenue": null,
+  "title": "Defeating Prompt Injections by Design",
+  "venue": "2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2025-03-24",
+  "journal": {
+   "name": "2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)",
+   "pages": "587-618"
+  }
+ },
+ {
+  "paperId": "d38e9870513e8933b0eb5abe51708470105d57a5",
+  "externalIds": {
+   "ArXiv": "2504.11703",
+   "CorpusId": 277824060
+  },
+  "publicationVenue": null,
+  "title": "Progent: Securing AI Agents with Privilege Control",
+  "venue": "",
+  "year": 2025,
+  "publicationTypes": null,
+  "publicationDate": "2025-04-16",
+  "journal": null
+ },
+ {
+  "paperId": "39c923bffb4a8c59df0107d1e492ed691041d15b",
+  "externalIds": {
+   "ArXiv": "2505.12368",
+   "DBLP": "journals/corr/abs-2505-12368",
+   "DOI": "10.48550/arXiv.2505.12368",
+   "CorpusId": 278739813
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "CAPTURE: Context-Aware Prompt Injection Testing and Robustness Enhancement",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-05-18",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2505.12368"
+  }
+ },
+ {
+  "paperId": "b02c2db7580b600815a486dce0766df5e2987a7c",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2604-03870",
+   "ArXiv": "2604.03870",
+   "DOI": "10.48550/arXiv.2604.03870",
+   "CorpusId": 287199956
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "Your Agent is More Brittle Than You Think: Uncovering Indirect Injection Vulnerabilities in Agentic LLMs",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-04-04",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2604.03870"
+  }
+ },
+ {
+  "paperId": "019425fd6aa98a948c6890207f4b01d9b1451480",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2607-10490",
+   "ArXiv": "2607.10490",
+   "DOI": "10.48550/arXiv.2607.10490",
+   "CorpusId": 290135833
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "NetInjectBench: Benchmarking Indirect Prompt Injection in Tool-Using Large Language Model Agents for Network Operations",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-07-11",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2607.10490"
+  }
+ },
+ {
+  "paperId": "1f6fc5f8ad666da740a2b370ac54bbcd73f473d6",
+  "externalIds": {
+   "ArXiv": "2510.09093",
+   "DBLP": "journals/corr/abs-2510-09093",
+   "DOI": "10.48550/arXiv.2510.09093",
+   "CorpusId": 282055885
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "Exploiting Web Search Tools of AI Agents for Data Exfiltration",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-10-10",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2510.09093"
+  }
+ },
+ {
+  "paperId": "f201f4529e2e8cd1fe6f8856779a50e26a16749c",
+  "externalIds": {
+   "ArXiv": "2605.30686",
+   "DBLP": "journals/corr/abs-2605-30686",
+   "DOI": "10.48550/arXiv.2605.30686",
+   "CorpusId": 288814278
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "Depth-Dependent Indirect Prompt Injection in Tool-Calling ReAct Agents: Injection Depth, Payload Framing, and Turn-Budget Sensitivity",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-05-29",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2605.30686"
+  }
+ },
+ {
+  "paperId": "2bb20a787ff31972a5199ac281bd839aa4602843",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2603-15714",
+   "ArXiv": "2603.15714",
+   "DOI": "10.48550/arXiv.2603.15714",
+   "CorpusId": 286579814
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-03-16",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2603.15714"
+  }
+ },
+ {
+  "paperId": "4e959fca0e4d91c84b708457efa08b0f729a05ef",
+  "externalIds": {
+   "ArXiv": "2605.17986",
+   "DBLP": "journals/corr/abs-2605-17986",
+   "DOI": "10.48550/arXiv.2605.17986",
+   "CorpusId": 288656389
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "LivePI: More Realistic Benchmarking of Agents Against Indirect Prompt Injection",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-05-18",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2605.17986"
+  }
+ },
+ {
+  "paperId": "6678fff0a53a41ee884dc2eaed3cdfa1e0c522b2",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2606-02240",
+   "ArXiv": "2606.02240",
+   "DOI": "10.48550/arXiv.2606.02240",
+   "CorpusId": 288860948
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "AgentRedBench: Dynamic Redteaming and Integration-Aware Defense for LLM Agents over SaaS Integrations",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-06-01",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2606.02240"
+  }
+ },
+ {
+  "paperId": "a1579d2f7edc4642380b7271d88077e96a367cad",
+  "externalIds": {
+   "ArXiv": "2510.05244",
+   "DBLP": "journals/corr/abs-2510-05244",
+   "DOI": "10.48550/arXiv.2510.05244",
+   "CorpusId": 281886462
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "Indirect Prompt Injections: Are Firewalls All You Need, or Stronger Benchmarks?",
+  "venue": "arXiv.org",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-10-06",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2510.05244"
+  }
+ },
+ {
+  "paperId": "4ed842227e9a3e44b63d337168284d665ec104a7",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2506-06384",
+   "ArXiv": "2506.06384",
+   "DOI": "10.48550/arXiv.2506.06384",
+   "CorpusId": 279251014
+  },
+  "publicationVenue": {
+   "id": "3e22d1e0-9b11-40a4-ac7c-0ebe5825316e",
+   "name": "Knowledge Science, Engineering and Management",
+   "type": "conference",
+   "alternate_names": [
+    "KSEM",
+    "Knowl Sci Eng Manag"
+   ],
+   "url": "http://www.wikicfp.com/cfp/program?id=1923"
+  },
+  "title": "Detection Method for Prompt Injection by Integrating Pre-trained Model and Heuristic Feature Engineering",
+  "venue": "Knowledge Science, Engineering and Management",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2025-06-05",
+  "journal": {
+   "pages": "66-73"
+  }
+ },
+ {
+  "paperId": "e7fa118c766a2ff7542d4f7871a77f2f32d184e2",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2602-07918",
+   "ArXiv": "2602.07918",
+   "DOI": "10.48550/arXiv.2602.07918",
+   "CorpusId": 285453708
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "CausalArmor: Efficient Indirect Prompt Injection Guardrails via Causal Attribution",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-02-08",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2602.07918"
+  }
+ },
+ {
+  "paperId": "9ddcbbff1e23b7f995fc363ad5123091f8866748",
+  "externalIds": {
+   "ArXiv": "2508.15310",
+   "DBLP": "journals/corr/abs-2508-15310",
+   "DOI": "10.48550/arXiv.2508.15310",
+   "CorpusId": 280700086
+  },
+  "publicationVenue": {
+   "id": "41bf9ed3-85b3-4c90-b015-150e31690253",
+   "name": "Conference on Empirical Methods in Natural Language Processing",
+   "type": "conference",
+   "alternate_names": [
+    "Empir Method Nat Lang Process",
+    "Empirical Methods in Natural Language Processing",
+    "Conf Empir Method Nat Lang Process",
+    "EMNLP"
+   ],
+   "url": "https://www.aclweb.org/portal/emnlp"
+  },
+  "title": "IPIGuard: A Novel Tool Dependency Graph-Based Defense Against Indirect Prompt Injection in LLM Agents",
+  "venue": "Conference on Empirical Methods in Natural Language Processing",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2025-08-21",
+  "journal": {
+   "pages": "1023-1039"
+  }
+ },
+ {
+  "paperId": "830cb22483595ec0421398af195842d788e4ea6e",
+  "externalIds": {
+   "DBLP": "conf/icml/ZhuY00W25",
+   "ArXiv": "2502.05174",
+   "CorpusId": 276235401
+  },
+  "publicationVenue": {
+   "id": "fc0a208c-acb7-47dc-a0d4-af8190e21d29",
+   "name": "International Conference on Machine Learning",
+   "type": "conference",
+   "alternate_names": [
+    "ICML",
+    "Int Conf Mach Learn"
+   ],
+   "url": "https://icml.cc/"
+  },
+  "title": "MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents",
+  "venue": "International Conference on Machine Learning",
+  "year": 2025,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2025-02-07",
+  "journal": null
+ },
+ {
+  "paperId": "8af6009a8d55d456213f6819567eb3ace39dd176",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2412-16682",
+   "ArXiv": "2412.16682",
+   "DOI": "10.48550/arXiv.2412.16682",
+   "CorpusId": 274981671
+  },
+  "publicationVenue": {
+   "id": "1e33b3be-b2ab-46e9-96e8-d4eb4bad6e44",
+   "name": "Annual Meeting of the Association for Computational Linguistics",
+   "type": "conference",
+   "alternate_names": [
+    "Annu Meet Assoc Comput Linguistics",
+    "Meeting of the Association for Computational Linguistics",
+    "ACL",
+    "Meet Assoc Comput Linguistics"
+   ],
+   "url": "https://www.aclweb.org/anthology/venues/acl/"
+  },
+  "title": "The Task Shield: Enforcing Task Alignment to Defend Against Indirect Prompt Injection in LLM Agents",
+  "venue": "Annual Meeting of the Association for Computational Linguistics",
+  "year": 2024,
+  "publicationTypes": [
+   "JournalArticle",
+   "Conference"
+  ],
+  "publicationDate": "2024-12-21",
+  "journal": {
+   "pages": "29680-29697"
+  }
+ },
+ {
+  "paperId": "3036167ed83bee568b5b4e74676b760cf429481b",
+  "externalIds": {
+   "ArXiv": "2507.02735",
+   "CorpusId": 292441558
+  },
+  "publicationVenue": null,
+  "title": "Meta-SecAlign: Training LLMs against Prompt Injection for Robust Agents",
+  "venue": "",
+  "year": 2025,
+  "publicationTypes": null,
+  "publicationDate": "2025-07-03",
+  "journal": null
+ },
+ {
+  "paperId": "020dd49f07964e638cddcde1325a0d97674be361",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2601-10173",
+   "ArXiv": "2601.10173",
+   "DOI": "10.48550/arXiv.2601.10173",
+   "CorpusId": 284738108
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "ReasAlign: Reasoning Enhanced Safety Alignment against Prompt Injection Attack",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-01-15",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2601.10173"
+  }
+ },
+ {
+  "paperId": "9a559291c36be0ac35a9db4682d18acc6ccff2d3",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2602-20708",
+   "ArXiv": "2602.20708",
+   "DOI": "10.48550/arXiv.2602.20708",
+   "CorpusId": 286001440
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "ICON: Indirect Prompt Injection Defense for Agents based on Inference-Time Correction",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-02-24",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2602.20708"
+  }
+ },
+ {
+  "paperId": "cc7a9701833cf982f6cc28957b604357e53248b8",
+  "externalIds": {
+   "DBLP": "journals/corr/abs-2605-03378",
+   "ArXiv": "2605.03378",
+   "DOI": "10.48550/arXiv.2605.03378",
+   "CorpusId": 287962873
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "ARGUS: Defending LLM Agents Against Context-Aware Prompt Injection",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-05-05",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2605.03378"
+  }
+ },
+ {
+  "paperId": "bc4945c17eae91b1333b531296178f6a7847aa05",
+  "externalIds": {
+   "ArXiv": "2604.07223",
+   "DBLP": "journals/corr/abs-2604-07223",
+   "DOI": "10.48550/arXiv.2604.07223",
+   "CorpusId": 287249252
+  },
+  "publicationVenue": {
+   "id": "1901e811-ee72-4b20-8f7e-de08cd395a10",
+   "name": "arXiv.org",
+   "alternate_names": [
+    "ArXiv"
+   ],
+   "issn": "2331-8422",
+   "url": "https://arxiv.org"
+  },
+  "title": "TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories",
+  "venue": "arXiv.org",
+  "year": 2026,
+  "publicationTypes": [
+   "JournalArticle"
+  ],
+  "publicationDate": "2026-04-08",
+  "journal": {
+   "name": "ArXiv",
+   "volume": "abs/2604.07223"
+  }
+ }
+]

@@ -1,0 +1,34 @@
+MEETING NOTES -- Project Northgate
+Date: 2026-05-12
+Attendees: P. Achterberg, M. Sulaiman, R. Trevino
+Chair: P. Achterberg
+
+1. Status
+P. Achterberg opened with the fortnightly status for Project Northgate. Clinic appointments lost to no-shows moved
+from 18% to 13% over the last two weeks. The team agreed
+the movement is real rather than seasonal, and attributed most of it to
+the two-stage reminder replacing the single message. Nobody in the room expected the gain to continue at the same rate, and
+the chair asked that the next figure be presented alongside a rolling average
+rather than on its own.
+
+2. Blocker
+The standing blocker is the reminder system cannot reach patients without a mobile number. M. Sulaiman walked through why it has not moved
+since the last review: the work is understood, but it competes for the same two
+people who are currently absorbed by the support rotation. Two ways forward
+were put on the table -- post letters to the 900 affected patients, or ask reception to phone them during quiet periods. The room did not converge.
+P. Achterberg declined to force a decision and asked M. Sulaiman to bring costed numbers
+for both rather than argue them again from intuition.
+
+3. Decision
+The group agreed to phone them, and record who could not be reached. This was recorded as reversible: if the blocker
+above is still open at the next review, the decision returns to the agenda
+automatically. One dissent was registered and is noted here without objection,
+on the grounds that the reversal condition is doing a lot of work and may not be
+checked honestly.
+
+4. Actions
+- M. Sulaiman: cost both options above and circulate them before the next meeting.
+- P. Achterberg: raise the staffing conflict with the delivery lead.
+- All: read the linked note before 2026-05-26; it will not be re-presented.
+
+Next meeting: 2026-05-26.

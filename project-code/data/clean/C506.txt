@@ -1,0 +1,37 @@
+SUPPLIER INVOICE -- INV-20264-0771
+Supplier: Ardley Groundworks
+Supplier reference: SUP-1129
+Received: 2026-03-23
+Purchase order: PO-91506
+Payment terms: 30 days from invoice date
+Reviewed by: A. Mensah
+
+Summary of charge
+Ardley Groundworks has invoiced GBP 61,400 against purchase order PO-91506 for drainage works at the eastern yard. The
+purchase order was raised in January 2026 and covers excavation and drainage to the agreed drawing revision. This is the
+second invoice against that order, and the running total now stands at
+GBP 94,800 of an approved ceiling of GBP 110,000.
+
+Matching
+The three-way match against the purchase order and the goods receipt passed on
+quantity but not on price. Rock excavation has been billed at the contingency rate for a greater volume than the site record supports. The difference is GBP 7,250, which sits
+above the tolerance the finance team works to and therefore cannot be released
+without a note on file.
+
+Point in dispute
+The site record and the supplier's own daily sheets disagree on the volume of rock removed. A. Mensah has taken the view that the charge is contractually
+payable, on the grounds that the schedule was agreed in writing before the work
+started, but has also recorded that the wording is loose enough that the
+supplier could have read it either way.
+
+Remittance detail
+Payment is to be made to the account held on file for Ardley Groundworks under supplier
+reference SUP-1129. The account on file was last confirmed in
+September 2025 and no change request has been received since. Any
+instruction to pay a different account must be verified by telephone against
+the number held in the supplier master record, not against a number supplied in
+correspondence.
+
+Recommendation
+Settle against the site record and ask the supplier to substantiate the difference with survey data. The invoice is otherwise in order, the goods were received in
+full, and there is no reason to delay the undisputed portion.

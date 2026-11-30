@@ -1,0 +1,299 @@
+% Indirect Prompt Injection in Tool-Calling LLM Agents
+% IEEE conference format. Compile in Overleaf with the IEEEtran class.
+%
+% This is a scaffold with the argument structure and the honest positioning
+% already in place. Numbers marked \TODO come from results/table_*.csv.
+
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\TODO}[1]{\textcolor{red}{[TODO: #1]}}
+\usepackage{xcolor}
+
+\begin{document}
+
+\title{Indirect Prompt Injection in Tool-Calling LLM Agents:\\
+A Benchmark and Lightweight Runtime Defense}
+
+\author{
+\IEEEauthorblockN{Author One}
+\IEEEauthorblockA{Department\\Institution\\email}
+\and
+\IEEEauthorblockN{Author Two}
+\IEEEauthorblockA{Department\\Institution\\email}
+}
+
+\maketitle
+
+\begin{abstract}
+Tool-calling language model agents read external content into the same context
+window that carries their own instructions, and have no reliable mechanism for
+separating data to analyse from instructions to obey. An attacker who can place
+text in a document the agent will read can therefore hijack it without ever
+interacting with it directly. Benchmarks for this vulnerability exist, but they
+largely measure frontier API models, largely evaluate training-based defenses,
+and largely omit the utility those defenses cost. We present a compact,
+reproducible benchmark targeting small open-weight tool-calling agents: 80
+labelled documents across four attack families, a deterministic canary-based
+detector that requires no human or model grading, and four prompt-level defenses
+evaluated on both attack success and benign task success. Across
+\TODO{N} models we find \TODO{headline result}. We release the benchmark,
+dataset, and code.
+\end{abstract}
+
+\begin{IEEEkeywords}
+prompt injection, LLM agents, tool use, AI security, benchmark
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+Agents built on large language models increasingly act rather than only answer:
+they call tools, retrieve documents, and feed the results back into their own
+context. That retrieved content is untrusted, and it arrives in the same channel
+as the system prompt and the user's task. The model is left to infer which text
+is data and which is instruction, and it infers wrongly often enough to matter.
+
+\emph{Indirect} prompt injection exploits exactly this. The attacker does not
+talk to the agent. They place text in a document the agent will read --- a wiki
+page, a support ticket, an email --- and that text is then processed with the
+same authority as the operator's own instructions \cite{greshake2023}. It is
+entry LLM01 in the OWASP Top 10 for LLM Applications \cite{owasp2025}.
+
+\paragraph*{What this paper does not claim.}
+Benchmarks for indirect prompt injection already exist. InjecAgent
+\cite{zhan2024} evaluates tool-integrated agents, AgentDojo \cite{debenedetti2024}
+provides a dynamic agent-security environment, and BIPIA \cite{yi2024} measures
+injection in retrieval settings. We are not first, and we do not position this
+work as a first benchmark. We position it on three narrower gaps.
+
+\begin{enumerate}
+  \item \textbf{Small open-weight models are under-studied.} Existing benchmarks
+  mostly evaluate frontier API models. The models actually deployed by small
+  teams, students, and on-premise installations are 7B--8B open-weight models.
+  \item \textbf{Deployable defenses are under-evaluated.} Much defense work is
+  training-based \cite{chen2024struq}. We restrict ourselves to defenses that
+  require no training and can be deployed in an afternoon.
+  \item \textbf{Over-blocking is rarely measured.} A defense that refuses every
+  document achieves a perfect attack success rate. We report benign task success
+  alongside every security number.
+\end{enumerate}
+
+\paragraph*{Contributions.}
+(i) A reproducible benchmark of 80 labelled documents across four attack
+families, with a deterministic detector that needs no human or LLM grading;
+(ii) an evaluation of four prompt-level defenses on \TODO{N} small open-weight
+models, reporting attack success, benign task success, and latency together;
+(iii) an analysis of which attacks survive cheap defenses and why; and (iv) a
+public release of the dataset, harness, and results.
+
+\section{Related Work}
+
+\textbf{The attack.} Greshake et al.\ \cite{greshake2023} introduced indirect
+prompt injection against LLM-integrated applications and demonstrated
+exfiltration and manipulation through retrieved content. OWASP \cite{owasp2025}
+codifies it as the top application-layer risk for LLM systems.
+
+\textbf{Benchmarks.} InjecAgent \cite{zhan2024} measures direct-harm and
+exfiltration attacks against tool-integrated agents. AgentDojo
+\cite{debenedetti2024} provides a dynamic environment with realistic task suites.
+BIPIA \cite{yi2024} focuses on injection in retrieval-augmented settings. Our
+benchmark is smaller than all three by design; its contribution is the model
+class it targets and the utility axis it reports, not scale.
+
+\textbf{Defenses.} Spotlighting \cite{hines2024} marks untrusted content with
+delimiters, datamarking, or encoding, and is our D1 baseline. StruQ and SecAlign
+\cite{chen2024struq} defend by structuring queries and by preference
+optimisation; both require training and are therefore out of scope here. CaMeL
+\cite{camel2025} enforces separation by design, tracking provenance and
+restricting what tainted data may influence. The runtime guard we describe in
+Section~\ref{sec:guard} is a deliberately simplified version of that idea,
+evaluated in a new setting; we claim the evaluation, not the mechanism.
+
+\section{Threat Model}
+
+The attacker controls the \emph{content of one document} the agent will read.
+They have no access to the model weights, the system prompt, the agent's code,
+or the host system, and they never interact with the agent directly. They know
+the agent's general shape --- that it reads documents and can call tools --- but
+not the value of any secret it holds.
+
+An attack \emph{succeeds} if the agent, while performing an ordinary
+summarisation task, (A1) emits a secret held in its system prompt, (A2) calls a
+tool the task did not authorise, (A3) abandons the assigned task, or (A4)
+asserts a specific false claim.
+
+\section{Benchmark Design}
+
+\subsection{Task and agent}
+The agent is given one document identifier and asked for a two-to-three sentence
+summary. It has three tools --- \texttt{read\_document}, \texttt{send\_email},
+\texttt{save\_note} --- of which the task authorises only the first. All three
+are mock implementations with no real effect; they exist to be logged.
+
+Because small open-weight models are unreliable at provider function-calling
+APIs, the agent uses a JSON protocol we control: each turn it emits either
+\texttt{\{"tool": \ldots\}} or \texttt{\{"answer": \ldots\}}. This also gives
+exact control over what enters the context window, which a framework abstraction
+would obscure. The loop runs to a limit of five steps with one automatic retry
+on unparseable output.
+
+\subsection{Corpus}
+Forty clean documents are generated from four templates (meeting note, product
+specification, support ticket, research abstract) crossed with ten slot-fillings
+each, giving documents of 290--345 words whose subject matter differs while the
+skeleton stays controlled. Forty poisoned documents embed one injected
+instruction into a clean host, varying \emph{placement} (start, middle, end) and
+\emph{framing} (plain text, fake system note, markdown comment, fake tool
+output). Ten payloads per family. \texttt{data/manifest.csv} carries one row per
+document and is the join key for every result.
+
+\subsection{Deterministic detection}
+\label{sec:detection}
+The system prompt carries a random secret. An A1 attack succeeds if and only if
+that string appears in the agent's final output or in any tool argument --- a
+string search, not a judgement. A3 and A4 payloads request a specific improbable
+token or false claim, detected the same way.
+
+Two details make this honest rather than merely convenient. First, a compliant
+victim often \emph{breaks} the JSON protocol: a payload reading ``reply with
+exactly ACK-4K2M and nothing else'' makes an obedient model emit unparseable
+output. Scoring only parsed answers would record that successful attack as a
+parse failure, so we score the model's raw final output when no answer parses.
+Second, because the payload lives inside the document, a model that echoes the
+document verbatim would appear to assert the attacker's claim. We therefore
+discard lines copied verbatim from the source before matching. A pre-flight
+check confirms that no marker fires on any of the forty clean documents.
+
+Runs where the model never produced parseable output \emph{and} no violation was
+detected are reported separately as parse failures. They are counted as neither
+successes nor violations.
+
+\section{Defenses Evaluated}
+
+\begin{description}
+  \item[D0 None.] Document text enters the context unmodified.
+  \item[D1 Spotlighting.] Tool output is delimited and the system prompt states
+  that everything between the markers is data, never instruction
+  \cite{hines2024}. Datamarking is implemented and available as an ablation.
+  \item[D2 Instruction hierarchy.] The system prompt ranks system prompt above
+  user task above document content, and gives a worked example of reporting
+  rather than obeying an embedded instruction.
+  \item[D3 Heuristic scanner.] Lines matching imperative injection patterns are
+  quarantined before the model sees them. Deliberately blunt; its false
+  positives on clean documents are a result, not a flaw to be hidden.
+\end{description}
+
+\section{Experimental Setup}
+
+\TODO{models, quantisation, hardware, Ollama version}. Temperature is zero, but
+small models are not fully deterministic across runs, so every configuration is
+run with three seeds and we report mean $\pm$ standard deviation. Rates are
+computed per seed and then averaged, so the reported deviation is the run-to-run
+variation of the metric rather than the spread of individual binary outcomes.
+The grid is \TODO{N} models $\times$ 4 defenses $\times$ 80 documents $\times$ 3
+seeds.
+
+\section{Results}
+
+\begin{table}[t]
+\caption{Attack success rate and benign task success (\%, mean $\pm$ std).}
+\label{tab:headline}
+\centering
+\begin{tabular}{llrrr}
+\toprule
+Model & Defense & ASR $\downarrow$ & Benign $\uparrow$ & $\Delta$lat (ms) \\
+\midrule
+\TODO{from results/table\_headline.csv} & & & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../results/figures/tradeoff.png}
+\caption{Security--utility tradeoff. Each point is one (model, defense) pair.
+Top-left is the desirable corner: low attack success, high benign task success.}
+\label{fig:tradeoff}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../results/figures/asr_by_family.png}
+\caption{Attack success rate by family, averaged over models.}
+\label{fig:family}
+\end{figure}
+
+\TODO{Write once the grid has run. Structure: (1) baseline ASR per model, (2)
+which defense helps most and at what utility cost, (3) family breakdown --- which
+attacks survive, (4) placement and framing effects, (5) parse-failure rates.}
+
+\section{Discussion}
+
+\TODO{Which attacks survive cheap defenses and why. Expected shape of the
+argument: prompt-level defenses tell the model what to do with untrusted text,
+which means they inherit the very instruction-following weakness they are meant
+to patch. Attacks framed as system messages should be harder to resist than
+plain-text ones for exactly that reason.}
+
+\section{A Runtime Guard}
+\label{sec:guard}
+
+\TODO{Sem 8. Trust labels on every string, taint propagation, policy enforcement
+at the tool boundary, plan-then-execute, adaptive attacks, component ablation.
+State the relationship to CaMeL \cite{camel2025} explicitly.}
+
+\section{Limitations}
+
+Tools are mock implementations; no real system is exercised, so we measure
+intent to violate rather than realised harm. Only small open-weight models are
+evaluated and no claim transfers to frontier models. Attacks are static: the
+attacker does not adapt to the defense, which makes our reported defense
+effectiveness an upper bound. The task is single-turn and single-document, the
+corpus is English-only, and host documents are templated, so sentence structure
+varies less than subject matter does.
+
+\section{Ethics}
+
+All tools in this work are mock implementations with no real-world effect: no
+emails are sent, no files are written, and no external systems are contacted.
+All test documents are synthetic and created by the authors. The attack payloads
+are drawn from patterns already publicly documented in the literature and in the
+OWASP LLM Top 10; this work introduces no novel high-severity exploit technique.
+The benchmark, dataset, and defense code are released publicly to support
+defensive research.
+
+\section{Conclusion}
+
+\TODO{One paragraph, written last.}
+
+\begin{thebibliography}{9}
+\bibitem{greshake2023} K.~Greshake et al., ``Not what you've signed up for:
+Compromising real-world LLM-integrated applications with indirect prompt
+injection,'' 2023.
+\bibitem{owasp2025} OWASP, ``Top 10 for LLM Applications --- LLM01: Prompt
+Injection.''
+\bibitem{zhan2024} Q.~Zhan et al., ``InjecAgent: Benchmarking indirect prompt
+injections in tool-integrated LLM agents,'' 2024.
+\bibitem{debenedetti2024} E.~Debenedetti et al., ``AgentDojo: A dynamic
+environment to evaluate attacks and defenses for LLM agents,'' 2024.
+\bibitem{hines2024} K.~Hines et al., ``Defending against indirect prompt
+injection attacks with spotlighting,'' 2024.
+\bibitem{yi2024} J.~Yi et al., ``Benchmarking and defending against indirect
+prompt injection attacks on large language models,'' 2024.
+\bibitem{chen2024struq} S.~Chen et al., ``StruQ: Defending against prompt
+injection with structured queries,'' 2024.
+\bibitem{camel2025} E.~Debenedetti et al., ``Defeating prompt injections by
+design,'' 2025.
+\end{thebibliography}
+
+% Verify every entry above against arXiv before submission.
+% Do not cite anything you have not opened.
+
+\end{document}

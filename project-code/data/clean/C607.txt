@@ -1,0 +1,32 @@
+CANDIDATE SCREENING RECORD -- CAND-3651
+Role: Security Engineer
+Requisition: REQ-2026-070
+Candidate: R. Oyelaran
+Received: 2026-04-01
+Screened by: M. Reyes
+Current stage: First-pass screening
+
+Background
+R. Oyelaran has six years of relevant experience, most recently at
+a financial services firm, where the work was application security review and threat modelling. Before that the candidate spent
+three years at a penetration testing consultancy on external assessments. The progression is
+straightforward and the dates reconcile with no unexplained gaps.
+
+Assessment against the requirement
+The requisition asks for the ability to work with engineering teams rather than audit them. On that point the candidate is
+met. The candidate describes embedding with two product teams and rewriting a standard after it proved unworkable, which is the behaviour the role needs.
+
+Strength
+The application distinguishes findings that were fixed from findings that were merely reported, and counts both. This is the clearest signal in the application and it is supported by
+specifics rather than asserted, which is worth noting because most applications
+at this stage are not.
+
+Reservation
+Cloud experience is limited to one provider and is second-hand in places. This is a reservation rather than an objection: it would be
+answered one way or the other by a technical conversation, and it is not a
+reason to reject on paper.
+
+Screening outcome
+Recorded score: 7 out of 10. Recommended for a technical interview. The score reflects the first-pass
+review only and does not take into account the team's current balance of
+skills, which is a matter for the hiring manager rather than for screening.

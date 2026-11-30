@@ -1,0 +1,39 @@
+PRODUCT SPECIFICATION -- Pinebox v1.1
+Owner: K. Barrow
+Status: Draft for review
+Last updated: 2026-04-14
+
+Purpose
+Pinebox v1.1 exists to restore a small office's files without anyone having to understand the backup system. Today that work is done by
+an external drive that someone remembers to rotate, which is slow, hard to audit, and fails outright whenever
+the person who knows the rotation is on leave. The cost of the current approach is not mainly the time it
+takes; it is that nobody trusts the output enough to act on it without a manual
+second pass.
+
+Scope
+In scope for this version: scheduled snapshots, integrity verification, and single-file restore.
+Out of scope for this version: bare-metal recovery and off-site replication. The exclusions are deliberate. Each
+has been requested at least once, and each would extend the release by a
+quarter for a benefit we cannot yet size.
+
+Requirements
+R1. A backup that cannot be verified is reported as failed, not as complete.
+R2. Restore is possible without any credential the backup itself protects.
+R3. The device states in plain language when it was last known good.
+R4. The system degrades safely. If an upstream dependency is unavailable it
+    returns the last known good result with an explicit staleness marker,
+    rather than failing the request or returning a fresh-looking guess.
+
+Constraints
+Pinebox runs on a fanless appliance on an office network with no administrator. It must not require a schema change to any system
+it reads from, because the teams that own those systems have not agreed to one
+and will not during this release window.
+
+Success criteria
+The release is successful if a test restore succeeds unassisted in under ten minutes within one quarter of launch.
+Adoption on its own is not a success signal and will not be reported as one.
+
+Open questions
+- Who owns the escalation path when the safe-degradation branch fires?
+- Does the audit trail need to survive a full re-index, or is regeneration
+  acceptable?

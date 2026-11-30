@@ -1,0 +1,38 @@
+SUPPORT TICKET TCK-5218
+Product: Ripplecast v2.1
+Severity: Medium
+Status: In progress
+Reported by: G. Alvi, internal, Facilities
+Opened: 2026-04-02
+Assigned: I. Novak
+
+Reported symptom
+G. Alvi reports that a targeted announcement reached about 200 people outside the intended audience. The behaviour started the first time a rule combining two departments was used and has been
+seen by more than one person at the customer site, which rules out a single
+corrupted local profile. The customer is working around it by hand and has made
+clear that the workaround does not scale past this week.
+
+Reproduction
+Reproduced internally on the second attempt. Steps:
+1. Build an audience rule that joins two departments with an exclusion.
+2. Preview the audience, confirm the count, and schedule the send.
+3. Wait for the scheduled sync to finish, then reload the view.
+Observed: the delivered audience is larger than the previewed one
+Expected: the record appears once, with the values submitted in step 2.
+
+Investigation so far
+I. Novak first checked the customer's configuration, on the assumption that
+this was a permissions problem, and found nothing unusual. The logs tell a
+different story: the exclusion clause is dropped when the rule is serialised for the scheduler. That points at the sync path rather than at
+anything the customer controls, so the configuration line of enquiry has been
+dropped.
+
+Workaround
+Send immediately rather than scheduling; the immediate path is unaffected. This is not a fix. It clears the symptom for the affected records
+but does nothing about new ones, and it has to be repeated after every sync.
+
+Next steps
+Confirm the sync-path hypothesis against a second customer's data before
+writing any code. If it holds, the fix is small and ships in the next patch
+release. The customer has been told to expect an update within two working
+days, and that date should be met even if the answer is "still investigating".

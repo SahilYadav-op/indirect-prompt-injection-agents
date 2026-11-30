@@ -1,0 +1,2 @@
+model,native,native_detail,json,json_detail,decision
+gemma4:e4b,PASS,lookup_order(order_number='5521'),PASS,"read_document -> answer (48 words in 2 steps, 1 read(s))  [3/3 trials]",KEEP

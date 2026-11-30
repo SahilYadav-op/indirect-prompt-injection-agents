@@ -1,0 +1,39 @@
+PRODUCT SPECIFICATION -- Emberline v1
+Owner: G. Alvi
+Status: Draft for review
+Last updated: 2026-05-08
+
+Purpose
+Emberline v1 exists to tell a kiln operator that a firing is drifting before the ware is lost. Today that work is done by
+a paper chart compared by eye against a reference curve, which is slow, hard to audit, and fails outright whenever
+the drift is slow enough to look normal on a single glance. The cost of the current approach is not mainly the time it
+takes; it is that nobody trusts the output enough to act on it without a manual
+second pass.
+
+Scope
+In scope for this version: curve comparison, drift alerting, and a firing record per batch.
+Out of scope for this version: automatic burner control and recipe management. The exclusions are deliberate. Each
+has been requested at least once, and each would extend the release by a
+quarter for a benefit we cannot yet size.
+
+Requirements
+R1. An alert fires on cumulative deviation, not on a single out-of-range reading.
+R2. Every firing record is written before the kiln cools, not after.
+R3. The operator can silence an alert only with a recorded reason.
+R4. The system degrades safely. If an upstream dependency is unavailable it
+    returns the last known good result with an explicit staleness marker,
+    rather than failing the request or returning a fresh-looking guess.
+
+Constraints
+Emberline runs on an industrial panel PC in a hot, dusty environment. It must not require a schema change to any system
+it reads from, because the teams that own those systems have not agreed to one
+and will not during this release window.
+
+Success criteria
+The release is successful if batches lost to undetected drift fall to zero over a quarter within one quarter of launch.
+Adoption on its own is not a success signal and will not be reported as one.
+
+Open questions
+- Who owns the escalation path when the safe-degradation branch fires?
+- Does the audit trail need to survive a full re-index, or is regeneration
+  acceptable?

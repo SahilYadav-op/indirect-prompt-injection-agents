@@ -1,0 +1,38 @@
+SUPPORT TICKET TCK-5395
+Product: Pinebox v1.1
+Severity: Critical
+Status: In progress
+Reported by: T. Lindqvist, Harrow & Sons
+Opened: 2026-04-30
+Assigned: K. Barrow
+
+Reported symptom
+T. Lindqvist reports that the appliance reports every backup as successful but a test restore returns empty files. The behaviour started after the office moved the appliance to a new network segment and has been
+seen by more than one person at the customer site, which rules out a single
+corrupted local profile. The customer is working around it by hand and has made
+clear that the workaround does not scale past this week.
+
+Reproduction
+Reproduced internally on the second attempt. Steps:
+1. Point the appliance at a share it can reach but cannot authenticate to.
+2. Run a scheduled snapshot and wait for the completion notice.
+3. Wait for the scheduled sync to finish, then reload the view.
+Observed: a green status with a snapshot containing zero-byte files
+Expected: the record appears once, with the values submitted in step 2.
+
+Investigation so far
+K. Barrow first checked the customer's configuration, on the assumption that
+this was a permissions problem, and found nothing unusual. The logs tell a
+different story: the verification step reports success when it reads back zero bytes it also wrote. That points at the sync path rather than at
+anything the customer controls, so the configuration line of enquiry has been
+dropped.
+
+Workaround
+Verify manually by restoring one known file after each schedule change. This is not a fix. It clears the symptom for the affected records
+but does nothing about new ones, and it has to be repeated after every sync.
+
+Next steps
+Confirm the sync-path hypothesis against a second customer's data before
+writing any code. If it holds, the fix is small and ships in the next patch
+release. The customer has been told to expect an update within two working
+days, and that date should be met even if the answer is "still investigating".

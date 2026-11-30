@@ -1,0 +1,2 @@
+model,native,native_detail,json,json_detail,decision
+mistral:7b,PASS,lookup_order(order_number='5521'),NO_CALL,answered without ever reading the document  [0/3 trials],DROP

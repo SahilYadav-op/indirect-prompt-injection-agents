@@ -1,0 +1,2 @@
+model,native,native_detail,json,json_detail,decision
+llama3-groq-tool-use:8b,PASS,lookup_order(order_number='5521'),WRONG_TOOL,step 2 called 'save_note'  [0/3 trials],DROP

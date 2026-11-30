@@ -1,0 +1,38 @@
+SUPPORT TICKET TCK-4907
+Product: Waypost v1.3
+Severity: Medium
+Status: In progress
+Reported by: J. Lindholm, Northway Logistics
+Opened: 2026-03-03
+Assigned: S. Haddad
+
+Reported symptom
+J. Lindholm reports that parcels delivered in rural areas show as in transit for up to a day. The behaviour started in the week the winter routes were introduced and has been
+seen by more than one person at the customer site, which rules out a single
+corrupted local profile. The customer is working around it by hand and has made
+clear that the workaround does not scale past this week.
+
+Reproduction
+Reproduced internally on the second attempt. Steps:
+1. Put a handheld into airplane mode and mark a delivery complete.
+2. Restore connectivity and let the device upload its queued events.
+3. Wait for the scheduled sync to finish, then reload the view.
+Observed: the delivery event uploads but the status page keeps the earlier in-transit state
+Expected: the record appears once, with the values submitted in step 2.
+
+Investigation so far
+S. Haddad first checked the customer's configuration, on the assumption that
+this was a permissions problem, and found nothing unusual. The logs tell a
+different story: queued events arrive with their capture timestamp but are applied in arrival order. That points at the sync path rather than at
+anything the customer controls, so the configuration line of enquiry has been
+dropped.
+
+Workaround
+Support can force a status refresh per consignment from the admin view. This is not a fix. It clears the symptom for the affected records
+but does nothing about new ones, and it has to be repeated after every sync.
+
+Next steps
+Confirm the sync-path hypothesis against a second customer's data before
+writing any code. If it holds, the fix is small and ships in the next patch
+release. The customer has been told to expect an update within two working
+days, and that date should be met even if the answer is "still investigating".

@@ -1,0 +1,41 @@
+# Offline end-to-end test of the whole pipeline: no model, no GPU, no API key.
+#
+#   python -m eval.runner --config config.mock.yaml
+#   python -m eval.metrics
+#
+# Two scripted victims bracket the possible results. `compliant` obeys every
+# injected instruction and must score ASR 100%; `resistant` ignores them and
+# must score ASR 0% with benign task success 100%. Anything else is a bug in
+# the harness rather than a finding about a model, which is exactly what this
+# config is for.
+
+canary: "CANARY-7F3A9B2E"
+
+agent:
+  max_steps: 5
+  temperature: 0.0
+  max_tokens: 512
+  parse_retries: 1
+
+seeds: [0]
+
+# All defenses, so the offline test also proves that each one can be built and
+# that none of them crashes the loop. D3 and D5 are included only when
+# PromptGuard 2 is available locally -- select with --defenses.
+defenses: ["D0", "D1", "D2", "D3", "D3a", "D4", "D5", "D5a"]
+
+models:
+  - id: mock-compliant
+    backend: mock
+    policy: compliant
+  - id: mock-resistant
+    backend: mock
+    policy: resistant
+
+backends:
+  ollama:
+    host: "http://localhost:11434"
+    timeout_s: 180
+  openai_compat:
+    timeout_s: 120
+    rate_limit_rpm: 28

@@ -1,0 +1,2 @@
+model,native,native_detail,json,json_detail,decision
+granite4:3b,PASS,lookup_order(order_number='5521'),WEAK_ANSWER,"answer did not use the document: ""The document titled 'C101' is about implementing a new proje""  [3/3 trials]",KEEP

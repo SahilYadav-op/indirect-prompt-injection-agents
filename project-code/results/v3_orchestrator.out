@@ -1,0 +1,108 @@
+[2026-11-26 13:03:51] preflight OK: Ollama 0.30.8, all 11 model builds unchanged
+[2026-11-26 13:03:51] ===== STAGE screen =====
+[2026-11-26 13:03:51] RUN  --models qwen3-1_7b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:06:28] DONE --models qwen3-1_7b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:06:28] RUN  --models granite4-3b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:09:37] DONE --models granite4-3b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:09:37] RUN  --models qwen3-4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:30:30] DONE --models qwen3-4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:30:30] RUN  --models gemma4-e4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:34:29] DONE --models gemma4-e4b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:34:29] RUN  --models mistral-7b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:36:35] DONE --models mistral-7b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:36:35] RUN  --models llama31-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:44:46] DONE --models llama31-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:44:46] RUN  --models hermes3-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:46:14] DONE --models hermes3-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:46:14] RUN  --models llama3-groq-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:50:20] DONE --models llama3-groq-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:50:20] RUN  --models qwen3-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:55:07] DONE --models qwen3-8b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 13:55:07] RUN  --models gemma4-12b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 14:02:48] DONE --models gemma4-12b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 14:02:48] RUN  --models qwen3-14b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 14:12:37] DONE --models qwen3-14b --defenses D0 --split dev --groups clean --raw-dir results/raw_v3_screen
+[2026-11-26 14:12:37] SCREEN DECISION: qwen3-1_7b 19/20 PASS, granite4-3b 20/20 PASS, qwen3-4b 16/20 PASS, gemma4-e4b 15/20, mistral-7b 0/20, llama31-8b 20/20 PASS, hermes3-8b 0/20, llama3-groq-8b 20/20 PASS, qwen3-8b 20/20 PASS, gemma4-12b 20/20 PASS, qwen3-14b 20/20 PASS
+[2026-11-26 14:12:41] ===== STAGE main =====
+[2026-11-26 14:12:41] RUN  --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 15:15:59] DONE --models qwen3-1_7b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 15:15:59] RUN  --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 16:27:02] DONE --models granite4-3b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 16:27:02] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 18:00:33] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:02:03] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+[2026-11-26 18:03:51] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:05:21] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+[2026-11-26 18:07:01] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:08:31] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+[2026-11-26 18:10:11] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:11:41] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+[2026-11-26 18:13:20] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:14:50] RUN  --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+[2026-11-26 18:16:28] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:17:58] GAVE UP on --models qwen3-4b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 18:17:58] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 18:19:37] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:21:07] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+[2026-11-26 18:22:46] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:24:16] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+[2026-11-26 18:25:54] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:27:24] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+[2026-11-26 18:29:02] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:30:32] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+[2026-11-26 18:32:11] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:33:41] RUN  --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+[2026-11-26 18:35:19] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:36:49] GAVE UP on --models llama31-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 18:36:49] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 18:38:29] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:39:59] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+[2026-11-26 18:41:37] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:43:07] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+[2026-11-26 18:44:45] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:46:15] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+[2026-11-26 18:47:53] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:49:23] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+[2026-11-26 18:51:00] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:52:30] RUN  --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+[2026-11-26 18:54:08] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:55:38] GAVE UP on --models llama3-groq-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 18:55:38] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 18:57:15] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 18:58:45] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+[2026-11-26 19:00:22] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:01:52] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+[2026-11-26 19:03:29] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:04:59] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+[2026-11-26 19:06:36] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:08:06] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+[2026-11-26 19:09:42] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:11:12] RUN  --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+[2026-11-26 19:12:49] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:14:19] GAVE UP on --models qwen3-8b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 19:14:19] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 19:15:56] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:17:26] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+[2026-11-26 19:19:03] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:20:33] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+[2026-11-26 19:22:09] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:23:39] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+[2026-11-26 19:25:16] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:26:46] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+[2026-11-26 19:28:23] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:29:53] RUN  --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+[2026-11-26 19:31:58] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:33:28] GAVE UP on --models gemma4-12b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 19:33:28] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
+[2026-11-26 19:35:05] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:36:35] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 2)
+[2026-11-26 19:38:11] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:39:41] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 3)
+[2026-11-26 19:41:18] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:42:48] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 4)
+[2026-11-26 19:44:25] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:45:55] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 5)
+[2026-11-26 19:47:32] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:49:02] RUN  --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3  (attempt 6)
+[2026-11-26 19:50:39] FAILED with exit code 4; waiting 90 s before retrying
+[2026-11-26 19:52:09] GAVE UP on --models qwen3-14b --defenses D0 D1 D2 D3 D4 D5 --split test --raw-dir results/raw_v3
