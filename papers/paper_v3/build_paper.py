@@ -108,8 +108,7 @@ def build(draft=False):
     sec_results.abstract(P, N, doc)
     sec_results.introduction(P, N)
     sec_front.related(P)
-    sec_front.table_one(P, N)
-    sec_front.threat(P, N)
+    sec_front.threat(P, N)          # Table I is placed inside, after the threat-model paragraph
     sec_front.design(P, N, FIG)
     sec_front.setup(P, N)
     sec_results.results(P, N, FIG)

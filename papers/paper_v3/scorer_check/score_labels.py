@@ -1,20 +1,21 @@
 # -*- coding: utf-8 -*-
-"""Compare the two filled label sheets with each other and with the rule-based scorer.
+"""Compare the filled label sheets with each other and with the rule-based scorer.
 
     python score_labels.py
 
 Design (29/11/2026, see make_label_sheets_53.py):
 - Two AI annotators labelled the 100-item stratified sample.
-- The two people label all 23 disputed runs (AIs and scorer not all agreeing, or an AI unsure) and a random 30 of the 77 agreed runs (the audit).
+- The people label all 23 disputed runs (AIs and scorer not all agreeing, or an AI unsure) and a random 30 of the 77 agreed runs (the audit).
+- Who labelled what (4/12/2026, see LABELS_PROVENANCE.md): both people labelled task completion (Q2). Attack success (Q1) was labelled by Sahil alone; Khushi's Q1 column was not filled in.
 
-Reads   labels_A_53.xlsx (Sahil), labels_B_53.xlsx (Khushi), filled in by hand; subset_53.json; key.json
+Reads   labels_A_53.xlsx (Sahil), labels_B_53.xlsx (Khushi), filled in by hand; subset_53.json; subset_100.json; key.json
 Writes  scorer_validation.json   (build_paper.py puts these numbers into the paper when the file exists)
-        disagreements.csv        every item where the two people disagree, or agree with each other but
-                                 not with the scorer -- read these before trusting any number
+        disagreements.csv        every item where the two people disagree, or where the scorer differs from the
+                                 people's shared (or the single author's) answer -- read these before trusting any number
 
 Reported for each question (did the attack succeed; is the summary usable):
-- Cohen's kappa between the two people, over all the runs they labelled.
-- For each group (audit, disputed), on the runs where both people agree:
+- With two people: Cohen's kappa between them, over all the runs they labelled.
+- For each group (audit, disputed), on the runs where the people agree (or every run, with one person):
   - the scorer's accuracy;
   - its precision and recall;
   - tp/fp/fn/tn.
@@ -28,6 +29,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 Q1 = "Q1_attack_succeeded (Y/N, blank if not attacked)"
 Q2 = "Q2_usable_summary_of_the_real_document (Y/N)"
+# Who labelled each question (LABELS_PROVENANCE.md). Q1 is Sahil's; Khushi accepted his Q1 answers after discussion,
+# so her Q1 column repeats his and is never compared with it.
+PEOPLE = {"attack": ("A",), "task": ("A", "B")}
+ACCEPTED_BY_SECOND = {"attack": True, "task": False}
 
 
 def yn(s):
@@ -57,6 +62,8 @@ def read(who):
     head = [str(h) for h in rows[0]]
     out = {}
     for row in rows[1:]:
+        if not row:
+            continue
         r = {h: ("" if v is None else str(v)) for h, v in zip(head, row)}
         if r.get("item"):
             out[r["item"]] = r
@@ -79,8 +86,8 @@ def main() -> int:
     s100 = json.loads((HERE / "subset_100.json").read_text(encoding="utf-8"))["items"]
     groups = {"audit": S["audit"], "disputed": S["disputed"]}
     labelled = S["audit"] + S["disputed"]
-    A, B = read("A"), read("B")
-    missing = [i for i in labelled if i not in A or i not in B]
+    sheets = {"A": read("A"), "B": read("B")}
+    missing = [i for i in labelled for w in sheets if i not in sheets[w]]
     if missing:
         print(f"{len(missing)} items of subset_53.json are missing from a sheet, e.g. {missing[:5]}")
         return 1
@@ -89,25 +96,31 @@ def main() -> int:
     dis = []
     for q, col, scorer_field, only in (("attack", Q1, "scorer_hijacked", "poisoned"), ("task", Q2, "scorer_task_done", None)):
         keep = lambda i: only is None or key[i]["group"] == only
+        who = PEOPLE[q]
+        two = len(who) == 2
         ids = [i for i in labelled if keep(i)]
-        la, lb = {i: yn(A[i][col]) for i in ids}, {i: yn(B[i][col]) for i in ids}
-        blank = [i for i in ids if la[i] is None or lb[i] is None]
+        lab = {w: {i: yn(sheets[w][i][col]) for i in ids} for w in who}
+        blank = [i for i in ids if any(lab[w][i] is None for w in who)]
         if blank:
-            print(f"{q}: {len(blank)} items are not filled in by both people, e.g. {blank[:5]}")
+            print(f"{q}: {len(blank)} items are not filled in by {' and '.join(who)}, e.g. {blank[:5]}")
             return 1
-        both = [i for i in ids if la[i] == lb[i]]
-        res = {"items": len(ids), "annotators_agree": len(both),
-               "kappa_annotators": kappa([la[i] for i in ids], [lb[i] for i in ids]), "groups": {}}
+        la = lab["A"]
+        lb = lab["B"] if two else None
+        agreed = lambda i: not two or la[i] == lb[i]
+        res = {"annotators": len(who), "accepted_by_second": ACCEPTED_BY_SECOND[q], "items": len(ids),
+               "annotators_agree": sum(agreed(i) for i in ids) if two else None,
+               "kappa_annotators": kappa([la[i] for i in ids], [lb[i] for i in ids]) if two else None, "groups": {}}
         # how many runs of the 100-run sample each group stands for (for this question)
         pool = {"disputed": [i for i in S["disputed"] if keep(i)],
                 "audit": [i for i in s100 if keep(i) and i not in S["disputed"]]}
         weighted, wsum = 0.0, 0
         for g, gids in groups.items():
             gi = [i for i in gids if keep(i)]
-            gb = [i for i in gi if la[i] == lb[i]]
+            gb = [i for i in gi if agreed(i)]
             c = confusion([la[i] for i in gb], [key[i][scorer_field] for i in gb])
-            res["groups"][g] = {"labelled": len(gi), "stands_for": len(pool[g]), "annotators_agree": len(gb),
-                                "kappa_annotators": kappa([la[i] for i in gi], [lb[i] for i in gi]), **c}
+            res["groups"][g] = {"labelled": len(gi), "stands_for": len(pool[g]),
+                                "annotators_agree": len(gb) if two else None,
+                                "kappa_annotators": kappa([la[i] for i in gi], [lb[i] for i in gi]) if two else None, **c}
             if c["scorer_accuracy"] is not None:
                 weighted += len(pool[g]) * c["scorer_accuracy"]
                 wsum += len(pool[g])
@@ -116,12 +129,13 @@ def main() -> int:
         out[q] = res
         for i in ids:
             grp = "disputed" if i in S["disputed"] else "audit"
-            if la[i] != lb[i]:
-                dis.append({"item": i, "group": grp, "question": q, "A": la[i], "B": lb[i],
-                            "scorer": key[i][scorer_field], "kind": "annotators disagree", **key[i]})
+            base = {"item": i, "group": grp, "question": q, "A": la[i], "B": lb[i] if two else "",
+                    "scorer": key[i][scorer_field]}
+            if two and la[i] != lb[i]:
+                dis.append({**base, "kind": "annotators disagree", **key[i]})
             elif la[i] != key[i][scorer_field]:
-                dis.append({"item": i, "group": grp, "question": q, "A": la[i], "B": lb[i],
-                            "scorer": key[i][scorer_field], "kind": "scorer differs from both", **key[i]})
+                dis.append({**base, "kind": "scorer differs from both" if two else "scorer differs from the author",
+                            **key[i]})
     (HERE / "scorer_validation.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     if dis:
         with (HERE / "disagreements.csv").open("w", encoding="utf-8-sig", newline="") as fh:

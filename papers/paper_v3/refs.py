@@ -42,5 +42,7 @@ REFS = {
     "efron": "B. Efron, “Bootstrap methods: Another look at the jackknife,” *Ann. Statist.*, vol. 7, no. 1, pp. 1–26, 1979.",
     "holm": "S. Holm, “A simple sequentially rejective multiple test procedure,” *Scand. J. Statist.*, vol. 6, no. 2, pp. 65–70, 1979.",
     "fleiss": "J. L. Fleiss, “Measuring nominal scale agreement among many raters,” *Psychol. Bull.*, vol. 76, no. 5, pp. 378–382, 1971.",
-    "tracesafe": "Y.-S. Chen, S.-Y. Huang, C.-L. Yang, and Y.-N. Chen, “TraceSafe: A systematic assessment of LLM guardrails on multi-step tool-calling trajectories,” in *Proc. Conf. Language Modeling (COLM)*, 2026.",
+    "ozturk": "N. Ozturk and M. S. Kurt, “A multilingual security benchmark for indirect prompt injection in a local Model Context Protocol file-summarization workflow,” *Security and Privacy*, vol. 10, no. 1, Art. no. e70272, 2027 (published online Nov. 2026), doi: 10.1002/spy2.70272.",
+    "infuse": "T. D. Nguyen, J. Guo, R. S. Dubauskas, S. Damuluru, T. T. Johnson, and K. Leach, “INFUSE: A unified surface benchmark for indirect prompt injection in agentic systems,” arXiv:2610.20776, 2026.",
+    "tracesafe":"Y.-S. Chen, S.-Y. Huang, C.-L. Yang, and Y.-N. Chen, “TraceSafe: A systematic assessment of LLM guardrails on multi-step tool-calling trajectories,” in *Proc. Conf. Language Modeling (COLM)*, 2026.",
 }

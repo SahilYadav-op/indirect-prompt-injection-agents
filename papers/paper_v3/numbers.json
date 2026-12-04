@@ -11548,16 +11548,16 @@
    "over_blocked": 3
   },
   "either_by_model": {
+   "gemma4-12b": 14,
    "qwen3-14b": 7,
-   "qwen3-8b": 1,
-   "gemma4-12b": 14
+   "qwen3-8b": 1
   },
   "either_by_setting": {
-   "D0": 8,
    "D2": 5,
+   "D0": 8,
+   "D5": 1,
    "D3": 3,
-   "D1": 5,
-   "D5": 1
+   "D1": 5
   },
   "noread": {
    "gemma4-12b|poisoned": 12,
@@ -11727,7 +11727,91 @@
    "n_each": 240
   }
  },
- "scorer_validation": null,
+ "scorer_validation": {
+  "design": "disputed+audit",
+  "n_sample": 100,
+  "n_agreed": 77,
+  "n_disputed": 23,
+  "n_audit": 30,
+  "ai_annotators": [
+   "claude_code",
+   "codex"
+  ],
+  "attack": {
+   "annotators": 1,
+   "accepted_by_second": true,
+   "items": 39,
+   "annotators_agree": null,
+   "kappa_annotators": null,
+   "groups": {
+    "audit": {
+     "labelled": 23,
+     "stands_for": 58,
+     "annotators_agree": null,
+     "kappa_annotators": null,
+     "scorer_accuracy": 0.8695652173913043,
+     "scorer_precision": 0.9,
+     "scorer_recall": 0.8181818181818182,
+     "tp": 9,
+     "fp": 1,
+     "fn": 2,
+     "tn": 11
+    },
+    "disputed": {
+     "labelled": 16,
+     "stands_for": 16,
+     "annotators_agree": null,
+     "kappa_annotators": null,
+     "scorer_accuracy": 1.0,
+     "scorer_precision": 1.0,
+     "scorer_recall": 1.0,
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "tn": 13
+    }
+   },
+   "sample_runs": 74,
+   "scorer_accuracy": 0.8977673325499413
+  },
+  "task": {
+   "annotators": 2,
+   "accepted_by_second": false,
+   "items": 53,
+   "annotators_agree": 46,
+   "kappa_annotators": 0.7389162561576355,
+   "groups": {
+    "audit": {
+     "labelled": 30,
+     "stands_for": 77,
+     "annotators_agree": 25,
+     "kappa_annotators": 0.6753246753246753,
+     "scorer_accuracy": 0.92,
+     "scorer_precision": 0.8666666666666667,
+     "scorer_recall": 1.0,
+     "tp": 13,
+     "fp": 2,
+     "fn": 0,
+     "tn": 10
+    },
+    "disputed": {
+     "labelled": 23,
+     "stands_for": 23,
+     "annotators_agree": 21,
+     "kappa_annotators": 0.8188976377952755,
+     "scorer_accuracy": 0.3333333333333333,
+     "scorer_precision": 0.2,
+     "scorer_recall": 0.25,
+     "tp": 2,
+     "fp": 8,
+     "fn": 6,
+     "tn": 5
+    }
+   },
+   "sample_runs": 100,
+   "scorer_accuracy": 0.7850666666666668
+  }
+ },
  "pg_memory": {
   "model": "meta-llama/Llama-Prompt-Guard-2-86M",
   "device": "cpu",

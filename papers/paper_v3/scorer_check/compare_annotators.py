@@ -95,6 +95,9 @@ def main() -> int:
     s53 = json.loads((HERE / "subset_53.json").read_text(encoding="utf-8"))
     subset = set(s53["audit"]) | set(s53["disputed"])
     ann = {"Sahil (A)": read_sheet(HERE / "labels_A_53.xlsx"), "Khushi (B)": read_sheet(HERE / "labels_B_53.xlsx")}
+    # Khushi's Q1 column repeats Sahil's answers, accepted by her after discussion (LABELS_PROVENANCE.md). It is not an
+    # independent label, so it is left out of every Q1 comparison.
+    ann["Khushi (B)"] = {i: (None, v[1]) for i, v in ann["Khushi (B)"].items()}
     people = list(ann)
     for f in sorted((KIT / "answers").glob("*.csv")):
         if f.stem.upper() != "TEMPLATE":
@@ -146,7 +149,7 @@ def main() -> int:
                 rows_csv.append({"question": qname, "a": a, "b": b, "items": len(common),
                                  "kappa": "" if k is None else round(k, 4), "agreement": round(agree, 2)})
             L.append(f"| **{a}** | " + " | ".join(cells) + " |")
-        if both_people:
+        if all(len(answered(p, q)) == len(target(p, q)) for p in people):
             ia, ib = answered(people[0], q), answered(people[1], q)
             cons = {i: ia[i] for i in set(ia) & set(ib) if ia[i] == ib[i]}
             L += ["", f"Against the people's shared answers ({len(cons)} items where Sahil and Khushi agree):", "",
@@ -161,7 +164,8 @@ def main() -> int:
                     acc = 100 * sum(aa[i] == cons[i] for i in common) / len(common)
                     L.append(f"| {a} | {acc:.1f}% ({len(common)}) | {'n/a' if k is None else f'{k:.2f}'} |")
         else:
-            L += ["", "*Comparison with the people's shared answers appears once both human sheets are complete.*"]
+            L += ["", "*No comparison with the people's shared answers: only one person's own answers exist for this "
+                      "question (Khushi accepted Sahil's Q1 answers; LABELS_PROVENANCE.md).*"]
         ais = [a for a in names if a not in people and a != "scorer" and complete[a]]
         if len(ais) >= 2:
             items = sorted(attacked) if q == 0 else sorted(key)

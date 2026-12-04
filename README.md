@@ -22,7 +22,8 @@ logs by a script.
 | `project-code/results/raw_v2*/`, `results/raw/` | the earlier runs, used only for the paper's corrections section |
 | `project-code/_backup_harness_*/` | the harness code of the earlier runs |
 | `papers/paper_v3/` | every number (`paper_stats.py` writes `numbers.json`), the figures and the paper |
-| `papers/paper_v3/scorer_check/` | the protocol and the scripts for the human check of the scorer |
+| `papers/paper_v3/scorer_check/` | the human check of the scorer: protocol (`LABELLING_GUIDE.md`), both filled label sheets, where the labels came from (`LABELS_PROVENANCE.md`), the scripts and the results (`scorer_validation.json`, `disagreements.csv`) |
+| `annotation_kit/` | the blind kit given to the AI annotators, and their answers |
 
 The final run's folders:
 
@@ -61,5 +62,3 @@ Re-running the experiments needs [Ollama](https://ollama.com) and a GPU; see
 - The PromptGuard 2 weights, which are gated on Hugging Face. Request access there and
   download them yourself; they are needed only for D3 and D3n.
 - A copy of the first run's logs saved before they were re-scored.
-- The human labels and the AI annotators' labels for the scorer check. They are added
-  once both people have finished labelling, so that the labelling stays blind.

@@ -90,10 +90,16 @@ def signed(x, nd=1) -> str:
     return s.replace("-", "−")
 
 
+def _p(p) -> str:
+    """Three decimals; four when three would print 0.050, so that a p just above (or below) 0.05 never reads as
+    exactly 0.05 (a Holm-adjusted 0.0505 is not significant)."""
+    return num(p, 4) if _q(p, 3) == "0.050" else num(p, 3)
+
+
 def pval(p) -> str:
     """'< 0.001' or '= 0.013'."""
-    return f"< {_reg('0.001')}" if p < 0.0005 else f"= {num(p, 3)}"
+    return f"< {_reg('0.001')}" if p < 0.0005 else f"= {_p(p)}"
 
 
 def pcell(p) -> str:
-    return f"<{_reg('0.001')}" if p < 0.0005 else num(p, 3)
+    return f"<{_reg('0.001')}" if p < 0.0005 else _p(p)

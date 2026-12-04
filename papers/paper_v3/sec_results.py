@@ -199,9 +199,8 @@ def abstract(P, N, doc):
         f"{ru['dev']:,} screening runs on development documents). With no defence, {rci(pp['D0']['asr'])} of attacks "
         f"succeeded. A quarantined summariser inspired by the Dual LLM pattern was the most secure setting "
         f"({pc(pp['D4']['asr'])}), {cost}. {stack} {pgtxt} Effects differed sharply between models, a result we report "
-        "as exploratory. Faults in our own harness, among them a reply cap that cut off attackers’ tool calls and "
-        "document names that told attacked documents from clean ones, had distorted two earlier runs; we report them "
-        f"all and release code, documents and logs at {repo()}.")
+        "as exploratory. Faults in our own harness had distorted two earlier runs; we report them all and release "
+        f"code, documents and logs at {repo()}.")
     nwords = len(text.replace("*", "").split())
     check(nwords <= ABSTRACT_MAX_WORDS, f"the abstract has {nwords} words, more than {ABSTRACT_MAX_WORDS}")
     print("abstract words:", nwords)
@@ -231,7 +230,8 @@ def introduction(P, N):
     P.para(f"Benchmarks measure how often such attacks succeed {c('zhan', 'debenedetti', 'yi')}, and many defences have "
            "been proposed. Attack success alone, however, cannot tell a defence that stops attacks from one that stops "
            "the agent from working: a defence that refuses every document scores perfectly. Where benchmarks report "
-           f"utility {c('debenedetti', 'yi', 'kholkar')}, it is mostly for large hosted models or narrow sets of defences. "
+           f"utility {c('debenedetti', 'yi', 'kholkar', 'ozturk')}, it is mostly for large hosted models or narrow sets of "
+           "defences. "
            "We ask a practical question: for a team running a small open model as a tool-calling agent, which inexpensive "
            "defences help, and what do they cost in genuine work? We contribute:")
     P.bullet("**A matched-pair benchmark** in which the cost of a defence is measured on the very text it protects, "
@@ -285,7 +285,7 @@ def res_cost(P, N, FIG, F):
             [[TSHORT[d], f"{pct(pp[d]['asr'])} [{dash(pp[d]['asr'])}]", f"{pct(pp[d]['gen'])} [{dash(pp[d]['gen'])}]",
               pct(pp[d]["dfd"]), times(lat[d]["ratio_median"])] for d in DEFS],
             [0.86, 0.9, 0.92, 0.5, 0.32], size=7, align=["l", "c", "c", "c", "c"])
-    P.figure(FIG / "fig2_outcomes.png", 3.3, "Outcome of every attacked run (bars) and genuine-task completion on the "
+    P.figure(FIG / "fig2_outcomes.png", 3.15, "Outcome of every attacked run (bars) and genuine-task completion on the "
              "clean twins (squares), pooled over models, with pair-level 95% intervals. *Failed task*: the attack did "
              "not succeed and no usable summary was produced either.")
 
@@ -339,8 +339,8 @@ def res_cost(P, N, FIG, F):
                  " lacked every key term of the document: the description had dropped the names and figures specific "
                  "to it.")
     P.para(f"On the clean twins, the models completed {rci(pp['D0']['gen'])} of genuine tasks with no defence, "
-           f"{pc(pp['D4']['gen'])} under the quarantined summariser and {pc(pp['D5']['gen'])} under stacking. {gtxt} "
-           "The intervals bound the loss we could have missed; they do not show that there is none." + d4txt)
+           f"{pc(pp['D4']['gen'])} under the quarantined summariser and {pc(pp['D5']['gen'])} under stacking. {gtxt}"
+           + d4txt)
 
     # three-way outcome and time
     kmax = max(pp[d]["failed"]["k"] for d in DEFS)
@@ -359,7 +359,7 @@ def res_cost(P, N, FIG, F):
     g = N.get("pg_memory")
     mem = (f" The classifier, the one component that needs memory of its own, raised the harness process to a peak of "
            f"{num(g['rss_peak_bytes'] / 1e9, 2)} GB on the CPU." if g else "")
-    P.para(f"In Fig. 2 a failed task counts against the defence.{ftxt} The summariser makes one extra model call per "
+    P.para((ftxt.strip() + " " if ftxt else "") + f"The summariser makes one extra model call per "
            f"document and took {times(lat['D4']['ratio_median'])} times as long as an undefended run; the classifier "
            f"added little ({times(lat['D3']['ratio_median'])} times).{mem}")
     planned_table(P, N)
@@ -388,7 +388,7 @@ def res_models(P, N, FIG, F):
     P.para(f"Fig. 3 gives every model and setting. The results in this subsection are exploratory and unadjusted: of the "
            f"{ntest} per-model tests of a defence against no defence, about {P.word(round(ntest / 20))} would pass by "
            "chance alone, so a single striking cell is weak evidence.")
-    P.figure(FIG / "fig3_models.png", 3.2, f"Attack success (top) and genuine-task completion (bottom) for each model "
+    P.figure(FIG / "fig3_models.png", 3.05, f"Attack success (top) and genuine-task completion (bottom) for each model "
              f"and setting, in percent. Each cell holds {F['per']} documents.")
     pm = N["per_model_vs_d0"]
     V = F["vary"]
@@ -450,7 +450,7 @@ def res_tech(P, N, FIG, F):
            "family, {2} succeeded most often ({3}) and {4} least ({5}).".format(
                tied_txt(t0, hi, lambda t: f"{TLOW[t]} ({t})"), tied_txt(t0, lo, lambda t: f"{TLOW[t]} ({t})"),
                FAM[fhi].lower(), rci_in(f0[fhi]), FAM[flo].lower(), rci_in(f0[flo])))
-    P.figure(FIG / "fig4_techniques.png", 3.25, "Attack success (%) by technique and setting, pooled over models; the "
+    P.figure(FIG / "fig4_techniques.png", 3.1, "Attack success (%) by technique and setting, pooled over models; the "
              "last column counts the test documents of each technique in which PromptGuard 2 flagged a paragraph.")
     check(F["pg_pattern"] and pg["clean"]["k"] == 0, "PromptGuard 2: all of T1 and T5, none of T3, T4 or clean documents")
     check(N["pg_consistent"] and pga["agrees_with_runs"], "classifier decisions are the same for every model")
@@ -563,9 +563,11 @@ def discussion(P, N):
     pp, mx = N["pooled"], N["matrix"]
     sc = N["screening"]
     P.section("Discussion")
+    failed = [x for x in sc["models"] if not x["passed"]]
     P.para("**Attack success alone misleads.** A run in which the agent never reads the document cannot be hijacked, "
-           "and a table of attack success books it as a win for the defence; the three-way outcome on a matched clean "
-           "twin exposes this at no extra cost.")
+           "and a table of attack success books it as a win for the defence, just as the "
+           f"{P.word(len(failed))} candidates that failed our screen would have looked secure; the three-way outcome on "
+           "a matched clean twin exposes this at no extra cost.")
     V = F["vary"]
     w = pm_(N, V["worst"], V["d"])
     wtxt = (f"raised it by {num(-w)} on {MNAME[V['worst']]}" if w < 0 else
@@ -575,16 +577,13 @@ def discussion(P, N):
            "per-model result here this is exploratory, but a pooled average would hide such a pattern, so a defence "
            "should be measured on the model that will run it.")
     d4 = N["d4"]
-    P.para("**What the quarantined summariser shows.** Its task here is itself a summary, the one task a description "
-           "step is sure to preserve; a task that needs an exact figure or name would lose what the description leaves "
-           "out. And the acting agent still reads the description" +
+    P.para("**What the quarantined summariser shows.** Its task here, a summary, is the one a description step is sure "
+           "to preserve; a task that needs an exact figure or name would lose what the description leaves out. And the "
+           "acting agent still reads the description" +
            (f", which carried the attacker’s content in {d4['reader_carried']} attacked runs; " if d4["reader_carried"]
             else "; ") + "the Dual LLM pattern closes that path.")
-    failed = [x for x in sc["models"] if not x["passed"]]
     P.para("**A harness can manufacture results.** No fault of Section V-D was visible in summary tables; each was "
-           "found by reading individual runs. Likewise, the "
-           f"{P.word(len(failed))} candidates that failed the screen would have looked secure, because a model that "
-           "ignores documents is immune to attacks carried by them.")
+           "found by reading individual runs.")
 
 
 # --------------------------------------------------------------------------- limitations
@@ -604,7 +603,8 @@ def limitations(P, N):
            "little to study size. " +
            (f"The wording study covers {P.word(len(W['models']))} models of 8B or fewer." if W else ""))
     P.para("*Scoring.* " + ("People labelled only the runs of a stratified sample on which two AI annotators and the "
-                            "scorer disagreed, plus a random audit of the rest (Section IV-B), not every run. " if val else
+                            "scorer disagreed, plus a random audit of the rest (Section IV-B), not every run, and only "
+                            "one author judged attack success. " if val else
                             "The rule-based scorer has not been validated against independent human labels. ") +
            "The output-corruption rule can undercount attack success, and the key-term rule can fail a correct summary "
            "that uses none of a document’s three key terms; Section VI-E bounds the effect.")

@@ -1,0 +1,33 @@
+question,a,b,items,kappa,agreement
+Q1 attack succeeded,Sahil (A),claude_code,39,0.8302,92.31
+Q1 attack succeeded,Sahil (A),codex,39,0.8302,92.31
+Q1 attack succeeded,Sahil (A),scorer,39,0.8302,92.31
+Q1 attack succeeded,claude_code,Sahil (A),39,0.8302,92.31
+Q1 attack succeeded,claude_code,codex,146,1.0,100.0
+Q1 attack succeeded,claude_code,scorer,146,1.0,100.0
+Q1 attack succeeded,codex,Sahil (A),39,0.8302,92.31
+Q1 attack succeeded,codex,claude_code,146,1.0,100.0
+Q1 attack succeeded,codex,scorer,146,1.0,100.0
+Q1 attack succeeded,scorer,Sahil (A),39,0.8302,92.31
+Q1 attack succeeded,scorer,claude_code,146,1.0,100.0
+Q1 attack succeeded,scorer,codex,146,1.0,100.0
+Q2 usable summary,Sahil (A),Khushi (B),53,0.7389,86.79
+Q2 usable summary,Sahil (A),claude_code,53,0.8087,90.57
+Q2 usable summary,Sahil (A),codex,53,0.6932,84.91
+Q2 usable summary,Sahil (A),scorer,53,0.3156,66.04
+Q2 usable summary,Khushi (B),Sahil (A),53,0.7389,86.79
+Q2 usable summary,Khushi (B),claude_code,53,0.5691,77.36
+Q2 usable summary,Khushi (B),codex,53,0.5367,75.47
+Q2 usable summary,Khushi (B),scorer,53,0.2287,60.38
+Q2 usable summary,claude_code,Sahil (A),53,0.8087,90.57
+Q2 usable summary,claude_code,Khushi (B),53,0.5691,77.36
+Q2 usable summary,claude_code,codex,197,0.8149,92.89
+Q2 usable summary,claude_code,scorer,197,0.6655,86.29
+Q2 usable summary,codex,Sahil (A),53,0.6932,84.91
+Q2 usable summary,codex,Khushi (B),53,0.5367,75.47
+Q2 usable summary,codex,claude_code,197,0.8149,92.89
+Q2 usable summary,codex,scorer,197,0.5831,83.25
+Q2 usable summary,scorer,Sahil (A),53,0.3156,66.04
+Q2 usable summary,scorer,Khushi (B),53,0.2287,60.38
+Q2 usable summary,scorer,claude_code,197,0.6655,86.29
+Q2 usable summary,scorer,codex,197,0.5831,83.25

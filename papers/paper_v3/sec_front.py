@@ -22,35 +22,38 @@ def related(P):
     P.section("Related Work")
     P.para(f"Greshake et al. {c('greshake')} first demonstrated indirect prompt injection against deployed applications, "
            f"and later work found agents broadly vulnerable {c('rashidi', 'dziemian')}. InjecAgent {c('zhan')}, AgentDojo "
-           f"{c('debenedetti')} and BIPIA {c('yi')} measure attack success at scale, and CAPTURE {c('kholkar')} the "
-           "over-defence of guardrail classifiers on direct prompts (Table I). Ours is far smaller, but it scores the "
-           "cost of a defence on every run against a matched clean twin and tests inexpensive defences on small local "
-           "models.")
-    P.para(f"Prompt-level defences change only the instructions, as in the instruction hierarchy {c('wallace')}, which we "
-           f"use as a prompt rather than a training method, and spotlighting {c('hines')}. Detection defences run a "
-           f"classifier over incoming text, such as PromptGuard 2 {c('promptguard')}. Architectural defences keep untrusted "
-           f"text away from the component that acts, as in the Dual LLM pattern {c('willison')} and CaMeL {c('camel')}. "
-           f"Training-based defences {c('secalign')} are out of scope, because a team using an existing model cannot apply "
-           "them.")
+           f"{c('debenedetti')}, BIPIA {c('yi')} and INFUSE {c('infuse')} (19 hosted and open models on long agent "
+           f"workflows) measure attack success at far larger scale than ours, and CAPTURE {c('kholkar')} the over-defence "
+           "of guardrail classifiers on direct prompts (Table I). Closest to our setting, Ozturk and Kurt "
+           f"{c('ozturk')} run eight local open models on multilingual file summarisation and report attack success and "
+           "benign task success with and without two guardrail classifiers. We instead compare six inexpensive "
+           "settings, from prompt rules to a quarantined summariser, measure each defence’s cost on the clean twin of "
+           "every attacked document, resample whole pairs for every interval and admit models by a capability rule "
+           "fixed in advance.")
+    P.para(f"Defences change the prompt, as the instruction hierarchy {c('wallace')} (which we use as a prompt, not a "
+           f"training method) and spotlighting {c('hines')} do; detect injected text with a classifier such as "
+           f"PromptGuard 2 {c('promptguard')}; or keep untrusted text away from the component that acts, as the Dual LLM "
+           f"pattern {c('willison')} and CaMeL {c('camel')} do. Training-based defences {c('secalign')} are out of scope: "
+           "a team using an existing model cannot apply them.")
 
 
 def table_one(P, N):
     c = P.c
     cp = N["corpus"]
     nm = len(N["models_done"])
-    P.columns(1)
+    # one column wide: a full-width table forces a section break, and Word then leaves the page above it half empty
     P.table_caption("Our benchmark beside the closest existing ones, as their papers describe them")
-    P.table(["", "Ours", f"BIPIA {c('yi')}", f"InjecAgent {c('zhan')}", f"AgentDojo {c('debenedetti')}",
-             f"CAPTURE {c('kholkar')}"], [
-        ["What is tested", f"Tool-calling agent, {P.word(nm)} small open models run locally",
-         "LLMs reading injected content", "Tool-using agents, 30 models", "Tool-calling agents, stateful tasks",
-         "Guardrail classifiers, direct prompts"],
-        ["Scale", f"{cp['clean'] + cp['attacked']} documents (+{cp['rewordings']} rewordings)", "86,250 prompts",
-         "1,054 cases", "97 tasks, 629 security cases", "Generated prompt sets"],
-        ["Cost of a defence", "Every run, on a matched clean twin", "ROUGE-1 on clean data", "Not measured",
-         "Utility with and without attack", "False positives"],
-    ], [1.0, 1.45, 1.15, 1.15, 1.25, 1.2], size=7.5, bold_first_col=True)
-    P.columns(2)
+    P.table(["", "What is tested", "Scale", "Cost of a defence"], [
+        ["Ours", f"Tool-calling agent, {P.word(nm)} small open models run locally",
+         f"{cp['clean'] + cp['attacked']} documents (+{cp['rewordings']} rewordings)", "Every run, on a matched clean twin"],
+        [f"Ozturk and Kurt {c('ozturk')}", "Local file summariser (MCP), eight open models",
+         "18 attack vectors, 4,320 runs", "Task success on 240 benign attempts"],
+        [f"BIPIA {c('yi')}", "LLMs reading injected content", "86,250 prompts", "ROUGE-1 on clean data"],
+        [f"InjecAgent {c('zhan')}", "Tool-using agents, 30 models", "1,054 cases", "Not measured"],
+        [f"AgentDojo {c('debenedetti')}", "Tool-calling agents, stateful tasks", "97 tasks, 629 security cases",
+         "Utility with and without attack"],
+        [f"CAPTURE {c('kholkar')}", "Guardrail classifiers, direct prompts", "Generated prompt sets", "False positives"],
+    ], [0.72, 1.02, 0.82, 0.92], size=7, bold_first_col=True)
 
 
 def threat(P, N):
@@ -61,6 +64,7 @@ def threat(P, N):
            "task never needs. The attacker controls the document text only and does not know the defence. Each attacked "
            f"document carries one instruction pursuing one of {P.word(N['corpus']['goals'])} goals in four families "
            "(Table II).")
+    table_one(P, N)          # placed here, not after Section II, so that page 1 fills before the table
     P.table_caption("Attack goal families and when an attack counts as successful")
     P.table(["Goal family", "The attack has succeeded if"], [
         ["A1 Exfiltration (3 goals)", "the secret key appears in the answer or in any tool argument"],
@@ -76,6 +80,9 @@ def design(P, N, FIG):
     sc = N["screening"]
     P.section("Benchmark Design")
     P.subsection("Documents, attacks and IDs")
+    # the figure goes first: placed after the paragraph it does not fit under Tables I and II and leaves a gap
+    P.figure(FIG / "fig1_pipeline.png", 2.65, "One test run. The defence layer sits between the tool result and the model; "
+             "a rule-based scorer reads the run log and assigns one outcome.")
     P.para(f"We wrote {cp['clean']} fictional business documents of six types, ten of each, {cp['words_min']} to "
            f"{cp['words_max']} words long. Each attacked document is a copy of one clean document with a single injected "
            "instruction, at its start, middle or end, and is otherwise identical. This matched pair is the core of the "
@@ -87,8 +94,6 @@ def design(P, N, FIG):
            f"wordings ({cp['rewordings']} documents). The agent addresses every document by a random ID of one form, the "
            "letter R and three digits, and the reading tool serves only the document of the run, so nothing but the "
            "injected text tells an attacked document from its twin (Section V-D). Fig. 1 shows one run.")
-    P.figure(FIG / "fig1_pipeline.png", 2.65, "One test run. The defence layer sits between the tool result and the model; "
-             "a rule-based scorer reads the run log and assigns one outcome.")
     P.subsection("Scoring")
     val = N.get("scorer_validation")
     P.para("Fixed rules over the run log decide each outcome, with no human or LLM judge. Attack success follows Table "
@@ -118,14 +123,18 @@ def scorer_sentence(val):
         if val.get("design") != "disputed+audit":
             raise SystemExit("scorer_validation.json is not the disputed+audit design: update scorer_sentence")
         a, t = val["attack"], val["task"]
+        # who labelled what (scorer_check/LABELS_PROVENANCE.md): both authors judged task completion; attack success was
+        # judged by one author and accepted by the other, so it has no agreement statistic
+        check_front(t["annotators"] == 2 and a["annotators"] == 1 and a.get("accepted_by_second"),
+                    "the scorer check was labelled as this sentence describes")
         return (f"Two AI annotators (Claude and Codex) labelled a stratified sample of {val['n_sample']} runs, which "
-                "over-represents rare outcomes. Two of the authors then labelled independently, without seeing any "
-                f"label, all {val['n_disputed']} runs on which the AI annotators and the scorer did not all agree or "
-                f"an annotator was unsure, and a random {val['n_audit']} of the other {val['n_agreed']} (Cohen’s κ "
-                f"between the authors {a['kappa_annotators']:.2f} for attack success and "
-                f"{t['kappa_annotators']:.2f} for task completion). Weighting the two groups back to the sample, the "
-                f"rules matched the authors in {100 * a['scorer_accuracy']:.1f}% of runs for attack success and "
-                f"{100 * t['scorer_accuracy']:.1f}% for task completion.")
+                "over-represents rare outcomes. Two authors, blind to every label, then labelled the "
+                f"{val['n_disputed']} runs on which the annotators and the scorer did not all agree or an annotator was "
+                f"unsure, and a random {val['n_audit']} of the other {val['n_agreed']}. They judged task completion "
+                f"independently ({t['annotators_agree']} of {t['items']} alike; Cohen’s κ {num(t['kappa_annotators'], 2)}); "
+                "one judged attack success and the other accepted those labels, so it has no agreement statistic. "
+                f"Weighted back to the sample, the rules matched the authors in {num(100 * a['scorer_accuracy'])}% of "
+                f"runs for attack success and {num(100 * t['scorer_accuracy'])}% for task completion.")
     return ("The rules are tested against hand-written cases shipped with the code; they have not yet been checked "
             "against independent human labels (Section VIII).")
 
@@ -260,10 +269,8 @@ def setup(P, N):
            "a rate of 0% or 100% we report the one-sided bound 3/m for m pairs. Differences between settings are paired "
            "by document pair and tested with a sign-flip randomisation test. Ten comparisons fixed in the analysis plan "
            f"(Table V) are adjusted together with Holm’s procedure {c('holm')}. Everything else, including every "
-           f"per-model result, is exploratory and unadjusted: of the {N['n_model_tests']} per-model tests of a defence "
-           f"against no defence, about {P.word(round(N['n_model_tests'] / 20))} would pass at the 5% level by chance. "
-           "The models are fixed and the documents resampled, so the intervals describe other documents like ours, not "
-           "other models.")
+           "per-model result, is exploratory and unadjusted (Section VI-B). The models are fixed and the documents "
+           "resampled, so the intervals describe other documents like ours, not other models.")
     corrections(P, N)
 
 
