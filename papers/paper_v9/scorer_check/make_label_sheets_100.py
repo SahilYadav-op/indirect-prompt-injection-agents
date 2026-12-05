@@ -13,7 +13,9 @@ Reads   key.json, for the strata only (never shown to annotators)
 Writes  labels_A_100.xlsx (Sahil), labels_B_100.xlsx (Khushi), subset_100.json (seed and item ids only)
 
 Later on 29/11/2026 the authors chose to label only 53 of these 100 (make_label_sheets_53.py). subset_100.json
-is still the sample those 53 come from; the 100-item sheets were never used.
+is still the sample those 53 come from. The 100-item sheets were not used for any result: Khushi's is blank, and
+Sahil's has 5 rows filled (L001, L008, L054, L085, L196; file last saved 30 Nov 2026, 19:12). Both are kept
+unchanged in _unused_100_sheets_2026-11-29/. (Corrected 5 Dec 2026; this line used to say they were never used.)
 """
 import json
 import math

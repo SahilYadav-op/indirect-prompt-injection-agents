@@ -116,3 +116,13 @@ All of this comes from `score_labels_v8.py` and is written to `scorer_validation
 - **Seven rows of Sahil's first sheet** rest on the final sheet plus the logged column totals.
 - **Khushi's own Q1 judgements**, if she made any beyond L039, are not recorded anywhere available.
 - **The metadata of Khushi's 12:39 file** was not recorded.
+
+## Note added 5 December 2026: the 100-run sheets
+
+The 100-run sheets made on 29 Nov 2026 were not used for any result, but Sahil's copy is not blank: it has labels or
+notes in 5 rows (L001, L008, L054, L085, L196; the file was last saved on 30 Nov 2026 at 19:12). Khushi's copy is
+blank. Both are kept unchanged in `_unused_100_sheets_2026-11-29/`. Two of the five (L008, L085) are among the 53; the
+other three are among the 47 runs that no one labelled in the 53-run sheets. For the relabel of all 100 runs asked for
+in the third review, those three therefore count as seen before by Sahil, and agreement is reported separately for
+the 44 runs neither author had labelled.
+
