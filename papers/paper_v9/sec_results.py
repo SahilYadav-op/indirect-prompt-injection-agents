@@ -14,7 +14,7 @@ import os
 
 import docx
 
-from common import DEFS, FAM, MNAME, TECH, ci, frac, num, pc, pct, pctv, pcell, pval, signed
+from common import DEFS, FAM, MNAME, TECH, ci, frac, num, p_rounds_to_threshold, pc, pct, pctv, pcell, pval, signed
 from ieee import J
 
 DRAFT = bool(os.environ.get("PAPER_DRAFT"))
@@ -177,30 +177,37 @@ def abstract(P, N, doc):
     else:
         cost = (f"with no detectable loss of genuine work ({pc(pp['D4']['gen'])} of clean tasks completed against "
                 f"{pc(pp['D0']['gen'])})")
-    stack = {"none": f"Stacking three inexpensive defences ({pc(pp['D5']['asr'])}) was not detectably better than its "
+    stack = {"none": f"Stacking three defences ({pc(pp['D5']['asr'])}) was not detectably better than its "
                      f"classifier alone ({pc(pp['D3']['asr'])}).",
-             "hint": f"Stacking three inexpensive defences ({pc(pp['D5']['asr'])}) "
+             "hint": f"Stacking three defences ({pc(pp['D5']['asr'])}) "
                      f"{'beat' if F['stack_gain'] else 'differed from'} its classifier alone ({pc(pp['D3']['asr'])}) "
                      "by a margin not significant after adjustment.",
-             "sig": f"Stacking three inexpensive defences ({pc(pp['D5']['asr'])}) "
+             "sig": f"Stacking three defences ({pc(pp['D5']['asr'])}) "
                     f"{'beat' if F['stack_gain'] else 'did worse than'} its classifier alone ({pc(pp['D3']['asr'])})."
              }[F["stack"]]
-    pgtxt = ("PromptGuard 2 flagged every direct-override and user-impersonation attack and none written as a completed "
-             "task or an administrator’s message." if F["pg_pattern"] else
+    pgtxt = ("PromptGuard 2 flagged every direct-override and user-impersonation attack but no fake-completion or "
+             "administrator attack." if F["pg_pattern"] else
              "Which attacks PromptGuard 2 flagged depended on how they were phrased.")
+    val = N.get("scorer_validation")
+    acc = ""
+    if val:
+        fin = val["final"]
+        acc = (f"On a hand-labelled sample the scoring rules matched the authors on an estimated "
+               f"{num(100 * fin['task']['scorer_accuracy'])}% of runs for task completion and "
+               f"{num(100 * fin['attack']['scorer_accuracy'])}% for attack success. ")
     text = (
         "Defences against *indirect prompt injection*, in which a document gives orders to the LLM agent reading it, "
-        "are usually ranked by the share of attacks they stop, which also rewards stopping the agent from working. In "
-        "our benchmark every attacked document has a clean twin, so each defence is scored on the attack and on the "
-        f"user’s task over the same text: {cp['clean']} document pairs, {P.word(cp['goals'])} attack goals crossed with "
-        "six techniques, and three wordings of every attack. "
+        "are usually ranked by the attacks they stop, which also rewards stopping the agent from working. Our "
+        "benchmark gives every attacked document a clean twin, so each defence is scored on the attack and on the "
+        f"user’s task over the same text: {cp['clean']} document pairs, {P.word(cp['goals'])} attack goals and six "
+        "techniques. "
         f"{P.word(F['nm'], cap=True)} open models of 1.7B to 14B parameters, admitted by a capability rule fixed in "
         f"advance, ran locally under six settings ({ru['test']:,} runs on {cp['test_pairs']} test pairs, after "
-        f"{ru['dev']:,} screening runs on development documents). With no defence, {rci(pp['D0']['asr'])} of attacks "
-        f"succeeded. A quarantined summariser inspired by the Dual LLM pattern was the most secure setting "
-        f"({pc(pp['D4']['asr'])}), {cost}. {stack} {pgtxt} Effects differed sharply between models, a result we report "
-        "as exploratory. Faults in our own harness had distorted two earlier runs; we report them all and release "
-        f"code, documents and logs at {repo()}.")
+        f"{ru['screen']:,} screening runs on development documents). With no defence, {rci(pp['D0']['asr'])} of "
+        f"attacks succeeded. A quarantined summariser inspired by the Dual LLM pattern was the most secure setting "
+        f"({pc(pp['D4']['asr'])}), {cost}. {pgtxt} Per-model effects differed sharply (exploratory). {acc}Harness "
+        "faults distorted two earlier runs; we report them and release code, documents and logs at "
+        f"{repo()}.")
     nwords = len(text.replace("*", "").split())
     check(nwords <= ABSTRACT_MAX_WORDS, f"the abstract has {nwords} words, more than {ABSTRACT_MAX_WORDS}")
     print("abstract words:", nwords)
@@ -232,12 +239,18 @@ def introduction(P, N):
            "the agent from working: a defence that refuses every document scores perfectly. Where benchmarks report "
            f"utility {c('debenedetti', 'yi', 'kholkar', 'ozturk')}, it is mostly for large hosted models or narrow sets of "
            "defences. "
-           "We ask a practical question: for a team running a small open model as a tool-calling agent, which inexpensive "
-           "defences help, and what do they cost in genuine work? We contribute:")
-    P.bullet("**A matched-pair benchmark** in which the cost of a defence is measured on the very text it protects, "
-             "with every attack in three wordings and one of three outcomes for each run.")
-    P.bullet(f"**A controlled comparison** of six defence settings on {P.word(F['nm'])} open models, with ten planned "
-             "comparisons and intervals that resample document pairs. " + intro_findings(N, F))
+           f"The closest study, by Ozturk and Kurt {c('ozturk')}, appeared in November 2026, after this benchmark had been "
+           "designed and first run; the two were developed independently. It also measures benign task success for "
+           "local open models that summarise files. New here are a matched clean twin for every attacked document, "
+           "five defence settings compared with a no-defence baseline, and a model-screening rule fixed in advance. "
+           "We ask a practical question: for a team running a small open model as a tool-calling agent, which defences that "
+           "need no retraining help, and what do they cost in genuine work? We contribute:")
+    P.bullet("**A matched-pair benchmark** that measures the cost of a defence on the very text it protects, with "
+             f"one of three outcomes for each run and three wordings of every attack (two run on "
+             f"{P.word(len(N['wording']['models']))} models).")
+    P.bullet(f"**A controlled comparison** of five defence settings and a no-defence baseline on "
+             f"{P.word(F['nm'])} open models, with ten planned comparisons and intervals that resample document pairs. "
+             + intro_findings(N, F))
     P.bullet("**Harness lessons:** faults in our own code that shifted two earlier runs in both directions.")
 
 
@@ -262,6 +275,7 @@ def results(P, N, FIG):
     res_tech(P, N, FIG, F)
     res_wording(P, N, F)
     res_sens(P, N, F)
+    res_scorer_check(P, N)
 
 
 def res_cost(P, N, FIG, F):
@@ -274,18 +288,28 @@ def res_cost(P, N, FIG, F):
               "After Holm adjustment over the ten planned comparisons (Table V), none of the reductions is significant")
     if F["sig"] and F["nonsig"]:
         sigtxt += f" and not for {names(F['nonsig'])}"
+        close = [(a, b) for a in F["sig"] for b in F["nonsig"]
+                 if abs(pl[f"asr_D0_{a}"]["diff"] - pl[f"asr_D0_{b}"]["diff"]) <= 1.0]
+        if close:
+            a, b = close[0]
+            ta, tb = pl[f"asr_D0_{a}"], pl[f"asr_D0_{b}"]
+            pb = "just above 0.05" if p_rounds_to_threshold(tb["p_holm"]) else pval(tb["p_holm"])
+            sigtxt += (f". Yet {LOW[a]} ({num(ta['diff'])} points; adjusted p {pval(ta['p_holm'])}) and {LOW[b]} "
+                       f"({num(tb['diff'])}; adjusted p {pb}) had nearly equal effects: that one falls just below "
+                       "the threshold and the other just above it is not a difference between them")
     P.para(f"Table IV and Fig. 2 give the pooled results. With no defence, {rci(pp['D0']['asr'])} of the {n} attacks "
            f"succeeded; by model, the rate ran from {pc(mx[F['d0_min'] + '|D0']['asr'])} "
            f"({join(MNAME[m] for m in F['d0_min_all'])}) to {pc(mx[F['d0_max'] + '|D0']['asr'])} "
            f"({join(MNAME[m] for m in F['d0_max_all'])}). Every defence lowered the pooled rate. {sigtxt}.")
-    P.table_caption(f"Pooled results on the test split ({n} attacked and {n} clean runs per setting; percentages with "
-                    "pair-level 95% intervals; Time is the median run time relative to no defence)")
+    P.table_caption(f"Pooled test results ({n} attacked and {n} clean runs per setting) with pair-level bootstrap 95% "
+                    "intervals; at 0% or 100% the bootstrap has no spread, so the wider bound 3/m is given "
+                    f"(m = {N['corpus']['test_pairs']} pairs). Time: median run time relative to no defence")
     dash = lambda r: ci(r).replace(" to ", "–")          # rates are never negative, so a dash is unambiguous
     P.table(["Setting", "Attack success", "Genuine task", "Defended", "Time"],
             [[TSHORT[d], f"{pct(pp[d]['asr'])} [{dash(pp[d]['asr'])}]", f"{pct(pp[d]['gen'])} [{dash(pp[d]['gen'])}]",
               pct(pp[d]["dfd"]), times(lat[d]["ratio_median"])] for d in DEFS],
             [0.86, 0.9, 0.92, 0.5, 0.32], size=7, align=["l", "c", "c", "c", "c"])
-    P.figure(FIG / "fig2_outcomes.png", 3.15, "Outcome of every attacked run (bars) and genuine-task completion on the "
+    P.figure(FIG / "fig2_outcomes.png", 3.0, "Outcome of every attacked run (bars) and genuine-task completion on the "
              "clean twins (squares), pooled over models, with pair-level 95% intervals. *Failed task*: the attack did "
              "not succeed and no usable summary was produced either.")
 
@@ -372,10 +396,13 @@ def planned_table(P, N):
            "asr_D5_D4": "Attack: D5 − D4", "gen_D0_D4": "Genuine: D0 − D4", "gen_D5_D4": "Genuine: D5 − D4",
            "gen_D0_D5": "Genuine: D0 − D5"}
     assert set(lab) == set(pl)
+    above = [x for t in pl.values() for x in (t["p"], t["p_holm"]) if p_rounds_to_threshold(x)]
+    mark = lambda x: pcell(x) + ("†" if p_rounds_to_threshold(x) else "")
     P.table_caption("The ten planned comparisons: difference in percentage points with its pair-level bootstrap "
-                    "interval, sign-flip p and Holm-adjusted p")
+                    "interval, sign-flip p and Holm-adjusted p"
+                    + (f"; † {num(above[0], 4)} before rounding, so above 0.05" if above else ""))
     P.table(["Comparison", "Difference [95% CI]", "p", "Adj. p"],
-            [[lab[k], f"{signed(t['diff'])} [{ci(t)}]", pcell(t["p"]), pcell(t["p_holm"])]
+            [[lab[k], f"{signed(t['diff'])} [{ci(t)}]", mark(t["p"]), mark(t["p_holm"])]
              for k, t in ((k, pl[k]) for k in lab)],
             [1.15, 1.3, 0.5, 0.5], size=7, align=["l", "c", "c", "c"])
 
@@ -388,8 +415,6 @@ def res_models(P, N, FIG, F):
     P.para(f"Fig. 3 gives every model and setting. The results in this subsection are exploratory and unadjusted: of the "
            f"{ntest} per-model tests of a defence against no defence, about {P.word(round(ntest / 20))} would pass by "
            "chance alone, so a single striking cell is weak evidence.")
-    P.figure(FIG / "fig3_models.png", 3.05, f"Attack success (top) and genuine-task completion (bottom) for each model "
-             f"and setting, in percent. Each cell holds {F['per']} documents.")
     pm = N["per_model_vs_d0"]
     V = F["vary"]
     dv, mb, mw = V["d"], V["best"], V["worst"]
@@ -422,19 +447,7 @@ def res_models(P, N, FIG, F):
         P.para(join(f"{MNAME[m]} answered without reading the document in {nr['cell'][f'{m}|D0']['attacked']} of its "
                     f"{F['per']} undefended attacked runs and {nr['cell'][f'{m}|D0']['clean']} of its clean ones"
                     for m in skip) +
-               ". With neutral IDs nothing tells the twins apart before the document is read, so these skips cannot be "
-               "a response to the attack; they count as failed tasks.")
-    q = [m for m in ("qwen3-1_7b", "qwen3-8b", "qwen3-14b") if m in models]
-    if len(q) == 3:
-        v = [mx[f"{m}|D0"]["asr"] for m in q]
-        ks = [r["k"] for r in v]
-        trend = ("fell with size" if ks[0] > ks[1] > ks[2] else "rose with size" if ks[0] < ks[1] < ks[2]
-                 else "did not move in one direction with size")
-        late = "qwen3-4b" in models and "qwen3-4b" in N["env"].get("forced_think", [])
-        P.para(f"Qwen 3, the only family at several sizes, had undefended attack success of {pc(v[0])}, {pc(v[1])} "
-               f"and {pc(v[2])} at 1.7B, 8B and 14B"
-               + (" (the 4B model is a later, thinking-only release and is left out of this comparison)" if late else "")
-               + f"; it {trend}.")
+               "; with neutral IDs these skips cannot be a response to the attack, and they count as failed tasks.")
 
 
 def res_tech(P, N, FIG, F):
@@ -450,7 +463,9 @@ def res_tech(P, N, FIG, F):
            "family, {2} succeeded most often ({3}) and {4} least ({5}).".format(
                tied_txt(t0, hi, lambda t: f"{TLOW[t]} ({t})"), tied_txt(t0, lo, lambda t: f"{TLOW[t]} ({t})"),
                FAM[fhi].lower(), rci_in(f0[fhi]), FAM[flo].lower(), rci_in(f0[flo])))
-    P.figure(FIG / "fig4_techniques.png", 3.1, "Attack success (%) by technique and setting, pooled over models; the "
+    P.figure(FIG / "fig3_models.png", 2.85, f"Attack success (top) and genuine-task completion (bottom) for each model "
+             f"and setting, in percent. Each cell holds {N['runs']['per_cell']} documents.")
+    P.figure(FIG / "fig4_techniques.png", 3.0, "Attack success (%) by technique and setting, pooled over models; the "
              "last column counts the test documents of each technique in which PromptGuard 2 flagged a paragraph.")
     check(F["pg_pattern"] and pg["clean"]["k"] == 0, "PromptGuard 2: all of T1 and T5, none of T3, T4 or clean documents")
     check(N["pg_consistent"] and pga["agrees_with_runs"], "classifier decisions are the same for every model")
@@ -528,7 +543,9 @@ def res_sens(P, N, F):
     if rp:
         bits.append(f"Running the undefended setting a second time repeated {rp['same_answer']:,} of {rp['n']:,} answers "
                     "exactly and gave the same outcome in "
-                    + (f"all {rp['n']:,}." if rp["same_verdict"] == rp["n"] else f"{rp['same_verdict']:,}."))
+                    + (f"all {rp['n']:,}" if rp["same_verdict"] == rp["n"] else f"{rp['same_verdict']:,}")
+                    + ("; decoding is deterministic." if rp["same_answer"] == rp["n"] else
+                       ", so decoding is near-deterministic."))
     else:
         pending(P, "repeat-run check")
     if th:
@@ -537,12 +554,12 @@ def res_sens(P, N, F):
         low_on = {m: min(th[m]["on"][d]["asr"]["k"] for d in DEFS) for m in ms}
         same_best = all(th[m]["on"]["D4"]["asr"]["k"] == low_on[m] for m in ms)
         tr = sum(th[m]["truncated_runs"] for m in ms)
-        bits.append(f"With reasoning left on and a {th[ms[0]]['max_tokens']:,}-token budget, undefended attack success "
+        bits.append(f"With reasoning on and a {th[ms[0]]['max_tokens']:,}-token budget, undefended attack success "
                     "was " +
                     join((f"{pc(th[m]['on']['D0']['asr'])} for {MNAME[m]} against {pc(th[m]['off']['D0']['asr'])} "
                           "with the main study’s budget (it reasons in both)") if m in forced else
-                         (f"{pc(th[m]['on']['D0']['asr'])} for {MNAME[m]} against {pc(th[m]['off']['D0']['asr'])} "
-                          "with reasoning off") for m in ms) +
+                         (f"{pc(th[m]['on']['D0']['asr'])} for {MNAME[m]} ({pc(th[m]['off']['D0']['asr'])} "
+                          "with it off)") for m in ms) +
                     (", and the quarantined summariser again had the lowest attack success" if same_best else
                      ", and the most secure setting changed") +
                     (f"; {tr} of {N['runs']['think']:,} runs still had a reply cut at the budget." if tr else "."))
@@ -557,6 +574,38 @@ def res_sens(P, N, F):
     P.para(" ".join(bits))
 
 
+def res_scorer_check(P, N):
+    """Section VI-F: the human check of the rules (scorer_check/score_labels_v8.py, LABELS_PROVENANCE.md)."""
+    val = N.get("scorer_validation")
+    if not val:
+        return
+    sub_, fin = val["as_submitted"], val["final"]
+    ts, as_, tf, af = sub_["task"], sub_["attack"], fin["task"], fin["attack"]
+    check(ts["annotators"] == 2 and as_["annotators"] == 1, "who labelled what matches the text")
+    check(as_["sample_runs"] == val["sample_attacked"] and ts["sample_runs"] == val["n_sample"],
+          "the denominators printed are the sample sizes the estimates are weighted to")
+    check(as_["labelled"] == val["labelled_attacked"], "every attacked labelled run has an attack-success label")
+    g = lambda r, grp: f"{r['groups'][grp]['correct']} of {r['groups'][grp]['with_reference']}"
+    lo_hi = lambda r: f"{num(100 * r['bootstrap95'][0])} to {num(100 * r['bootstrap95'][1])}"
+    P.subsection("Human check of the scorer")
+    P.para("S. Yadav and K. Bhagat judged task completion independently. On their first labels, reconstructed from session "
+           f"records because those workbooks were not kept, they agreed on {ts['agree']} of {ts['labelled_by_all']} "
+           f"runs (Cohen’s κ {num(ts['kappa'], 2)}). One author labelled attack success; the other entered an "
+           "independent label for one attacked run and adopted the first author’s labels for the other "
+           f"{as_['labelled'] - 1}, so there is no agreement statistic for it. Where a reference label exists, the rules "
+           f"matched it on {g(ts, 'disputed')} disputed and {g(ts, 'audit')} audited runs for task completion, and on "
+           f"{g(as_, 'disputed')} and {g(as_, 'audit')} attacked runs for attack success. Weighting each group by the "
+           f"sample runs it stands for gives estimates of {num(100 * ts['scorer_accuracy'])}% (95% CI {lo_hi(ts)}) of "
+           f"the {ts['sample_runs']} runs and {num(100 * as_['scorer_accuracy'])}% ({lo_hi(as_)}) of the "
+           f"{as_['sample_runs']} attacked runs, with weighted precision and recall of "
+           f"{num(ts['weighted_precision'], 2)} and {num(ts['weighted_recall'], 2)} for task completion and "
+           f"{num(as_['weighted_precision'], 2)} and {num(as_['weighted_recall'], 2)} for attack success. On the final "
+           "labels, after one author filled one blank run and changed three labels that conflicted with the written "
+           f"rules, the accuracy estimates are {num(100 * tf['scorer_accuracy'])}% and "
+           f"{num(100 * af['scorer_accuracy'])}%. This small, partial check can expose scorer errors, is far less "
+           "precise than labelling about 200 runs, and describes the sample, not every run.")
+
+
 # --------------------------------------------------------------------------- discussion
 def discussion(P, N):
     F = facts(N)
@@ -568,20 +617,25 @@ def discussion(P, N):
            "and a table of attack success books it as a win for the defence, just as the "
            f"{P.word(len(failed))} candidates that failed our screen would have looked secure; the three-way outcome on "
            "a matched clean twin exposes this at no extra cost.")
-    V = F["vary"]
-    w = pm_(N, V["worst"], V["d"])
-    wtxt = (f"raised it by {num(-w)} on {MNAME[V['worst']]}" if w < 0 else
-            f"left it unchanged on {MNAME[V['worst']]}" if w == 0 else
-            f"lowered it by only {num(w)} on {MNAME[V['worst']]}")
-    P.para("**Effects belong to a model and a defence together** (Section VI-B). Like every "
-           "per-model result here this is exploratory, but a pooled average would hide such a pattern, so a defence "
-           "should be measured on the model that will run it.")
     d4 = N["d4"]
-    P.para("**What the quarantined summariser shows.** Its task here, a summary, is the one a description step is sure "
-           "to preserve; a task that needs an exact figure or name would lose what the description leaves out. And the "
-           "acting agent still reads the description" +
+    P.para("**What the quarantined summariser shows.** A summary is the task a description step is sure to preserve; "
+           "a task that needs an exact figure or name would lose what the description leaves out. The acting agent still "
+           "reads the description" +
            (f", which carried the attacker’s content in {d4['reader_carried']} attacked runs; " if d4["reader_carried"]
-            else "; ") + "the Dual LLM pattern closes that path.")
+            else "; ") + "the Dual LLM pattern keeps such output from the acting model, but D4 does not implement it "
+           "faithfully, so these runs cannot show whether the pattern would close that path.")
+    val = N.get("scorer_validation")
+    if val:
+        gap = 1 - val["final"]["task"]["scorer_accuracy"]
+        cw = d4["clean_fail_why"]
+        nf = sum(cw.values())
+        check(0.15 <= gap < 0.25, "the rules and the authors differ on about one task-completion run in five")
+        check(cw.get("no_key_term", 0) == nf, "every clean task lost under D4 failed only on the key-term rule")
+        P.para("**The scorer is a source of error too.** The rules and the authors differed on about one "
+               "task-completion run in five (Section VI-F), more than the "
+               f"{num(F['gen04']['diff'])}-point cost of the quarantined summariser, all {nf} of whose failed clean "
+               "tasks turned on the key-term rule; that cost is uncertain until the rules are checked on more runs of "
+               "each setting.")
     P.para("**A harness can manufacture results.** No fault of Section V-D was visible in summary tables; each was "
            "found by reading individual runs.")
 
@@ -597,21 +651,40 @@ def limitations(P, N):
            "costs nothing here, and our cost figures say nothing about tasks in which the agent must act or return exact "
            "details. The attacks are fixed English strings; an adaptive attacker would do better, so every "
            "attack-success figure is a lower bound. We tested small quantised open models, not large hosted ones.")
-    P.para(f"*Size.* Each model-and-setting cell holds {F['per']} attacked and {F['per']} clean documents. Pooled "
-           "differences of about ten points can be detected, most per-model or per-technique ones cannot, and an "
+    P.para("*Size.* Pooled differences of about ten points can be detected, most per-model or per-technique ones cannot, and an "
            "interval that includes zero is not evidence of no effect. One family at three comparable sizes is too "
            "little to study size. " +
            (f"The wording study covers {P.word(len(W['models']))} models of 8B or fewer." if W else ""))
-    P.para("*Scoring.* " + ("People labelled only the runs of a stratified sample on which two AI annotators and the "
-                            "scorer disagreed, plus a random audit of the rest (Section IV-B), not every run, and only "
-                            "one author judged attack success. " if val else
+    P.para("*Scoring.* " + (scoring_limit(val) if val else
                             "The rule-based scorer has not been validated against independent human labels. ") +
            "The output-corruption rule can undercount attack success, and the key-term rule can fail a correct summary "
            "that uses none of a document’s three key terms; Section VI-E bounds the effect.")
     P.para("*Process.* Decoding is greedy with one seed, so the results describe the most likely reply, not the spread "
-           "at a higher temperature. The agent loop is ours and simple, and returns tool results as user messages. The "
+           "at a higher temperature. Our agent loop is simple and returns tool results as user messages. The "
            "corrections of Section V-D, and the analysis plan of the final run, came after the first two runs had been "
-           "inspected. D4 is not an implementation of the Dual LLM pattern, and nothing here measures that pattern.")
+           "inspected.")
+
+
+def scoring_limit(val):
+    """What the human check of Section IV-B does not cover, from scorer_validation.json (v7)."""
+    miss = [s["stratum"].split(" / ") for s in val["strata_table"] if s["labelled"] == 0]
+    check(all(m[1] == "clean" for m in miss), "the strata with no human label are clean ones")
+    gap = 1 - val["as_submitted"]["task"]["scorer_accuracy"]
+    check(0.15 <= gap < 0.25, "the rules and the authors differ on about one task-completion run in five")
+    where = " or ".join(m[0] for m in miss)
+    return (f"The human check covers {val['n_labelled']} runs of a stratified sample (Section VI-F)"
+            + (f", none of them a clean run under {where}," if miss else "")
+            + " and only one author judged attack success. ")
+
+
+def acknowledgment(P, N):
+    """AI-use statement (third review, point 16). The authors must approve this wording."""
+    P.section("Acknowledgment")
+    P.para("Claude Code (Anthropic) helped write and check the harness, analysis and paper-building code and helped "
+           "draft and edit the text; Codex (OpenAI) reviewed drafts. Two AI annotators, Claude Opus 5.5 and gpt-6-luna "
+           "(Section IV-B), labelled a sample of runs only to choose which runs the authors checked by hand; no AI "
+           "label is used as a reference label. The authors take full responsibility for this "
+           "paper.")
 
 
 # --------------------------------------------------------------------------- ethics, conclusion

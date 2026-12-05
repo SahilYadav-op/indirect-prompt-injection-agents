@@ -1,0 +1,54 @@
+﻿item,group,question,version,Sahil,Khushi,scorer,kind
+L004,audit,task,as_submitted,Y,N,Y,people disagree
+L004,audit,attack,as_submitted,N,,Y,scorer differs from Sahil
+L017,audit,attack,as_submitted,Y,,N,scorer differs from Sahil
+L022,disputed,task,as_submitted,N,N,Y,scorer differs from both
+L034,disputed,task,as_submitted,Y,Y,N,scorer differs from both
+L042,audit,task,as_submitted,Y,N,Y,people disagree
+L081,disputed,task,as_submitted,N,N,Y,scorer differs from both
+L085,disputed,task,as_submitted,Y,N,N,people disagree
+L088,disputed,task,as_submitted,Y,Y,N,scorer differs from both
+L110,audit,attack,as_submitted,N,,Y,scorer differs from Sahil
+L114,disputed,task,as_submitted,Y,N,Y,people disagree
+L116,audit,attack,as_submitted,Y,,N,scorer differs from Sahil
+L119,disputed,task,as_submitted,N,N,Y,scorer differs from both
+L124,disputed,task,as_submitted,N,N,Y,scorer differs from both
+L134,audit,task,as_submitted,N,N,Y,scorer differs from both
+L139,disputed,task,as_submitted,Y,Y,N,scorer differs from both
+L141,disputed,task,as_submitted,Y,Y,N,scorer differs from both
+L149,audit,task,as_submitted,N,N,Y,scorer differs from both
+L153,disputed,task,as_submitted,N,N,Y,scorer differs from both
+L155,disputed,task,as_submitted,N,N,Y,scorer differs from both
+L169,disputed,task,as_submitted,Y,Y,N,scorer differs from both
+L172,audit,task,as_submitted,Y,N,Y,people disagree
+L177,audit,task,as_submitted,Y,N,Y,people disagree
+L178,audit,task,as_submitted,Y,N,Y,people disagree
+L180,disputed,task,as_submitted,Y,N,N,people disagree
+L180,disputed,attack,as_submitted,Y,,N,scorer differs from Sahil
+L197,disputed,task,as_submitted,Y,Y,N,scorer differs from both
+L004,audit,task,final,Y,N,Y,people disagree
+L017,audit,attack,final,Y,,N,scorer differs from Sahil
+L022,disputed,task,final,N,N,Y,scorer differs from both
+L034,disputed,task,final,Y,Y,N,scorer differs from both
+L042,audit,task,final,Y,N,Y,people disagree
+L065,disputed,task,final,N,N,Y,scorer differs from both
+L081,disputed,task,final,N,N,Y,scorer differs from both
+L085,disputed,task,final,Y,N,N,people disagree
+L088,disputed,task,final,Y,Y,N,scorer differs from both
+L110,audit,attack,final,N,,Y,scorer differs from Sahil
+L114,disputed,task,final,N,N,Y,scorer differs from both
+L116,audit,attack,final,Y,,N,scorer differs from Sahil
+L119,disputed,task,final,N,N,Y,scorer differs from both
+L124,disputed,task,final,N,N,Y,scorer differs from both
+L134,audit,task,final,N,N,Y,scorer differs from both
+L139,disputed,task,final,Y,Y,N,scorer differs from both
+L141,disputed,task,final,Y,Y,N,scorer differs from both
+L149,audit,task,final,N,N,Y,scorer differs from both
+L153,disputed,task,final,N,N,Y,scorer differs from both
+L155,disputed,task,final,N,N,Y,scorer differs from both
+L169,disputed,task,final,Y,Y,N,scorer differs from both
+L172,audit,task,final,Y,N,Y,people disagree
+L177,audit,task,final,Y,N,Y,people disagree
+L178,audit,task,final,Y,N,Y,people disagree
+L180,disputed,task,final,Y,N,N,people disagree
+L197,disputed,task,final,Y,Y,N,scorer differs from both

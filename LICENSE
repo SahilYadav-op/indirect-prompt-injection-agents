@@ -1,0 +1,33 @@
+Copyright (c) 2026 Sahil Yadav, Khushi Bhagat and Vibha Nehra. All rights reserved.
+
+This repository accompanies a research paper that has not yet been published: "What Do Prompt
+Injection Defenses Cost? A Matched-Pair Benchmark for Small Tool-Calling LLM Agents on a Read-Only
+Task". It is public only so that reviewers and readers can inspect and check the work reported there.
+
+PERMITTED
+You may view the contents of this repository, and download and run them on your own computer, solely
+to inspect, check or reproduce the results reported in the paper. You may quote brief excerpts with a
+full citation of the paper and of this repository, as the law allows.
+
+NOT PERMITTED WITHOUT PRIOR WRITTEN PERMISSION FROM THE COPYRIGHT HOLDERS
+- copying, redistributing, republishing or mirroring any part of this repository, in original or
+  modified form, outside GitHub's own forking feature;
+- modifying it, merging it into other work, or creating derivative works from it;
+- using any part of it (including the code, the benchmark documents, the attack texts, the run logs,
+  the label sheets and the paper text) in another publication, product, benchmark, dataset or service;
+- using it to train, fine-tune or evaluate any machine-learning model or system other than to
+  reproduce the paper's results;
+- selling, sublicensing or otherwise making it available to others.
+
+GitHub's Terms of Service let GitHub users view and fork public repositories on GitHub. That grants no
+other right to use, copy or distribute these contents.
+
+No patent or trademark rights are granted. The model weights, tools and third-party works the code
+refers to remain under their own licences and are not included.
+
+The authors intend to replace this licence with an open one after the paper is published.
+
+To ask for permission, open an issue in this repository.
+
+THE CONTENTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL
+THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE CONTENTS.

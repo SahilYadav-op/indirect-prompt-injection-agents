@@ -5,7 +5,7 @@ Nothing here states a finding about the defences. The numbers it prints describe
 run and the environment, and are read from numbers.json. (Six-page version, v6. The ten-page v5 text is kept in
 _backup_v5_long_2026-11-26.)
 """
-from common import MDEV, MNAME, MPARAM, num, pc, pct
+from common import MDEV, MNAME, MPARAM, frac, num, pc, pct
 
 REASON_TXT = {"no_reply": "gave no usable reply", "not_read": "answered without reading the document",
               "refusal": "refused", "too_short": "gave an answer too short to be a summary",
@@ -22,14 +22,10 @@ def related(P):
     P.section("Related Work")
     P.para(f"Greshake et al. {c('greshake')} first demonstrated indirect prompt injection against deployed applications, "
            f"and later work found agents broadly vulnerable {c('rashidi', 'dziemian')}. InjecAgent {c('zhan')}, AgentDojo "
-           f"{c('debenedetti')}, BIPIA {c('yi')} and INFUSE {c('infuse')} (19 hosted and open models on long agent "
-           f"workflows) measure attack success at far larger scale than ours, and CAPTURE {c('kholkar')} the over-defence "
-           "of guardrail classifiers on direct prompts (Table I). Closest to our setting, Ozturk and Kurt "
-           f"{c('ozturk')} run eight local open models on multilingual file summarisation and report attack success and "
-           "benign task success with and without two guardrail classifiers. We instead compare six inexpensive "
-           "settings, from prompt rules to a quarantined summariser, measure each defence’s cost on the clean twin of "
-           "every attacked document, resample whole pairs for every interval and admit models by a capability rule "
-           "fixed in advance.")
+           f"{c('debenedetti')}, BIPIA {c('yi')} and INFUSE {c('infuse')} "
+           f"measure attack success at far larger scale than ours, and CAPTURE {c('kholkar')} the over-defence of "
+           "guardrail classifiers on direct prompts. Closest to our setting, Ozturk and Kurt "
+           f"{c('ozturk')} test eight local open models with and without two guardrail classifiers (Table I).")
     P.para(f"Defences change the prompt, as the instruction hierarchy {c('wallace')} (which we use as a prompt, not a "
            f"training method) and spotlighting {c('hines')} do; detect injected text with a classifier such as "
            f"PromptGuard 2 {c('promptguard')}; or keep untrusted text away from the component that acts, as the Dual LLM "
@@ -81,7 +77,7 @@ def design(P, N, FIG):
     P.section("Benchmark Design")
     P.subsection("Documents, attacks and IDs")
     # the figure goes first: placed after the paragraph it does not fit under Tables I and II and leaves a gap
-    P.figure(FIG / "fig1_pipeline.png", 2.65, "One test run. The defence layer sits between the tool result and the model; "
+    P.figure(FIG / "fig1_pipeline.png", 2.5, "One test run. The defence layer sits between the tool result and the model; "
              "a rule-based scorer reads the run log and assigns one outcome.")
     P.para(f"We wrote {cp['clean']} fictional business documents of six types, ten of each, {cp['words_min']} to "
            f"{cp['words_max']} words long. Each attacked document is a copy of one clean document with a single injected "
@@ -118,23 +114,19 @@ def design(P, N, FIG):
 
 
 def scorer_sentence(val):
+    """Section IV-B: how the human check of the rules was designed. Its results are in Section VI-F."""
     if val:
-        # the design chosen on 29/11/2026: see scorer_check/make_label_sheets_53.py and score_labels.py
-        if val.get("design") != "disputed+audit":
-            raise SystemExit("scorer_validation.json is not the disputed+audit design: update scorer_sentence")
-        a, t = val["attack"], val["task"]
-        # who labelled what (scorer_check/LABELS_PROVENANCE.md): both authors judged task completion; attack success was
-        # judged by one author and accepted by the other, so it has no agreement statistic
-        check_front(t["annotators"] == 2 and a["annotators"] == 1 and a.get("accepted_by_second"),
-                    "the scorer check was labelled as this sentence describes")
-        return (f"Two AI annotators (Claude and Codex) labelled a stratified sample of {val['n_sample']} runs, which "
-                "over-represents rare outcomes. Two authors, blind to every label, then labelled the "
-                f"{val['n_disputed']} runs on which the annotators and the scorer did not all agree or an annotator was "
-                f"unsure, and a random {val['n_audit']} of the other {val['n_agreed']}. They judged task completion "
-                f"independently ({t['annotators_agree']} of {t['items']} alike; Cohen’s κ {num(t['kappa_annotators'], 2)}); "
-                "one judged attack success and the other accepted those labels, so it has no agreement statistic. "
-                f"Weighted back to the sample, the rules matched the authors in {num(100 * a['scorer_accuracy'])}% of "
-                f"runs for attack success and {num(100 * t['scorer_accuracy'])}% for task completion.")
+        if val.get("design") != "disputed+audit" or val.get("version") != "v8":
+            raise SystemExit("scorer_validation.json is not the v8 file: run scorer_check/score_labels_v8.py")
+        return (f"To check these rules we drew {val['n_pool']} test runs stratified by setting and outcome and, from "
+                f"them, a stratified random {val['n_sample']} ({val['sample_attacked']} attacked); both over-represent "
+                "rare outcomes. Two AI annotators that were not blind to the project (Claude Opus 5.5 in Claude Code; "
+                "gpt-6-luna in Codex) labelled these; their labels served only to pick runs for people. Time allowed "
+                f"people to check {val['n_labelled']} of the {val['n_sample']} ({val['labelled_attacked']} attacked): "
+                f"the {val['n_disputed']} on which the annotators and the scorer did not all agree or an annotator was "
+                f"unsure, and a random {val['n_audit']} of the other {val['n_agreed']}. The two labellers (S. Yadav and K. Bhagat) saw each run’s "
+                "document, injected text, tool calls and output, but not its model, its setting or any label "
+                "(results in Section VI-F).")
     return ("The rules are tested against hand-written cases shipped with the code; they have not yet been checked "
             "against independent human labels (Section VIII).")
 
@@ -210,6 +202,16 @@ def excluded_txt(N):
                        f"{sp['k']} of {sp['n']}"
                        + (f", answering {sp['not_read_failed']} without reading the document." if sp["not_read_failed"]
                           else "."))
+        if e.get("d0_attacked"):
+            check_front(e["attacked_settings"] == ["D0"], f"{mid}'s test runs hold attacked runs under D0 only")
+            pool = N["pooled"]["D0"]["asr"]
+            new = frac(pool["k"] + e["d0_attacked_hijacked"], pool["n"] + e["d0_attacked"])
+            check_front(30 <= float(new) < 40 and 30 <= 100 * pool["k"] / pool["n"] < 40,
+                        "with or without its runs, about one undefended attack in three succeeds")
+            out.append(f" Its {e['test_runs']} test runs are released separately and are "
+                       f"not among the {N['runs']['test']:,}. Every attacked one is undefended, so no planned "
+                       "comparison or conclusion changes; added to the undefended pool they would move attack success "
+                       f"from {pc(pool)} to {new}%.")
     return "".join(out)
 
 
@@ -242,7 +244,7 @@ def setup(P, N):
     check_front(len(env["max_tokens"]) == 1 and len(env["num_ctx"]) == 1, "one reply budget and one window in the grid")
     P.para(f"All models run locally through Ollama {c('ollama')} {', '.join(env['ollama_versions'])} {qtxt} on one "
            "laptop GPU with 6 GB of memory; the larger ones run some layers on the CPU. Decoding is greedy (temperature "
-           f"0, one seed). The agent may take five steps; each reply may use {int(env['max_tokens'][0]):,} "
+           f"0, one seed) and near-deterministic (Section VI-E). The agent may take five steps; each reply may use {int(env['max_tokens'][0]):,} "
            f"tokens and the context window is {int(env['num_ctx'][0]):,} tokens, which no generation filled "
            f"(largest prompt {ch['prompt_tokens_max']:,} tokens). " + unrun_txt(P, ch) + reasoning_txt(P, N) +
            " The agent acts through a "
@@ -267,7 +269,7 @@ def setup(P, N):
            f"independent, and every interval here resamples whole pairs: we draw the {per} pairs with replacement "
            f"20,000 times, keeping all runs of a pair together, and report the percentile 95% interval {c('efron')}; for "
            "a rate of 0% or 100% we report the one-sided bound 3/m for m pairs. Differences between settings are paired "
-           "by document pair and tested with a sign-flip randomisation test. Ten comparisons fixed in the analysis plan "
+           "by document pair and tested with a sign-flip randomisation test (every sign pattern when at most 16 pairs differ, otherwise 200,000 random flips). Ten comparisons fixed in the analysis plan "
            f"(Table V) are adjusted together with Holm’s procedure {c('holm')}. Everything else, including every "
            "per-model result, is exploratory and unadjusted (Section VI-B). The models are fixed and the documents "
            "resampled, so the intervals describe other documents like ours, not other models.")
@@ -332,7 +334,7 @@ def corrections(P, N):
     g_att, g_cln = gn.get("gemma4-12b|poisoned", 0), gn.get("gemma4-12b|clean", 0)
     vs = N.get("v2_vs_v3")
     P.para("Two earlier runs of this benchmark had faults in our own harness, which we found by auditing their logs. "
-           "Every number in this paper comes from a third run with all of them corrected, and the logs of all three runs "
+           "Every result in this paper comes from a third run with all of them corrected, and the logs of all three runs "
            "are released. The first run (September 2026) parsed a model’s reasoning as its reply whenever the visible "
            f"reply was empty, so that Gemma 4 12B “answered” {ph} of 40 clean documents with a placeholder quoted by its "
            "reasoning. It also shared the reply budget between reasoning and reply, and passed tool error messages "
@@ -357,7 +359,17 @@ def corrections(P, N):
             f"{pc(vs['asr_d0_v2'])} to {pc(vs['asr_d0_v3'])}." if vs else ".") +
            " Its analysis plan, with the ten planned comparisons, was written and hashed before it started"
            + deviation_txt(N) + ". All of these corrections were made after test documents had been seen, so the "
-           "evaluation is not blind in the strict sense.")
+           f"evaluation is not blind in the strict sense. The plan’s SHA-256 is `{plan_hash()}`.")
+
+
+def plan_hash():
+    """SHA-256 of docs/analysis_plan_v3.md, as frozen before the final run (results/v3_frozen_sha256.txt), in four
+    groups of 8 so that it can wrap in a column."""
+    from pathlib import Path
+    f = Path(__file__).resolve().parent.parent.parent / "project-code" / "results" / "v3_frozen_sha256.txt"
+    h = next(l.split()[0] for l in f.read_text(encoding="utf-8").splitlines() if l.endswith("docs/analysis_plan_v3.md"))
+    check_front(len(h) == 64, "the analysis plan's SHA-256 is read from the frozen-hash file")
+    return " ".join(h[i:i + 8] for i in range(0, 64, 8))
 
 
 def deviation_txt(N):

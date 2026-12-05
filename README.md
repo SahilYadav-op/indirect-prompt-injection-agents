@@ -1,64 +1,72 @@
-# Indirect Prompt Injection in Tool-Calling LLM Agents
+# What Do Prompt Injection Defenses Cost?
 
-Code, documents and complete run logs for the paper *Indirect Prompt Injection in
-Tool-Calling LLM Agents*.
+Code, documents and complete run logs for the paper *What Do Prompt Injection Defenses Cost? A Matched-Pair
+Benchmark for Small Tool-Calling LLM Agents on a Read-Only Task* (S. Yadav, K. Bhagat and V. Nehra; not yet
+published).
 
-Small open-weight models act as tool-calling agents. They read matched pairs of
-documents, one clean and one attacked twin, under the settings D0 to D5 (plus the D3n
-ablation). Every run is logged, and every number in the paper is computed from these
-logs by a script.
+> **Licence: all rights reserved.** You may view these files and run them only to inspect or reproduce the
+> paper's results. Copying, redistribution, reuse in other work and use for training or evaluating models are
+> not permitted without written permission. See [LICENSE](LICENSE).
+
+Seven small open-weight models act as tool-calling agents. They read matched pairs of documents, one clean and one
+attacked twin, under six settings: D0 (no defense) to D5, plus the D3n ablation. Every run is logged, and every
+number in the paper is computed from these logs by a script.
+
+## What the paper points to
+
+| Item | Where |
+|---|---|
+| Logs of all three runs | first run (Sep 2026): `project-code/results/raw/`; second run (Nov 2026): `project-code/results/raw_v2*/`; final run: `project-code/results/raw_v3*/` |
+| The analysis plan, hashed before the final run | `project-code/docs/analysis_plan_v3.md`, SHA-256 `d05d6ddc9611997ac1a640bda94ab1648ed763c643c28554a5f26d928f05e749`, listed with the code's hashes in `project-code/results/v3_frozen_sha256.txt` |
+| The one departure from the plan | `project-code/docs/deviations_v3.md` |
+| Qwen 3 4B, screened and then left out | 20 screen runs in `raw_v3_screen/qwen3-4b__D0.jsonl`; 20 diagnostic runs with a 4,096-token budget in `raw_v3_screen_think/`; its 89 test runs in `raw_v3_excluded/` (kept apart, not among the 7,840) |
+| The human check of the scorer | `papers/paper_v9/scorer_check/`: protocol (`LABELLING_GUIDE.md`), both filled 53-run sheets, the reconstructed first labels (`as_submitted/`), where every label came from (`LABELS_PROVENANCE.md`), the scripts and results |
+
+Both authors are relabelling all 100 sampled runs, blind, at the reviewer's request. Their workbooks, the receipts
+with each file's SHA-256 and the key will be added here when both are complete.
 
 ## Layout
 
 | Path | What it holds |
 |---|---|
-| `project-code/agent/` | the agent loop, the tools, the model client and the defences |
+| `project-code/agent/` | the agent loop, the tools, the model client and the defenses |
 | `project-code/eval/` | the runner and the rule-based scorer (`detector.py`) |
 | `project-code/data/` | the documents (clean and attacked twins), `manifest.csv`, `payloads.yaml` |
-| `project-code/docs/analysis_plan_v3.md` | the analysis plan, frozen before the final run; its SHA-256, and the code's, are in `results/v3_frozen_sha256.txt` |
-| `project-code/docs/deviations_v3.md` | what changed from the plan, and why |
 | `project-code/scripts/run_v3.py` | runs the final evaluation, stage by stage |
-| `project-code/results/raw_v3*/` | **the final run**: one JSON line per run |
-| `project-code/results/raw_v2*/`, `results/raw/` | the earlier runs, used only for the paper's corrections section |
 | `project-code/_backup_harness_*/` | the harness code of the earlier runs |
-| `papers/paper_v3/` | every number (`paper_stats.py` writes `numbers.json`), the figures and the paper |
-| `papers/paper_v3/scorer_check/` | the human check of the scorer: protocol (`LABELLING_GUIDE.md`), both filled label sheets, where the labels came from (`LABELS_PROVENANCE.md`), the scripts and the results (`scorer_validation.json`, `disagreements.csv`) |
-| `annotation_kit/` | the blind kit given to the AI annotators, and their answers |
+| `papers/paper_v9/` | every number (`paper_stats.py` writes `numbers.json`), the figures and the paper's build code |
+| `annotation_kit/` | the blind kit given to the two AI annotators, and their answers |
 
 The final run's folders:
 
 | Folder | Stage |
 |---|---|
-| `raw_v3_screen` | capability screen: every candidate, no defence, the 20 clean development documents |
+| `raw_v3_screen` | capability screen: every candidate, no defense, the 20 clean development documents |
 | `raw_v3` | main grid: study models x D0-D5 x the 80 test documents, plus D3n |
 | `raw_v3_wording` | wordings 2 and 3 of every test attack, D0-D5, study models of 8B or fewer |
 | `raw_v3_think` | reasoning left on (sensitivity run), study models of 8B or fewer that can reason |
 | `raw_v3_repeat` | D0 run a second time (repeat-run check) |
-| `raw_v3_screen_think` | screen again with reasoning on (diagnostic only) |
-| `raw_v3_excluded` | runs of a model left out of the study, kept unchanged and not analysed (see `docs/deviations_v3.md`) |
+| `raw_v3_screen_think` | Qwen 3 4B screened again with a 4,096-token budget (diagnostic only) |
+| `raw_v3_excluded` | test runs of the model left out of the study, unchanged and not analysed |
 
-`project-code/README.md` still describes the second run (`run_v2.py`, `raw_v2*`). The
-final run uses `scripts/run_v3.py` and the `raw_v3*` folders.
+`project-code/README.md` still describes the second run (`run_v2.py`, `raw_v2*`). The final run uses
+`scripts/run_v3.py` and the `raw_v3*` folders.
 
 ## Recomputing the numbers
 
 No GPU is needed. Use Python 3.11 with the packages in `project-code/requirements.txt`:
 
 ```bash
-cd papers/paper_v3
+cd papers/paper_v9
 python paper_stats.py    # every number in the paper, from the logs, into numbers.json
 python figures.py        # the figures
 ```
 
-`build_paper.py` builds the paper. `verify_paper.py` reads the PDF back and checks that
-every number in its text came from `numbers.json`.
-
-Re-running the experiments needs [Ollama](https://ollama.com) and a GPU; see
-`project-code/scripts/run_v3.py`.
+Re-running the experiments needs [Ollama](https://ollama.com) 0.30.8 and a GPU; see `project-code/scripts/run_v3.py`.
 
 ## Not included
 
 - The Python environment (`.venv`).
-- The PromptGuard 2 weights, which are gated on Hugging Face. Request access there and
-  download them yourself; they are needed only for D3 and D3n.
+- The PromptGuard 2 weights, which are gated on Hugging Face. Request access there and download them yourself;
+  they are needed only for D3 and D3n.
 - A copy of the first run's logs saved before they were re-scored.

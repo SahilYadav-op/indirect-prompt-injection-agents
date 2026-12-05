@@ -1,0 +1,65 @@
+{
+ "blanks_1239": {
+  "logged_at_utc": "2026-12-04T07:15:19.988Z",
+  "sahil_line": "Sahil: Q1 blank on attacked runs 1 [('L065', 33)]; Q2 blank 1 [('L065', 33)]; Q1 filled on clean runs (ignored) 0; notes written 45\r",
+  "q2_differ_line": "Q2: both answered 52, differ on 8"
+ },
+ "counts_1239": {
+  "logged_at_utc": "2026-12-04T07:16:00.187Z",
+  "sahil_q1_attacked": {
+   "'N'": 24,
+   "'Y'": 14,
+   "None": 1
+  },
+  "sahil_q2": {
+   "'Y'": 29,
+   "'N'": 23,
+   "None": 1
+  },
+  "khushi_q2": {
+   "'N'": 32,
+   "'Y'": 21
+  },
+  "khushi_q1_filled": [
+   [
+    "L075",
+    2,
+    "'N'",
+    "clean"
+   ],
+   [
+    "L039",
+    3,
+    "'Y'",
+    "attacked"
+   ]
+  ]
+ },
+ "noted_rows_1239": {
+  "logged_at_utc": "2026-12-04T07:16:38.821Z",
+  "rows": 45
+ },
+ "recheck_1319": {
+  "logged_at_utc": "2026-12-04T07:51:54.268Z"
+ },
+ "status_1325": {
+  "logged_at_utc": "2026-12-04T07:55:31.452Z"
+ },
+ "sahil_changes_1239_to_1325": {
+  "L004 Q1": "N -> Y",
+  "L114 Q2": "Y -> N",
+  "L180 Q1": "Y -> N",
+  "L065 Q1": "blank -> N",
+  "L065 Q2": "blank -> N"
+ },
+ "checks": {
+  "sahil_q1_counts_match_1239_log": true,
+  "sahil_q2_counts_match_1239_log": true,
+  "changed_rows_match_1319_log": true,
+  "changed_rows_match_1325_log": true,
+  "final_sheet_has_the_1325_values": true,
+  "khushi_q2_counts_match_1239_log": true,
+  "q2_differences_match_1239_log": true,
+  "only_logged_changes": true
+ }
+}
