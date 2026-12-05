@@ -239,10 +239,10 @@ def introduction(P, N):
            "the agent from working: a defence that refuses every document scores perfectly. Where benchmarks report "
            f"utility {c('debenedetti', 'yi', 'kholkar', 'ozturk')}, it is mostly for large hosted models or narrow sets of "
            "defences. "
-           f"The closest study, by Ozturk and Kurt {c('ozturk')}, appeared in November 2026, after this benchmark had been "
-           "designed and first run; the two were developed independently. It also measures benign task success for "
-           "local open models that summarise files. New here are a matched clean twin for every attacked document, "
-           "five defence settings compared with a no-defence baseline, and a model-screening rule fixed in advance. "
+           f"In concurrent, independent work, Ozturk and Kurt {c('ozturk')} also report benign task success for local "
+           "open models that summarise files. Our design differs in three ways: every attacked document has a matched "
+           "clean twin, five defence settings are compared with a no-defence baseline, and models are admitted by a "
+           "screening rule fixed in advance. "
            "We ask a practical question: for a team running a small open model as a tool-calling agent, which defences that "
            "need no retraining help, and what do they cost in genuine work? We contribute:")
     P.bullet("**A matched-pair benchmark** that measures the cost of a defence on the very text it protects, with "
@@ -680,11 +680,9 @@ def scoring_limit(val):
 def acknowledgment(P, N):
     """AI-use statement (third review, point 16). The authors must approve this wording."""
     P.section("Acknowledgment")
-    P.para("Claude Code (Anthropic) helped write and check the harness, analysis and paper-building code and helped "
-           "draft and edit the text; Codex (OpenAI) reviewed drafts. Two AI annotators, Claude Opus 5.5 and gpt-6-luna "
-           "(Section IV-B), labelled a sample of runs only to choose which runs the authors checked by hand; no AI "
-           "label is used as a reference label. The authors take full responsibility for this "
-           "paper.")
+    P.para("Claude Code (Anthropic) helped write the code and draft and edit the text; Codex (OpenAI) reviewed drafts. "
+           "Labels from two AI annotators (Section IV-B) served only to choose which runs the authors checked by hand; "
+           "none is used as a reference label. The authors take full responsibility for this paper.")
 
 
 # --------------------------------------------------------------------------- ethics, conclusion

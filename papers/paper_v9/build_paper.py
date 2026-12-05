@@ -38,10 +38,10 @@ TITLE = ("What Do Prompt Injection Defences Cost? A Matched-Pair Benchmark for S
 AUTHORS = ["Sahil Yadav", "Khushi Bhagat", "Vibha Nehra"]
 AFFIL = ["Department of Computer Science and Engineering, Amity School of Engineering and Technology",
          "Amity University Uttar Pradesh, Noida, Uttar Pradesh, India"]
-# The corresponding-author line is left out for now (Sahil's request, 16 Nov 2026). Set SHOW_CORRESPONDING = True
-# to print it again; the asterisk after the first author's name appears only together with the line.
-SHOW_CORRESPONDING = False
-CORRESPONDING = "Corresponding author: sahilyadav.sy2004@gmail.com"
+# E-mails and the corresponding author (third review, point 14) come from authors_private.json, which is not
+# published with the code. Without that file the paper is built without e-mails.
+PRIVATE = HERE / "authors_private.json"
+CONTACT = json.loads(PRIVATE.read_text(encoding="utf-8")) if PRIVATE.exists() else None
 
 
 def to_pdf(docx_path, pdf_path, tries=4):
@@ -94,15 +94,20 @@ def build(draft=False):
 
     # ------------------------------------------------------------ title block --
     P.title(TITLE)
-    names = [AUTHORS[0] + ("*" if SHOW_CORRESPONDING else "")] + AUTHORS[1:]
+    k = CONTACT["corresponding"] if CONTACT else None
+    names = [a + ("*" if i == k else "") for i, a in enumerate(AUTHORS)]
     P.para(", ".join(names[:-1]) + ", and " + names[-1], 11, C, indent=False, after=2)
     for i, line in enumerate(AFFIL):
-        last = i == len(AFFIL) - 1 and not SHOW_CORRESPONDING
+        last = i == len(AFFIL) - 1 and not CONTACT
         P.para(f"*{line}*", 10, C, indent=False, after=12 if last else 0)
-    if SHOW_CORRESPONDING:
+    if CONTACT:
+        assert len(CONTACT["emails"]) == len(AUTHORS), "one e-mail per author, in author order"
         p = P.para("", 9, C, indent=False, after=12)
-        P.run(p, "*", 9)                                  # the marker, outside the italic run
-        P.run(p, CORRESPONDING, 9, italic=True)
+        P.run(p, ", ".join(CONTACT["emails"]) + "  (", 9)
+        P.run(p, "*", 9)
+        P.run(p, "corresponding author)", 9, italic=True)
+    else:
+        print("authors_private.json not found: built without e-mails")
     P.columns(2)
 
     sec_results.abstract(P, N, doc)
