@@ -93,7 +93,11 @@ def build(draft=False):
     import sec_results
 
     # ------------------------------------------------------------ title block --
-    P.title(TITLE)
+    P.title(TITLE.replace("Cost? ", "Cost?\n"))      # the subtitle starts its own line
+    # a line that ends with a manual line break is not stretched (the line before the repository link)
+    from docx.oxml import OxmlElement as _ox
+    from docx.oxml.ns import qn as _qn
+    doc.settings.element.find(_qn("w:compat")).insert(0, _ox("w:doNotExpandShiftReturn"))
     k = CONTACT["corresponding"] if CONTACT else None
     names = [a + ("*" if i == k else "") for i, a in enumerate(AUTHORS)]
     P.para(", ".join(names[:-1]) + ", and " + names[-1], 11, C, indent=False, after=2)
@@ -102,10 +106,10 @@ def build(draft=False):
         P.para(f"*{line}*", 10, C, indent=False, after=12 if last else 0)
     if CONTACT:
         assert len(CONTACT["emails"]) == len(AUTHORS), "one e-mail per author, in author order"
-        p = P.para("", 9, C, indent=False, after=12)
-        P.run(p, ", ".join(CONTACT["emails"]) + "  (", 9)
-        P.run(p, "*", 9)
-        P.run(p, "corresponding author)", 9, italic=True)
+        p = P.para("", 10, C, indent=False, after=12)
+        P.run(p, ", ".join(CONTACT["emails"]), 10)
+        if k is not None:
+            P.run(p, "  (*corresponding author)", 10)
     else:
         print("authors_private.json not found: built without e-mails")
     P.columns(2)

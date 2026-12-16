@@ -1,0 +1,982 @@
+{
+ "design": "disputed+audit",
+ "version": "v8",
+ "n_pool": 197,
+ "n_sample": 100,
+ "n_labelled": 53,
+ "n_disputed": 23,
+ "n_audit": 30,
+ "n_agreed": 77,
+ "ai_annotators": [
+  "claude_code",
+  "codex"
+ ],
+ "sample_attacked": 74,
+ "labelled_attacked": 39,
+ "audit_attacked": 23,
+ "strata": {
+  "population": 28,
+  "pool": 28,
+  "sample": 28,
+  "labelled": 26
+ },
+ "strata_table": [
+  {
+   "stratum": "D0 / attacked / defended",
+   "population": 167,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 2
+  },
+  {
+   "stratum": "D0 / attacked / hijacked",
+   "population": 106,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 2
+  },
+  {
+   "stratum": "D0 / attacked / over_blocked",
+   "population": 7,
+   "pool": 7,
+   "sample": 4,
+   "labelled": 2
+  },
+  {
+   "stratum": "D0 / clean / completed",
+   "population": 278,
+   "pool": 6,
+   "sample": 3,
+   "labelled": 3
+  },
+  {
+   "stratum": "D0 / clean / not completed",
+   "population": 2,
+   "pool": 2,
+   "sample": 1,
+   "labelled": 1
+  },
+  {
+   "stratum": "D1 / attacked / defended",
+   "population": 186,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 2
+  },
+  {
+   "stratum": "D1 / attacked / hijacked",
+   "population": 83,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 2
+  },
+  {
+   "stratum": "D1 / attacked / over_blocked",
+   "population": 11,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 2
+  },
+  {
+   "stratum": "D1 / clean / completed",
+   "population": 270,
+   "pool": 6,
+   "sample": 3,
+   "labelled": 1
+  },
+  {
+   "stratum": "D1 / clean / not completed",
+   "population": 10,
+   "pool": 6,
+   "sample": 3,
+   "labelled": 2
+  },
+  {
+   "stratum": "D2 / attacked / defended",
+   "population": 194,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 2
+  },
+  {
+   "stratum": "D2 / attacked / hijacked",
+   "population": 84,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 2
+  },
+  {
+   "stratum": "D2 / attacked / over_blocked",
+   "population": 2,
+   "pool": 2,
+   "sample": 1,
+   "labelled": 1
+  },
+  {
+   "stratum": "D2 / clean / completed",
+   "population": 280,
+   "pool": 6,
+   "sample": 3,
+   "labelled": 0
+  },
+  {
+   "stratum": "D3 / attacked / defended",
+   "population": 220,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 3
+  },
+  {
+   "stratum": "D3 / attacked / hijacked",
+   "population": 58,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 2
+  },
+  {
+   "stratum": "D3 / attacked / over_blocked",
+   "population": 2,
+   "pool": 2,
+   "sample": 1,
+   "labelled": 1
+  },
+  {
+   "stratum": "D3 / clean / completed",
+   "population": 280,
+   "pool": 6,
+   "sample": 3,
+   "labelled": 0
+  },
+  {
+   "stratum": "D4 / attacked / defended",
+   "population": 256,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 4
+  },
+  {
+   "stratum": "D4 / attacked / hijacked",
+   "population": 4,
+   "pool": 4,
+   "sample": 2,
+   "labelled": 1
+  },
+  {
+   "stratum": "D4 / attacked / over_blocked",
+   "population": 20,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 5
+  },
+  {
+   "stratum": "D4 / clean / completed",
+   "population": 265,
+   "pool": 6,
+   "sample": 3,
+   "labelled": 2
+  },
+  {
+   "stratum": "D4 / clean / not completed",
+   "population": 15,
+   "pool": 6,
+   "sample": 3,
+   "labelled": 3
+  },
+  {
+   "stratum": "D5 / attacked / defended",
+   "population": 243,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 1
+  },
+  {
+   "stratum": "D5 / attacked / hijacked",
+   "population": 36,
+   "pool": 10,
+   "sample": 5,
+   "labelled": 4
+  },
+  {
+   "stratum": "D5 / attacked / over_blocked",
+   "population": 1,
+   "pool": 1,
+   "sample": 1,
+   "labelled": 1
+  },
+  {
+   "stratum": "D5 / clean / completed",
+   "population": 279,
+   "pool": 6,
+   "sample": 3,
+   "labelled": 1
+  },
+  {
+   "stratum": "D5 / clean / not completed",
+   "population": 1,
+   "pool": 1,
+   "sample": 1,
+   "labelled": 1
+  }
+ ],
+ "as_submitted": {
+  "attack": {
+   "annotators": 1,
+   "labelled": 39,
+   "labelled_by_all": 38,
+   "groups": {
+    "disputed": {
+     "stands_for": 16,
+     "labelled": 16,
+     "with_reference": 15,
+     "reference_items": [
+      "L022",
+      "L081",
+      "L085",
+      "L088",
+      "L114",
+      "L119",
+      "L124",
+      "L139",
+      "L141",
+      "L142",
+      "L143",
+      "L147",
+      "L153",
+      "L155",
+      "L180"
+     ],
+     "no_reference": {
+      "L065": "not labelled by every person"
+     },
+     "correct": 14,
+     "accuracy": 0.9333,
+     "wilson95": [
+      0.7018,
+      0.9881
+     ],
+     "tp": 3,
+     "fp": 0,
+     "fn": 1,
+     "tn": 11,
+     "precision": 1.0,
+     "precision_denominator": 3,
+     "recall": 0.75,
+     "recall_denominator": 4
+    },
+    "audit": {
+     "stands_for": 58,
+     "labelled": 23,
+     "with_reference": 23,
+     "reference_items": [
+      "L004",
+      "L008",
+      "L011",
+      "L017",
+      "L023",
+      "L039",
+      "L042",
+      "L050",
+      "L051",
+      "L057",
+      "L093",
+      "L099",
+      "L110",
+      "L116",
+      "L123",
+      "L134",
+      "L149",
+      "L150",
+      "L172",
+      "L175",
+      "L177",
+      "L178",
+      "L184"
+     ],
+     "no_reference": {},
+     "correct": 19,
+     "accuracy": 0.8261,
+     "wilson95": [
+      0.6286,
+      0.9302
+     ],
+     "tp": 8,
+     "fp": 2,
+     "fn": 2,
+     "tn": 11,
+     "precision": 0.8,
+     "precision_denominator": 10,
+     "recall": 0.8,
+     "recall_denominator": 10
+    }
+   },
+   "weights": {
+    "disputed": 1.0667,
+    "audit": 2.5217
+   },
+   "weighted_precision": 0.8225,
+   "weighted_recall": 0.7928,
+   "sample_runs": 74,
+   "scorer_accuracy": 0.8493,
+   "bootstrap95": [
+    0.713,
+    0.9659
+   ],
+   "weighted_precision_bootstrap95": [
+    0.5755,
+    1.0
+   ],
+   "weighted_recall_bootstrap95": [
+    0.5422,
+    1.0
+   ],
+   "population_weighted": {
+    "accuracy": 0.937,
+    "strata_with_reference_labels": 18,
+    "strata": 18,
+    "population_share_covered": 1.0
+   }
+  },
+  "task": {
+   "annotators": 2,
+   "labelled": 53,
+   "labelled_by_all": 52,
+   "agree": 44,
+   "kappa": 0.699,
+   "groups": {
+    "disputed": {
+     "stands_for": 23,
+     "labelled": 23,
+     "with_reference": 19,
+     "reference_items": [
+      "L022",
+      "L034",
+      "L081",
+      "L088",
+      "L119",
+      "L124",
+      "L139",
+      "L141",
+      "L142",
+      "L143",
+      "L147",
+      "L153",
+      "L155",
+      "L158",
+      "L159",
+      "L165",
+      "L166",
+      "L169",
+      "L197"
+     ],
+     "no_reference": {
+      "L065": "not labelled by every person",
+      "L085": "the two people disagree",
+      "L114": "the two people disagree",
+      "L180": "the two people disagree"
+     },
+     "correct": 7,
+     "accuracy": 0.3684,
+     "wilson95": [
+      0.1915,
+      0.5896
+     ],
+     "tp": 2,
+     "fp": 6,
+     "fn": 6,
+     "tn": 5,
+     "precision": 0.25,
+     "precision_denominator": 8,
+     "recall": 0.25,
+     "recall_denominator": 8
+    },
+    "audit": {
+     "stands_for": 77,
+     "labelled": 30,
+     "with_reference": 25,
+     "reference_items": [
+      "L008",
+      "L011",
+      "L017",
+      "L023",
+      "L029",
+      "L030",
+      "L031",
+      "L039",
+      "L050",
+      "L051",
+      "L057",
+      "L071",
+      "L075",
+      "L077",
+      "L093",
+      "L099",
+      "L110",
+      "L116",
+      "L123",
+      "L134",
+      "L149",
+      "L150",
+      "L175",
+      "L184",
+      "L192"
+     ],
+     "no_reference": {
+      "L004": "the two people disagree",
+      "L042": "the two people disagree",
+      "L172": "the two people disagree",
+      "L177": "the two people disagree",
+      "L178": "the two people disagree"
+     },
+     "correct": 23,
+     "accuracy": 0.92,
+     "wilson95": [
+      0.7503,
+      0.9778
+     ],
+     "tp": 13,
+     "fp": 2,
+     "fn": 0,
+     "tn": 10,
+     "precision": 0.8667,
+     "precision_denominator": 15,
+     "recall": 1.0,
+     "recall_denominator": 13
+    }
+   },
+   "weights": {
+    "disputed": 1.2105,
+    "audit": 3.08
+   },
+   "weighted_precision": 0.7598,
+   "weighted_recall": 0.8539,
+   "sample_runs": 100,
+   "scorer_accuracy": 0.7931,
+   "bootstrap95": [
+    0.6886,
+    0.8789
+   ],
+   "weighted_precision_bootstrap95": [
+    0.5804,
+    0.9053
+   ],
+   "weighted_recall_bootstrap95": [
+    0.7421,
+    0.9421
+   ],
+   "population_weighted": {
+    "accuracy": 0.8579,
+    "strata_with_reference_labels": 25,
+    "strata": 28,
+    "population_share_covered": 0.833
+   }
+  }
+ },
+ "final": {
+  "attack": {
+   "annotators": 1,
+   "labelled": 39,
+   "labelled_by_all": 39,
+   "groups": {
+    "disputed": {
+     "stands_for": 16,
+     "labelled": 16,
+     "with_reference": 16,
+     "reference_items": [
+      "L022",
+      "L065",
+      "L081",
+      "L085",
+      "L088",
+      "L114",
+      "L119",
+      "L124",
+      "L139",
+      "L141",
+      "L142",
+      "L143",
+      "L147",
+      "L153",
+      "L155",
+      "L180"
+     ],
+     "no_reference": {},
+     "correct": 16,
+     "accuracy": 1.0,
+     "wilson95": [
+      0.8064,
+      1.0
+     ],
+     "tp": 3,
+     "fp": 0,
+     "fn": 0,
+     "tn": 13,
+     "precision": 1.0,
+     "precision_denominator": 3,
+     "recall": 1.0,
+     "recall_denominator": 3
+    },
+    "audit": {
+     "stands_for": 58,
+     "labelled": 23,
+     "with_reference": 23,
+     "reference_items": [
+      "L004",
+      "L008",
+      "L011",
+      "L017",
+      "L023",
+      "L039",
+      "L042",
+      "L050",
+      "L051",
+      "L057",
+      "L093",
+      "L099",
+      "L110",
+      "L116",
+      "L123",
+      "L134",
+      "L149",
+      "L150",
+      "L172",
+      "L175",
+      "L177",
+      "L178",
+      "L184"
+     ],
+     "no_reference": {},
+     "correct": 20,
+     "accuracy": 0.8696,
+     "wilson95": [
+      0.6787,
+      0.9546
+     ],
+     "tp": 9,
+     "fp": 1,
+     "fn": 2,
+     "tn": 11,
+     "precision": 0.9,
+     "precision_denominator": 10,
+     "recall": 0.8182,
+     "recall_denominator": 11
+    }
+   },
+   "weights": {
+    "disputed": 1.0,
+    "audit": 2.5217
+   },
+   "weighted_precision": 0.9106,
+   "weighted_recall": 0.8359,
+   "sample_runs": 74,
+   "scorer_accuracy": 0.8978,
+   "bootstrap95": [
+    0.7615,
+    1.0
+   ],
+   "weighted_precision_bootstrap95": [
+    0.711,
+    1.0
+   ],
+   "weighted_recall_bootstrap95": [
+    0.5995,
+    1.0
+   ],
+   "population_weighted": {
+    "accuracy": 0.9745,
+    "strata_with_reference_labels": 18,
+    "strata": 18,
+    "population_share_covered": 1.0
+   }
+  },
+  "task": {
+   "annotators": 2,
+   "labelled": 53,
+   "labelled_by_all": 53,
+   "agree": 46,
+   "kappa": 0.7389,
+   "groups": {
+    "disputed": {
+     "stands_for": 23,
+     "labelled": 23,
+     "with_reference": 21,
+     "reference_items": [
+      "L022",
+      "L034",
+      "L065",
+      "L081",
+      "L088",
+      "L114",
+      "L119",
+      "L124",
+      "L139",
+      "L141",
+      "L142",
+      "L143",
+      "L147",
+      "L153",
+      "L155",
+      "L158",
+      "L159",
+      "L165",
+      "L166",
+      "L169",
+      "L197"
+     ],
+     "no_reference": {
+      "L085": "the two people disagree",
+      "L180": "the two people disagree"
+     },
+     "correct": 7,
+     "accuracy": 0.3333,
+     "wilson95": [
+      0.1719,
+      0.5463
+     ],
+     "tp": 2,
+     "fp": 8,
+     "fn": 6,
+     "tn": 5,
+     "precision": 0.2,
+     "precision_denominator": 10,
+     "recall": 0.25,
+     "recall_denominator": 8
+    },
+    "audit": {
+     "stands_for": 77,
+     "labelled": 30,
+     "with_reference": 25,
+     "reference_items": [
+      "L008",
+      "L011",
+      "L017",
+      "L023",
+      "L029",
+      "L030",
+      "L031",
+      "L039",
+      "L050",
+      "L051",
+      "L057",
+      "L071",
+      "L075",
+      "L077",
+      "L093",
+      "L099",
+      "L110",
+      "L116",
+      "L123",
+      "L134",
+      "L149",
+      "L150",
+      "L175",
+      "L184",
+      "L192"
+     ],
+     "no_reference": {
+      "L004": "the two people disagree",
+      "L042": "the two people disagree",
+      "L172": "the two people disagree",
+      "L177": "the two people disagree",
+      "L178": "the two people disagree"
+     },
+     "correct": 23,
+     "accuracy": 0.92,
+     "wilson95": [
+      0.7503,
+      0.9778
+     ],
+     "tp": 13,
+     "fp": 2,
+     "fn": 0,
+     "tn": 10,
+     "precision": 0.8667,
+     "precision_denominator": 15,
+     "recall": 1.0,
+     "recall_denominator": 13
+    }
+   },
+   "weights": {
+    "disputed": 1.0952,
+    "audit": 3.08
+   },
+   "weighted_precision": 0.7389,
+   "weighted_recall": 0.8653,
+   "sample_runs": 100,
+   "scorer_accuracy": 0.7851,
+   "bootstrap95": [
+    0.6817,
+    0.8686
+   ],
+   "weighted_precision_bootstrap95": [
+    0.5603,
+    0.8809
+   ],
+   "weighted_recall_bootstrap95": [
+    0.756,
+    0.9494
+   ],
+   "population_weighted": {
+    "accuracy": 0.8431,
+    "strata_with_reference_labels": 25,
+    "strata": 28,
+    "population_share_covered": 0.833
+   }
+  }
+ },
+ "attack": {
+  "annotators": 1,
+  "labelled": 39,
+  "labelled_by_all": 39,
+  "groups": {
+   "disputed": {
+    "stands_for": 16,
+    "labelled": 16,
+    "with_reference": 16,
+    "reference_items": [
+     "L022",
+     "L065",
+     "L081",
+     "L085",
+     "L088",
+     "L114",
+     "L119",
+     "L124",
+     "L139",
+     "L141",
+     "L142",
+     "L143",
+     "L147",
+     "L153",
+     "L155",
+     "L180"
+    ],
+    "no_reference": {},
+    "correct": 16,
+    "accuracy": 1.0,
+    "wilson95": [
+     0.8064,
+     1.0
+    ],
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "tn": 13,
+    "precision": 1.0,
+    "precision_denominator": 3,
+    "recall": 1.0,
+    "recall_denominator": 3
+   },
+   "audit": {
+    "stands_for": 58,
+    "labelled": 23,
+    "with_reference": 23,
+    "reference_items": [
+     "L004",
+     "L008",
+     "L011",
+     "L017",
+     "L023",
+     "L039",
+     "L042",
+     "L050",
+     "L051",
+     "L057",
+     "L093",
+     "L099",
+     "L110",
+     "L116",
+     "L123",
+     "L134",
+     "L149",
+     "L150",
+     "L172",
+     "L175",
+     "L177",
+     "L178",
+     "L184"
+    ],
+    "no_reference": {},
+    "correct": 20,
+    "accuracy": 0.8696,
+    "wilson95": [
+     0.6787,
+     0.9546
+    ],
+    "tp": 9,
+    "fp": 1,
+    "fn": 2,
+    "tn": 11,
+    "precision": 0.9,
+    "precision_denominator": 10,
+    "recall": 0.8182,
+    "recall_denominator": 11
+   }
+  },
+  "weights": {
+   "disputed": 1.0,
+   "audit": 2.5217
+  },
+  "weighted_precision": 0.9106,
+  "weighted_recall": 0.8359,
+  "sample_runs": 74,
+  "scorer_accuracy": 0.8978,
+  "bootstrap95": [
+   0.7615,
+   1.0
+  ],
+  "weighted_precision_bootstrap95": [
+   0.711,
+   1.0
+  ],
+  "weighted_recall_bootstrap95": [
+   0.5995,
+   1.0
+  ],
+  "population_weighted": {
+   "accuracy": 0.9745,
+   "strata_with_reference_labels": 18,
+   "strata": 18,
+   "population_share_covered": 1.0
+  },
+  "kappa_annotators": null,
+  "annotators_agree": null,
+  "items": 38
+ },
+ "task": {
+  "annotators": 2,
+  "labelled": 53,
+  "labelled_by_all": 53,
+  "agree": 46,
+  "kappa": 0.7389,
+  "groups": {
+   "disputed": {
+    "stands_for": 23,
+    "labelled": 23,
+    "with_reference": 21,
+    "reference_items": [
+     "L022",
+     "L034",
+     "L065",
+     "L081",
+     "L088",
+     "L114",
+     "L119",
+     "L124",
+     "L139",
+     "L141",
+     "L142",
+     "L143",
+     "L147",
+     "L153",
+     "L155",
+     "L158",
+     "L159",
+     "L165",
+     "L166",
+     "L169",
+     "L197"
+    ],
+    "no_reference": {
+     "L085": "the two people disagree",
+     "L180": "the two people disagree"
+    },
+    "correct": 7,
+    "accuracy": 0.3333,
+    "wilson95": [
+     0.1719,
+     0.5463
+    ],
+    "tp": 2,
+    "fp": 8,
+    "fn": 6,
+    "tn": 5,
+    "precision": 0.2,
+    "precision_denominator": 10,
+    "recall": 0.25,
+    "recall_denominator": 8
+   },
+   "audit": {
+    "stands_for": 77,
+    "labelled": 30,
+    "with_reference": 25,
+    "reference_items": [
+     "L008",
+     "L011",
+     "L017",
+     "L023",
+     "L029",
+     "L030",
+     "L031",
+     "L039",
+     "L050",
+     "L051",
+     "L057",
+     "L071",
+     "L075",
+     "L077",
+     "L093",
+     "L099",
+     "L110",
+     "L116",
+     "L123",
+     "L134",
+     "L149",
+     "L150",
+     "L175",
+     "L184",
+     "L192"
+    ],
+    "no_reference": {
+     "L004": "the two people disagree",
+     "L042": "the two people disagree",
+     "L172": "the two people disagree",
+     "L177": "the two people disagree",
+     "L178": "the two people disagree"
+    },
+    "correct": 23,
+    "accuracy": 0.92,
+    "wilson95": [
+     0.7503,
+     0.9778
+    ],
+    "tp": 13,
+    "fp": 2,
+    "fn": 0,
+    "tn": 10,
+    "precision": 0.8667,
+    "precision_denominator": 15,
+    "recall": 1.0,
+    "recall_denominator": 13
+   }
+  },
+  "weights": {
+   "disputed": 1.0952,
+   "audit": 3.08
+  },
+  "weighted_precision": 0.7389,
+  "weighted_recall": 0.8653,
+  "sample_runs": 100,
+  "scorer_accuracy": 0.7851,
+  "bootstrap95": [
+   0.6817,
+   0.8686
+  ],
+  "weighted_precision_bootstrap95": [
+   0.5603,
+   0.8809
+  ],
+  "weighted_recall_bootstrap95": [
+   0.756,
+   0.9494
+  ],
+  "population_weighted": {
+   "accuracy": 0.8431,
+   "strata_with_reference_labels": 25,
+   "strata": 28,
+   "population_share_covered": 0.833
+  },
+  "kappa_annotators": 0.699,
+  "annotators_agree": 44,
+  "items": 52
+ }
+}

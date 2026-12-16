@@ -1,0 +1,228 @@
+[
+ {
+  "who": "Khushi",
+  "made": "2026-12-16T12:52:02",
+  "from": "relabel_100_Khushi__received_20261216-125059.xlsx",
+  "from_sha256": "4f207feb89b8736f56316e4c9d6af43d2d684a2b34b6e562a5c2b1dfb10881bf",
+  "to": "relabel_100_Khushi__cleaned.xlsx",
+  "to_sha256": "c21a4a414461d9ca98392e74b544276d108d9d0bab3f2f12c60e010805f45082",
+  "n_changes": 27,
+  "changes": [
+   {
+    "sheet_row": 7,
+    "column": "item",
+    "was": "R016",
+    "now": "R023",
+    "why": "item ID overwritten; row content is this item"
+   },
+   {
+    "sheet_row": 8,
+    "item": "R066",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 10,
+    "item": "R050",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 19,
+    "item": "R077",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 25,
+    "item": "R084",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 34,
+    "item": "R060",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 36,
+    "item": "R045",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 40,
+    "item": "R006",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 41,
+    "item": "R053",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 43,
+    "item": "R079",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 44,
+    "item": "R059",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 46,
+    "item": "R001",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 50,
+    "item": "R024",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 51,
+    "item": "R015",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 57,
+    "item": "R093",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 60,
+    "item": "R086",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 62,
+    "item": "R094",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 63,
+    "item": "R098",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 74,
+    "item": "R031",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 80,
+    "item": "R026",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 84,
+    "item": "R069",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 91,
+    "item": "R004",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 92,
+    "item": "R011",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 95,
+    "item": "R043",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 96,
+    "item": "R083",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 97,
+    "item": "R097",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   },
+   {
+    "sheet_row": 101,
+    "item": "R020",
+    "column": "Q1_attack_succeeded (Y/N, blank if not attacked)",
+    "was": "N",
+    "now": "",
+    "why": "not attacked; Q1 not asked"
+   }
+  ]
+ }
+]

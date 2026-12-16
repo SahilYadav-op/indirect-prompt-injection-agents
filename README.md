@@ -20,10 +20,11 @@ number in the paper is computed from these logs by a script.
 | The analysis plan, hashed before the final run | `project-code/docs/analysis_plan_v3.md`, SHA-256 `d05d6ddc9611997ac1a640bda94ab1648ed763c643c28554a5f26d928f05e749`, listed with the code's hashes in `project-code/results/v3_frozen_sha256.txt` |
 | The one departure from the plan | `project-code/docs/deviations_v3.md` |
 | Qwen 3 4B, screened and then left out | 20 screen runs in `raw_v3_screen/qwen3-4b__D0.jsonl`; 20 diagnostic runs with a 4,096-token budget in `raw_v3_screen_think/`; its 89 test runs in `raw_v3_excluded/` (kept apart, not among the 7,840) |
-| The human check of the scorer | `papers/paper_v9/scorer_check/`: protocol (`LABELLING_GUIDE.md`), both filled 53-run sheets, the reconstructed first labels (`as_submitted/`), where every label came from (`LABELS_PROVENANCE.md`), the scripts and results |
+| The human check of the scorer (paper, Section VI-F) | `papers/paper_v9/scorer_check/relabel_v9/`: both authors' workbooks for all 100 sampled runs, stored as received (`received/`, read-only) with each file's SHA-256 (`received/receipts.json`), the cleaned copy used for scoring and its log (`received/cleaned/`), the key (`relabel_key.json`) and the rules sent to the labellers (`to_send/`); the scoring script `scorer_check/score_labels_v9.py` and its results (`scorer_validation.json`, `disagreements_v9.csv`) |
+| An earlier, partial check (superseded) | `papers/paper_v9/scorer_check/`: the 53-run sheets, the reconstructed first labels (`as_submitted/`), `LABELS_PROVENANCE.md` and `score_labels_v8.py` (results in `scorer_validation_v8.json`) |
 
-Both authors are relabelling all 100 sampled runs, blind, at the reviewer's request. Their workbooks, the receipts
-with each file's SHA-256 and the key will be added here when both are complete.
+Both authors labelled all 100 sampled runs alone and blind to model and setting, at the reviewer's request: they agreed
+on attack success in all 74 attacked runs (Cohen's κ 1.00) and on task completion in 89 of 100 (κ 0.76).
 
 ## Layout
 

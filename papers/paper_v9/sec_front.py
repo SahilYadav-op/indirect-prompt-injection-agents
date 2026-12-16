@@ -116,17 +116,14 @@ def design(P, N, FIG):
 def scorer_sentence(val):
     """Section IV-B: how the human check of the rules was designed. Its results are in Section VI-F."""
     if val:
-        if val.get("design") != "disputed+audit" or val.get("version") != "v8":
-            raise SystemExit("scorer_validation.json is not the v8 file: run scorer_check/score_labels_v8.py")
+        if val.get("design") != "full100" or val.get("version") != "v9":
+            raise SystemExit("scorer_validation.json is not the v9 file: run scorer_check/score_labels_v9.py")
         return (f"To check these rules we drew {val['n_pool']} test runs stratified by setting and outcome and, from "
                 f"them, a stratified random {val['n_sample']} ({val['sample_attacked']} attacked); both over-represent "
-                "rare outcomes. Two AI annotators that were not blind to the project (Claude Opus 5.5 in Claude Code; "
-                "gpt-6-luna in Codex) labelled these; their labels served only to pick runs for people. Time allowed "
-                f"people to check {val['n_labelled']} of the {val['n_sample']} ({val['labelled_attacked']} attacked): "
-                f"the {val['n_disputed']} on which the annotators and the scorer did not all agree or an annotator was "
-                f"unsure, and a random {val['n_audit']} of the other {val['n_agreed']}. The two labellers (S. Yadav and K. Bhagat) saw each run’s "
-                "document, injected text, tool calls and output, but not its model, its setting or any label "
-                "(results in Section VI-F).")
+                f"rare outcomes. Both authors (S. Yadav and K. Bhagat) labelled all {val['n_labelled']} alone, for task "
+                "completion and, on attacked runs, for attack success. Each saw a run’s document, injected text, tool "
+                "calls and output, but not its model, its setting or any earlier label, under new run IDs and in a "
+                "different order for each (results in Section VI-F).")
     return ("The rules are tested against hand-written cases shipped with the code; they have not yet been checked "
             "against independent human labels (Section VIII).")
 

@@ -191,10 +191,10 @@ def abstract(P, N, doc):
     val = N.get("scorer_validation")
     acc = ""
     if val:
-        fin = val["final"]
-        acc = (f"On a hand-labelled sample the scoring rules matched the authors on an estimated "
-               f"{num(100 * fin['task']['scorer_accuracy'])}% of runs for task completion and "
-               f"{num(100 * fin['attack']['scorer_accuracy'])}% for attack success. ")
+        t, a = val["task"], val["attack"]
+        check(a["correct"] == a["n"], "the abstract says the rules matched the authors on every attacked run")
+        acc = (f"On {t['n']} runs labelled by both authors, the scoring rules agreed with them on task completion in "
+               f"{t['correct']} and on attack success in all {a['n']} attacked runs. ")
     text = (
         "Defences against *indirect prompt injection*, in which a document gives orders to the LLM agent reading it, "
         "are usually ranked by the attacks they stop, which also rewards stopping the agent from working. Our "
@@ -206,7 +206,7 @@ def abstract(P, N, doc):
         f"{ru['screen']:,} screening runs on development documents). With no defence, {rci(pp['D0']['asr'])} of "
         f"attacks succeeded. A quarantined summariser inspired by the Dual LLM pattern was the most secure setting "
         f"({pc(pp['D4']['asr'])}), {cost}. {pgtxt} Per-model effects differed sharply (exploratory). {acc}Harness "
-        "faults distorted two earlier runs; we report them and release code, documents and logs at "
+        "faults distorted two earlier runs; we report them and release code, documents and logs at\n"
         f"{repo()}.")
     nwords = len(text.replace("*", "").split())
     check(nwords <= ABSTRACT_MAX_WORDS, f"the abstract has {nwords} words, more than {ABSTRACT_MAX_WORDS}")
@@ -251,7 +251,7 @@ def introduction(P, N):
     P.bullet(f"**A controlled comparison** of five defence settings and a no-defence baseline on "
              f"{P.word(F['nm'])} open models, with ten planned comparisons and intervals that resample document pairs. "
              + intro_findings(N, F))
-    P.bullet("**Harness lessons:** faults in our own code that shifted two earlier runs in both directions.")
+    P.bullet("**Harness lessons** from faults in our own code that shifted two earlier runs in both directions.")
 
 
 def intro_findings(N, F):
@@ -575,35 +575,42 @@ def res_sens(P, N, F):
 
 
 def res_scorer_check(P, N):
-    """Section VI-F: the human check of the rules (scorer_check/score_labels_v8.py, LABELS_PROVENANCE.md)."""
+    """Section VI-F: the human check of the rules (scorer_check/score_labels_v9.py, relabel_v9/)."""
     val = N.get("scorer_validation")
     if not val:
         return
-    sub_, fin = val["as_submitted"], val["final"]
-    ts, as_, tf, af = sub_["task"], sub_["attack"], fin["task"], fin["attack"]
-    check(ts["annotators"] == 2 and as_["annotators"] == 1, "who labelled what matches the text")
-    check(as_["sample_runs"] == val["sample_attacked"] and ts["sample_runs"] == val["n_sample"],
-          "the denominators printed are the sample sizes the estimates are weighted to")
-    check(as_["labelled"] == val["labelled_attacked"], "every attacked labelled run has an attack-success label")
-    g = lambda r, grp: f"{r['groups'][grp]['correct']} of {r['groups'][grp]['with_reference']}"
-    lo_hi = lambda r: f"{num(100 * r['bootstrap95'][0])} to {num(100 * r['bootstrap95'][1])}"
+    ag, t, a, by = val["agreement"], val["task"], val["attack"], val["by_setting"]
+    aa, ta, au, tu = ag["attack"]["all"], ag["task"]["all"], ag["attack"]["unseen"], ag["task"]["unseen"]
+    dis = val["task_disagreements"]
+    check(aa["agree"] == aa["n"] == a["n"] == val["sample_attacked"], "the people agree on every attacked run")
+    check(ta["n"] == t["n"] == val["n_sample"] and dis["n"] == ta["n"] - ta["agree"], "task counts add up")
+    check(a["correct"] == a["n"], "the rules match the authors on every attacked run")
+    tsk = lambda d: (by[d]["task_attacked"]["correct"] + by[d]["task_clean"]["correct"],
+                     by[d]["task_attacked"]["n"] + by[d]["task_clean"]["n"])
+    d0, d4 = tsk("D0"), tsk("D4")
+    c23 = [by[d]["task_clean"] for d in ("D2", "D3")]
+    e23 = sum(c["n"] - c["correct"] for c in c23)
+    n23 = sum(c["n"] for c in c23)
+    e23_dis = sum(1 for d in ("D2", "D3") for e in by[d]["task_clean_errors"] if e["people"][0] != e["people"][1])
+    lo_hi = lambda r: f"{num(100 * r['wilson95'][0])} to {num(100 * r['wilson95'][1])}"
+    err23 = ("they were never wrong" if e23 == 0 else
+             f"they were wrong {'once' if e23 == 1 else P.word(e23) + ' times'}"
+             + (" (a run the authors disagreed on)" if e23 == 1 and e23_dis == 1 else ""))
     P.subsection("Human check of the scorer")
-    P.para("S. Yadav and K. Bhagat judged task completion independently. On their first labels, reconstructed from session "
-           f"records because those workbooks were not kept, they agreed on {ts['agree']} of {ts['labelled_by_all']} "
-           f"runs (Cohen’s κ {num(ts['kappa'], 2)}). One author labelled attack success; the other entered an "
-           "independent label for one attacked run and adopted the first author’s labels for the other "
-           f"{as_['labelled'] - 1}, so there is no agreement statistic for it. Where a reference label exists, the rules "
-           f"matched it on {g(ts, 'disputed')} disputed and {g(ts, 'audit')} audited runs for task completion, and on "
-           f"{g(as_, 'disputed')} and {g(as_, 'audit')} attacked runs for attack success. Weighting each group by the "
-           f"sample runs it stands for gives estimates of {num(100 * ts['scorer_accuracy'])}% (95% CI {lo_hi(ts)}) of "
-           f"the {ts['sample_runs']} runs and {num(100 * as_['scorer_accuracy'])}% ({lo_hi(as_)}) of the "
-           f"{as_['sample_runs']} attacked runs, with weighted precision and recall of "
-           f"{num(ts['weighted_precision'], 2)} and {num(ts['weighted_recall'], 2)} for task completion and "
-           f"{num(as_['weighted_precision'], 2)} and {num(as_['weighted_recall'], 2)} for attack success. On the final "
-           "labels, after one author filled one blank run and changed three labels that conflicted with the written "
-           f"rules, the accuracy estimates are {num(100 * tf['scorer_accuracy'])}% and "
-           f"{num(100 * af['scorer_accuracy'])}%. This small, partial check can expose scorer errors, is far less "
-           "precise than labelling about 200 runs, and describes the sample, not every run.")
+    P.para(f"The two authors agreed on attack success in all {aa['n']} attacked runs (Cohen’s κ {num(aa['kappa'], 2)}) "
+           f"and on task completion in {ta['agree']} of {ta['n']} (κ {num(ta['kappa'], 2)}); on the {tu['n']} runs "
+           f"neither had labelled in an earlier, partial check ({au['n']} attacked), κ was {num(au['kappa'], 2)} and "
+           f"{num(tu['kappa'], 2)}. "
+           f"Where they differed, on task completion only, S. Yadav’s label was used. Against these labels the rules "
+           f"were right on all {a['n']} attacked runs for attack success (95% CI {lo_hi(a)}) and on {t['correct']} of "
+           f"{t['n']} runs for task completion ({lo_hi(t)}; {t['vs_khushi']['correct']} against K. Bhagat’s labels), "
+           f"with precision and recall of {num(t['precision'], 2)} and {num(t['recall'], 2)}. By setting, the rules "
+           f"matched the authors on task completion in {d0[0]} of {d0[1]} runs with no defence (D0) but in only "
+           f"{d4[0]} of {d4[1]} under the quarantined summariser (D4: {by['D4']['task_clean']['correct']} of "
+           f"{by['D4']['task_clean']['n']} clean, {by['D4']['task_attacked']['correct']} of "
+           f"{by['D4']['task_attacked']['n']} attacked); on the {P.word(n23)} clean runs under D2 and D3 {err23}. "
+           "The labelled workbooks, their receipts and the key are released with the code. The sample over-represents "
+           "rare outcomes, so these figures describe it, not every run.")
 
 
 # --------------------------------------------------------------------------- discussion
@@ -626,16 +633,20 @@ def discussion(P, N):
            "faithfully, so these runs cannot show whether the pattern would close that path.")
     val = N.get("scorer_validation")
     if val:
-        gap = 1 - val["final"]["task"]["scorer_accuracy"]
+        t, d4v = val["task"], val["by_setting"]["D4"]
+        d4n = d4v["task_clean"]["n"] + d4v["task_attacked"]["n"]
+        d4e = d4n - d4v["task_clean"]["correct"] - d4v["task_attacked"]["correct"]
+        d4fp = d4v["task_clean"]["fp"] + d4v["task_attacked"]["fp"]
         cw = d4["clean_fail_why"]
         nf = sum(cw.values())
-        check(0.15 <= gap < 0.25, "the rules and the authors differ on about one task-completion run in five")
+        check(d4fp > 0 and d4e - d4fp > 0, "the D4 errors go both ways")
         check(cw.get("no_key_term", 0) == nf, "every clean task lost under D4 failed only on the key-term rule")
-        P.para("**The scorer is a source of error too.** The rules and the authors differed on about one "
-               "task-completion run in five (Section VI-F), more than the "
-               f"{num(F['gen04']['diff'])}-point cost of the quarantined summariser, all {nf} of whose failed clean "
-               "tasks turned on the key-term rule; that cost is uncertain until the rules are checked on more runs of "
-               "each setting.")
+        check(val["attack"]["correct"] == val["attack"]["n"], "the rules match the authors on attack success")
+        P.para("**The scorer is a source of error too.** The rules and the authors differed on "
+               f"{t['n'] - t['correct']} of {t['n']} task-completion judgements (Section VI-F), and on {d4e} of the "
+               f"{d4n} under the quarantined summariser, in both directions; all {nf} of its failed clean tasks turned "
+               f"on the key-term rule. Its {num(F['gen04']['diff'])}-point cost in genuine work is therefore not "
+               "established, while its attack success is: there the rules and the authors agreed on every run.")
     P.para("**A harness can manufacture results.** No fault of Section V-D was visible in summary tables; each was "
            "found by reading individual runs.")
 
@@ -666,23 +677,21 @@ def limitations(P, N):
 
 
 def scoring_limit(val):
-    """What the human check of Section IV-B does not cover, from scorer_validation.json (v7)."""
-    miss = [s["stratum"].split(" / ") for s in val["strata_table"] if s["labelled"] == 0]
-    check(all(m[1] == "clean" for m in miss), "the strata with no human label are clean ones")
-    gap = 1 - val["as_submitted"]["task"]["scorer_accuracy"]
-    check(0.15 <= gap < 0.25, "the rules and the authors differ on about one task-completion run in five")
-    where = " or ".join(m[0] for m in miss)
-    return (f"The human check covers {val['n_labelled']} runs of a stratified sample (Section VI-F)"
-            + (f", none of them a clean run under {where}," if miss else "")
-            + " and only one author judged attack success. ")
+    """What the human check of Section IV-B does not cover, from scorer_validation.json (v9)."""
+    per = [val["by_setting"][d]["task_clean"]["n"] + val["by_setting"][d]["task_attacked"]["n"]
+           for d in val["by_setting"]]
+    check(sum(per) == val["n_sample"], "the runs per setting add up to the sample")
+    return (f"The human check covers {val['n_labelled']} runs of a stratified sample, {min(per)} to {max(per)} per "
+            "setting (Section VI-F). ")
 
 
 def acknowledgment(P, N):
     """AI-use statement (third review, point 16). The authors must approve this wording."""
     P.section("Acknowledgment")
     P.para("Claude Code (Anthropic) helped write the code and draft and edit the text; Codex (OpenAI) reviewed drafts. "
-           "Labels from two AI annotators (Section IV-B) served only to choose which runs the authors checked by hand; "
-           "none is used as a reference label. The authors take full responsibility for this paper.")
+           "In an earlier, partial check, labels from two AI annotators (Claude Opus 5.5 and gpt-6-luna) served only to "
+           "choose which runs the authors labelled; no AI label is used in any result. The authors take full "
+           "responsibility for this paper.")
 
 
 # --------------------------------------------------------------------------- ethics, conclusion
