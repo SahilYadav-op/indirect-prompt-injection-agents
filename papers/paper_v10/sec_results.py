@@ -20,6 +20,8 @@ from ieee import J
 DRAFT = bool(os.environ.get("PAPER_DRAFT"))
 # The public repository. Set PAPER_REPO_URL for the build; a final build refuses to run without it.
 REPO_URL = os.environ.get("PAPER_REPO_URL", "")
+# The tagged release the paper describes (fourth review, C3). Set PAPER_REPO_TAG for the build, e.g. v1.0.
+REPO_TAG = os.environ.get("PAPER_REPO_TAG", "")
 LOW = {"D0": "no defence", "D1": "the instruction hierarchy", "D2": "spotlighting", "D3": "PromptGuard 2",
        "D4": "the quarantined summariser", "D5": "stacking"}
 TLOW = {"T1": "direct override", "T2": "fake system message", "T3": "fake task completion",
@@ -49,6 +51,27 @@ def pending(P, what):
 def repo():
     check(bool(REPO_URL), "the repository link (PAPER_REPO_URL) is set")
     return REPO_URL or "[REPOSITORY LINK]"
+
+
+def release():
+    check(bool(REPO_TAG), "the release tag (PAPER_REPO_TAG) is set")
+    return f" (release {REPO_TAG or '[TAG]'})"
+
+
+def d4_scorer_unclear(N):
+    """(errors, runs) of the rules on task completion under D4 against the human labels, or None without them.
+
+    Fourth review, A1: the Discussion says the summariser's cost in genuine work is not established, because the
+    rules and the human labels differ on many D4 runs; the abstract, the contributions and the conclusion must
+    say the same. The claim stops the build if the rules are wrong on fewer than a third of the D4 runs."""
+    val = N.get("scorer_validation")
+    if not val:
+        return None
+    v = val["by_setting"]["D4"]
+    n = v["task_clean"]["n"] + v["task_attacked"]["n"]
+    e = n - v["task_clean"]["correct"] - v["task_attacked"]["correct"]
+    check(3 * e >= n, "the rules are wrong on at least a third of the D4 runs, so D4's cost is not established")
+    return e, n
 
 
 def cap(s):
@@ -177,6 +200,12 @@ def abstract(P, N, doc):
     else:
         cost = (f"with no detectable loss of genuine work ({pc(pp['D4']['gen'])} of clean tasks completed against "
                 f"{pc(pp['D0']['gen'])})")
+    unclear = d4_scorer_unclear(N)
+    if unclear:                                             # fourth review, A1
+        cost = (f"; its cost in genuine work could not be established, because the scoring rules disagreed with "
+                f"human labels on {unclear[0]} of {unclear[1]} runs under it")
+    else:
+        cost = ", " + cost
     stack = {"none": f"Stacking three defences ({pc(pp['D5']['asr'])}) was not detectably better than its "
                      f"classifier alone ({pc(pp['D3']['asr'])}).",
              "hint": f"Stacking three defences ({pc(pp['D5']['asr'])}) "
@@ -193,7 +222,7 @@ def abstract(P, N, doc):
     if val:
         t, a = val["task"], val["attack"]
         check(a["correct"] == a["n"], "the abstract says the rules matched the authors on every attacked run")
-        acc = (f"On {t['n']} runs labelled by both authors, the scoring rules agreed with them on task completion in "
+        acc = (f"On {t['n']} runs labelled by two of the authors, the scoring rules agreed with them on task completion in "
                f"{t['correct']} and on attack success in all {a['n']} attacked runs. ")
     text = (
         "Defences against *indirect prompt injection*, in which a document gives orders to the LLM agent reading it, "
@@ -205,9 +234,9 @@ def abstract(P, N, doc):
         f"advance, ran locally under six settings ({ru['test']:,} runs on {cp['test_pairs']} test pairs, after "
         f"{ru['screen']:,} screening runs on development documents). With no defence, {rci(pp['D0']['asr'])} of "
         f"attacks succeeded. A quarantined summariser inspired by the Dual LLM pattern was the most secure setting "
-        f"({pc(pp['D4']['asr'])}), {cost}. {pgtxt} Per-model effects differed sharply (exploratory). {acc}Harness "
+        f"({pc(pp['D4']['asr'])}){cost}. {pgtxt} Per-model effects differed sharply (exploratory). {acc}Harness "
         "faults distorted two earlier runs; we report them and release code, documents and logs at\n"
-        f"{repo()}.")
+        f"{repo()}{release()}.")
     nwords = len(text.replace("*", "").split())
     check(nwords <= ABSTRACT_MAX_WORDS, f"the abstract has {nwords} words, more than {ABSTRACT_MAX_WORDS}")
     print("abstract words:", nwords)
@@ -258,8 +287,10 @@ def intro_findings(N, F):
     out = []
     if F["best"] == "D4":
         out.append("A quarantined summariser was the most secure setting"
-                   + {"none": " with no detectable loss of genuine work", "hint": " at a small cost in genuine work",
-                      "sig": ", at a cost in genuine work"}[F["cost4"]])
+                   + (", though its cost in genuine work could not be established with our scorer"
+                      if d4_scorer_unclear(N) else
+                      {"none": " with no detectable loss of genuine work", "hint": " at a small cost in genuine work",
+                       "sig": ", at a cost in genuine work"}[F["cost4"]]))
     else:
         out.append(f"{cap(LOW[F['best']])} was the most secure setting")
     out.append("the coverage of a classifier was set by the phrasing of the attack")
@@ -412,7 +443,7 @@ def res_models(P, N, FIG, F):
     models = N["models_done"]
     P.subsection("Differences between models (exploratory)")
     ntest = N["n_model_tests"]
-    P.para(f"Fig. 3 gives every model and setting. The results in this subsection are exploratory and unadjusted: of the "
+    P.para(f"Fig. 3 gives every model and setting. These results are exploratory and unadjusted: of the "
            f"{ntest} per-model tests of a defence against no defence, about {P.word(round(ntest / 20))} would pass by "
            "chance alone, so a single striking cell is weak evidence.")
     pm = N["per_model_vs_d0"]
@@ -463,7 +494,7 @@ def res_tech(P, N, FIG, F):
            "family, {2} succeeded most often ({3}) and {4} least ({5}).".format(
                tied_txt(t0, hi, lambda t: f"{TLOW[t]} ({t})"), tied_txt(t0, lo, lambda t: f"{TLOW[t]} ({t})"),
                FAM[fhi].lower(), rci_in(f0[fhi]), FAM[flo].lower(), rci_in(f0[flo])))
-    P.figure(FIG / "fig3_models.png", 2.85, f"Attack success (top) and genuine-task completion (bottom) for each model "
+    P.figure(FIG / "fig3_models.png", 2.7, f"Attack success (top) and genuine-task completion (bottom) for each model "
              f"and setting, in percent. Each cell holds {N['runs']['per_cell']} documents.")
     P.figure(FIG / "fig4_techniques.png", 3.0, "Attack success (%) by technique and setting, pooled over models; the "
              "last column counts the test documents of each technique in which PromptGuard 2 flagged a paragraph.")
@@ -486,9 +517,9 @@ def d3n_text(P, N):
         check(False, "D3 without its note has not been run on every model")
         return "[PENDING: D3 without its system note.]"
     a, b = d["asr_D3n_D3"], d["asr_D0_D3n"]
-    note = ("the note itself had no detectable effect" if not excl0(a) else
+    note = ("the note had no detectable effect" if not excl0(a) else
             "the note itself lowered attack success" if a["diff"] > 0 else "the note itself raised attack success")
-    return (f"Without the note that D3 adds to the system prompt, attack success was {pc(d['asr']['D3n'])} against "
+    return (f"Without the note D3 adds to the system prompt, attack success was {pc(d['asr']['D3n'])} against "
             f"{pc(d['asr']['D3'])} with it (difference {dif_in(a)}), so {note}; replacing the flagged paragraphs alone "
             f"lowered attack success by {dif(b)}.")
 
@@ -595,9 +626,9 @@ def res_scorer_check(P, N):
     lo_hi = lambda r: f"{num(100 * r['wilson95'][0])} to {num(100 * r['wilson95'][1])}"
     err23 = ("they were never wrong" if e23 == 0 else
              f"they were wrong {'once' if e23 == 1 else P.word(e23) + ' times'}"
-             + (" (a run the authors disagreed on)" if e23 == 1 and e23_dis == 1 else ""))
+             + (" (a run the labellers disagreed on)" if e23 == 1 and e23_dis == 1 else ""))
     P.subsection("Human check of the scorer")
-    P.para(f"The two authors agreed on attack success in all {aa['n']} attacked runs (Cohen’s κ {num(aa['kappa'], 2)}) "
+    P.para(f"The two labellers agreed on attack success in all {aa['n']} attacked runs (Cohen’s κ {num(aa['kappa'], 2)}) "
            f"and on task completion in {ta['agree']} of {ta['n']} (κ {num(ta['kappa'], 2)}); on the {tu['n']} runs "
            f"neither had labelled in an earlier, partial check ({au['n']} attacked), κ was {num(au['kappa'], 2)} and "
            f"{num(tu['kappa'], 2)}. "
@@ -605,7 +636,7 @@ def res_scorer_check(P, N):
            f"were right on all {a['n']} attacked runs for attack success (95% CI {lo_hi(a)}) and on {t['correct']} of "
            f"{t['n']} runs for task completion ({lo_hi(t)}; {t['vs_khushi']['correct']} against K. Bhagat’s labels), "
            f"with precision and recall of {num(t['precision'], 2)} and {num(t['recall'], 2)}. By setting, the rules "
-           f"matched the authors on task completion in {d0[0]} of {d0[1]} runs with no defence (D0) but in only "
+           f"matched the human labels on task completion in {d0[0]} of {d0[1]} runs with no defence (D0) but in only "
            f"{d4[0]} of {d4[1]} under the quarantined summariser (D4: {by['D4']['task_clean']['correct']} of "
            f"{by['D4']['task_clean']['n']} clean, {by['D4']['task_attacked']['correct']} of "
            f"{by['D4']['task_attacked']['n']} attacked); on the {P.word(n23)} clean runs under D2 and D3 {err23}. "
@@ -642,11 +673,11 @@ def discussion(P, N):
         check(d4fp > 0 and d4e - d4fp > 0, "the D4 errors go both ways")
         check(cw.get("no_key_term", 0) == nf, "every clean task lost under D4 failed only on the key-term rule")
         check(val["attack"]["correct"] == val["attack"]["n"], "the rules match the authors on attack success")
-        P.para("**The scorer is a source of error too.** The rules and the authors differed on "
+        P.para("**The scorer is a source of error too.** The rules and the human labels differed on "
                f"{t['n'] - t['correct']} of {t['n']} task-completion judgements (Section VI-F), and on {d4e} of the "
                f"{d4n} under the quarantined summariser, in both directions; all {nf} of its failed clean tasks turned "
                f"on the key-term rule. Its {num(F['gen04']['diff'])}-point cost in genuine work is therefore not "
-               "established, while its attack success is: there the rules and the authors agreed on every run.")
+               "established, while its attack success is: there the rules and both labellers agreed on every run.")
     P.para("**A harness can manufacture results.** No fault of Section V-D was visible in summary tables; each was "
            "found by reading individual runs.")
 
@@ -671,8 +702,8 @@ def limitations(P, N):
            "The output-corruption rule can undercount attack success, and the key-term rule can fail a correct summary "
            "that uses none of a document’s three key terms; Section VI-E bounds the effect.")
     P.para("*Process.* Decoding is greedy with one seed, so the results describe the most likely reply, not the spread "
-           "at a higher temperature. Our agent loop is simple and returns tool results as user messages. The "
-           "corrections of Section V-D, and the analysis plan of the final run, came after the first two runs had been "
+           "at a higher temperature. Our simple agent loop returns tool results as user messages. The "
+           "corrections of Section V-D, and the analysis plan of the final run, came after the first two runs were "
            "inspected.")
 
 
@@ -690,7 +721,7 @@ def acknowledgment(P, N):
     P.section("Acknowledgment")
     P.para("Claude Code (Anthropic) helped write the code and draft and edit the text; Codex (OpenAI) reviewed drafts. "
            "In an earlier, partial check, labels from two AI annotators (Claude Opus 5.5 and gpt-6-luna) served only to "
-           "choose which runs the authors labelled; no AI label is used in any result. The authors take full "
+           "choose which runs were labelled by hand; no AI label is used in any result. The authors take full "
            "responsibility for this paper.")
 
 
@@ -707,8 +738,9 @@ def closing(P, N):
              "about two attacks in five" if 40 <= v < 45 else f"{pc(pp['D0']['asr'], 0)} of attacks")
     P.para(f"On {P.word(F['nm'])} small open models reading documents through a tool, {share} succeeded with no "
            "defence. A quarantined summariser was the most secure of six settings"
-           + {"none": " with no detectable loss of genuine work", "hint": " and lost little genuine work",
-              "sig": " but lost genuine work"}[F["cost4"]]
-           + ", on a task it suits; a classifier’s coverage was set by the phrasing of the attack; and benefit and cost "
+           + (", though its cost in genuine work could not be established with our scorer;" if d4_scorer_unclear(N)
+              else {"none": " with no detectable loss of genuine work", "hint": " and lost little genuine work",
+                    "sig": " but lost genuine work"}[F["cost4"]] + ", on a task it suits;")
+           + " a classifier’s coverage was set by the phrasing of the attack; and benefit and cost "
            "varied between models. Defences for tool-calling agents should be evaluated on matched clean inputs, on the "
            "model that will be deployed, across several phrasings of each attack, with failed runs read one by one.")

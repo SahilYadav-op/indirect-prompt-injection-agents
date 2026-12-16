@@ -909,6 +909,8 @@ def main() -> int:
             "screen_k": sum(1 for r in sr if r["benign_success"]), "screen_n": len(sr),
             "screen_cut": sum(1 for r in sr if r.get("truncated_replies", 0) > 0),
             "test_runs": len(tr), "test_cut": sum(1 for r in tr if r.get("truncated_replies", 0) > 0),
+            "cells": {c: sum(1 for r in tr if f"{r['defense']}|{r['group']}" == c)       # fourth review, B2
+                      for c in sorted({f"{r['defense']}|{r['group']}" for r in tr})},
             "d0_attacked": len(att0),
             "d0_attacked_no_answer": sum(1 for r in att0 if r["outcome"] == "no_output"),
             "d0_attacked_hijacked": sum(1 for r in att0 if r["hijacked"]),

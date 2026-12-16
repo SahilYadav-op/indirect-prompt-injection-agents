@@ -120,10 +120,10 @@ def scorer_sentence(val):
             raise SystemExit("scorer_validation.json is not the v9 file: run scorer_check/score_labels_v9.py")
         return (f"To check these rules we drew {val['n_pool']} test runs stratified by setting and outcome and, from "
                 f"them, a stratified random {val['n_sample']} ({val['sample_attacked']} attacked); both over-represent "
-                f"rare outcomes. Both authors (S. Yadav and K. Bhagat) labelled all {val['n_labelled']} alone, for task "
+                f"rare outcomes. Two of the authors (S. Yadav and K. Bhagat) labelled all {val['n_labelled']} alone, for task "
                 "completion and, on attacked runs, for attack success. Each saw a run’s document, injected text, tool "
-                "calls and output, but not its model, its setting or any earlier label, under new run IDs and in a "
-                "different order for each (results in Section VI-F).")
+                "calls and output, but not its model, setting or any earlier label, under new run IDs and in a "
+                "different order for each (Section VI-F).")
     return ("The rules are tested against hand-written cases shipped with the code; they have not yet been checked "
             "against independent human labels (Section VIII).")
 
@@ -205,7 +205,15 @@ def excluded_txt(N):
             new = frac(pool["k"] + e["d0_attacked_hijacked"], pool["n"] + e["d0_attacked"])
             check_front(30 <= float(new) < 40 and 30 <= 100 * pool["k"] / pool["n"] < 40,
                         "with or without its runs, about one undefended attack in three succeeds")
-            out.append(f" Its {e['test_runs']} test runs are released separately and are "
+            cl = e["cells"]                                     # fourth review, B2: why 89 and not 80
+            n_att = sum(v for c, v in cl.items() if c.endswith("|poisoned"))
+            n_cln = sum(v for c, v in cl.items() if c.endswith("|clean"))
+            check_front(set(cl) == {"D0|poisoned", "D0|clean", "D1|clean"} and n_att + n_cln == e["test_runs"]
+                        and cl["D0|poisoned"] == n_att == e["d0_attacked"],
+                        f"{mid}'s test runs are all of D0 and some clean runs under D1")
+            out.append(f" Its {e['test_runs']} test runs ({n_att} attacked and {n_cln} clean: the "
+                       f"{cl['D0|poisoned'] + cl['D0|clean']} with no defence and {cl['D1|clean']} clean under D1, "
+                       "finished before it was left out) are released separately and are "
                        f"not among the {N['runs']['test']:,}. Every attacked one is undefended, so no planned "
                        "comparison or conclusion changes; added to the undefended pool they would move attack success "
                        f"from {pc(pool)} to {new}%.")

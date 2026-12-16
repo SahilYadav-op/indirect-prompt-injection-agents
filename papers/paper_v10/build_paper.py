@@ -30,7 +30,7 @@ HERE = Path(__file__).resolve().parent
 FIG = HERE / "figs"
 OUT = HERE / "build"
 OUT.mkdir(exist_ok=True)
-NAME = "Research Paper - IEEE (revised v9)"
+NAME = "Research Paper - IEEE (revised v10)"
 if os.environ.get("PAPER_DRAFT"):          # built from an incomplete grid: never to be mistaken for the paper
     NAME += " DRAFT"
 TITLE = ("What Do Prompt Injection Defences Cost? A Matched-Pair Benchmark for Small Tool-Calling "
@@ -106,10 +106,11 @@ def build(draft=False):
         P.para(f"*{line}*", 10, C, indent=False, after=12 if last else 0)
     if CONTACT:
         assert len(CONTACT["emails"]) == len(AUTHORS), "one e-mail per author, in author order"
-        p = P.para("", 10, C, indent=False, after=12)
+        p = P.para("", 10, C, indent=False, after=12 if k is None else 0)
         P.run(p, ", ".join(CONTACT["emails"]), 10)
-        if k is not None:
-            P.run(p, "  (*corresponding author)", 10)
+        if k is not None:           # fourth review, C1: the guide's format, "*Corresponding author: <e-mail>"
+            p = P.para("", 10, C, indent=False, after=12)
+            P.run(p, "*Corresponding author: " + CONTACT["emails"][k], 10)
     else:
         print("authors_private.json not found: built without e-mails")
     P.columns(2)

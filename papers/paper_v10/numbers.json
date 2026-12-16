@@ -9995,6 +9995,11 @@
    "screen_cut": 20,
    "test_runs": 89,
    "test_cut": 89,
+   "cells": {
+    "D0|clean": 40,
+    "D0|poisoned": 40,
+    "D1|clean": 9
+   },
    "d0_attacked": 40,
    "d0_attacked_no_answer": 31,
    "d0_attacked_hijacked": 6,
@@ -11561,11 +11566,11 @@
    "qwen3-8b": 1
   },
   "either_by_setting": {
-   "D0": 8,
-   "D2": 5,
+   "D3": 3,
    "D1": 5,
-   "D5": 1,
-   "D3": 3
+   "D2": 5,
+   "D0": 8,
+   "D5": 1
   },
   "noread": {
    "gemma4-12b|poisoned": 12,
