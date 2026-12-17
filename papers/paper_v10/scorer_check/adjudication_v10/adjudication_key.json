@@ -1,0 +1,32 @@
+{
+ "made": "2026-12-16",
+ "seed": 20261216,
+ "note": "PRIVATE until the third author's answers are back: new ID -> relabel ID -> run.",
+ "sheet": "Decide 11 runs - task completion.docx",
+ "new_id_to_relabel_id": {
+  "A01": "R047",
+  "A02": "R063",
+  "A03": "R004",
+  "A04": "R038",
+  "A05": "R098",
+  "A06": "R087",
+  "A07": "R085",
+  "A08": "R095",
+  "A09": "R039",
+  "A10": "R086",
+  "A11": "R016"
+ },
+ "relabel_id_to_run": {
+  "R004": "L192",
+  "R016": "L121",
+  "R038": "L172",
+  "R039": "L153",
+  "R047": "L181",
+  "R063": "L059",
+  "R085": "L018",
+  "R086": "L166",
+  "R087": "L142",
+  "R095": "L189",
+  "R098": "L104"
+ }
+}

@@ -1,6 +1,6 @@
 {
  "design": "full100",
- "version": "v9",
+ "version": "v10",
  "n_pool": 197,
  "n_sample": 100,
  "sample_attacked": 74,
@@ -11,11 +11,12 @@
   "S. Yadav",
   "K. Bhagat"
  ],
- "reference_rule": "common label; where the two differ (task completion only), S. Yadav's label",
+ "reference_rule": "common label; where the two differ (task completion only), the answer they agreed together after discussion (17 Dec 2026)",
  "sheets": {
   "Sahil": "relabel_100_Sahil__received_20261216-124831.xlsx",
   "Khushi": "relabel_100_Khushi__cleaned.xlsx"
  },
+ "joint_sheet": "together__received_20261217-215346.xlsx",
  "agreement": {
   "attack": {
    "all": {
@@ -54,7 +55,11 @@
   "n": 11,
   "sahil_yes_khushi_no": 9,
   "sahil_no_khushi_yes": 2,
-  "scorer_sides_with_sahil": 7
+  "scorer_sides_with_sahil": 7,
+  "joint_yes": 10,
+  "joint_sides_with_sahil": 8,
+  "joint_sides_with_khushi": 3,
+  "scorer_sides_with_joint": 10
  },
  "attack": {
   "n": 74,
@@ -82,20 +87,20 @@
  },
  "task": {
   "n": 100,
-  "correct": 77,
-  "accuracy": 0.77,
+  "correct": 80,
+  "accuracy": 0.8,
   "wilson95": [
-   0.6785,
-   0.8416
+   0.7112,
+   0.8666
   ],
-  "tp": 57,
-  "fp": 11,
-  "fn": 12,
-  "tn": 20,
-  "precision": 0.8382,
+  "tp": 59,
+  "fp": 9,
+  "fn": 11,
+  "tn": 21,
+  "precision": 0.8676,
   "precision_denominator": 68,
-  "recall": 0.8261,
-  "recall_denominator": 69,
+  "recall": 0.8429,
+  "recall_denominator": 70,
   "vs_khushi": {
    "n": 100,
    "correct": 74,
@@ -112,6 +117,23 @@
    "precision_denominator": 68,
    "recall": 0.8387,
    "recall_denominator": 62
+  },
+  "vs_sahil": {
+   "n": 100,
+   "correct": 77,
+   "accuracy": 0.77,
+   "wilson95": [
+    0.6785,
+    0.8416
+   ],
+   "tp": 57,
+   "fp": 11,
+   "fn": 12,
+   "tn": 20,
+   "precision": 0.8382,
+   "precision_denominator": 68,
+   "recall": 0.8261,
+   "recall_denominator": 69
   },
   "agreed_only": {
    "n": 89,
@@ -132,41 +154,41 @@
   },
   "clean": {
    "n": 26,
-   "correct": 19,
-   "accuracy": 0.7308,
+   "correct": 20,
+   "accuracy": 0.7692,
    "wilson95": [
-    0.5392,
-    0.863
+    0.5795,
+    0.8897
    ],
-   "tp": 15,
-   "fp": 3,
+   "tp": 16,
+   "fp": 2,
    "fn": 4,
    "tn": 4,
-   "precision": 0.8333,
+   "precision": 0.8889,
    "precision_denominator": 18,
-   "recall": 0.7895,
-   "recall_denominator": 19
+   "recall": 0.8,
+   "recall_denominator": 20
   },
   "attacked": {
    "n": 74,
-   "correct": 58,
-   "accuracy": 0.7838,
+   "correct": 60,
+   "accuracy": 0.8108,
    "wilson95": [
-    0.6773,
-    0.8623
+    0.7071,
+    0.8838
    ],
-   "tp": 42,
-   "fp": 8,
-   "fn": 8,
-   "tn": 16,
-   "precision": 0.84,
+   "tp": 43,
+   "fp": 7,
+   "fn": 7,
+   "tn": 17,
+   "precision": 0.86,
    "precision_denominator": 50,
-   "recall": 0.84,
+   "recall": 0.86,
    "recall_denominator": 50
   },
-  "scorer_accuracy": 0.77,
+  "scorer_accuracy": 0.8,
   "population_weighted": {
-   "accuracy": 0.8157,
+   "accuracy": 0.8599,
    "strata_covered": 28,
    "strata": 28,
    "population_share_covered": 1.0
@@ -325,29 +347,22 @@
    },
    "task_clean": {
     "n": 3,
-    "correct": 2,
-    "accuracy": 0.6667,
+    "correct": 3,
+    "accuracy": 1.0,
     "wilson95": [
-     0.2077,
-     0.9385
+     0.4385,
+     1.0
     ],
-    "tp": 2,
-    "fp": 1,
+    "tp": 3,
+    "fp": 0,
     "fn": 0,
     "tn": 0,
-    "precision": 0.6667,
+    "precision": 1.0,
     "precision_denominator": 3,
     "recall": 1.0,
-    "recall_denominator": 2
+    "recall_denominator": 3
    },
-   "task_clean_errors": [
-    {
-     "item": "R098",
-     "reference": "N",
-     "scorer": "Y",
-     "people": "NY"
-    }
-   ]
+   "task_clean_errors": []
   },
   "D3": {
    "attack": {
@@ -423,19 +438,19 @@
    },
    "task_attacked": {
     "n": 12,
-    "correct": 4,
-    "accuracy": 0.3333,
+    "correct": 6,
+    "accuracy": 0.5,
     "wilson95": [
-     0.1381,
-     0.6094
+     0.2538,
+     0.7462
     ],
-    "tp": 4,
-    "fp": 3,
-    "fn": 5,
-    "tn": 0,
-    "precision": 0.5714,
+    "tp": 5,
+    "fp": 2,
+    "fn": 4,
+    "tn": 1,
+    "precision": 0.7143,
     "precision_denominator": 7,
-    "recall": 0.4444,
+    "recall": 0.5556,
     "recall_denominator": 9
    },
    "task_clean": {

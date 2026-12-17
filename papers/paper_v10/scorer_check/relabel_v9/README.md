@@ -37,6 +37,10 @@ publish the received sheets and receipts in the repository, and update the paper
 | `received/cleaned/` | the copy of her final sheet used for scoring and `cleaning_log.json` (Q1 emptied on the 26 clean runs; one overwritten ID put back; no label changed), made by `clean_relabel.py` |
 | `received/receipts.json` | one receipt per filed file: hash, times, check result |
 
-Scoring: `../score_labels_v9.py` (results in `../scorer_validation.json` and `../disagreements_v9.csv`). Where the two
+Scoring: `../score_labels_v9.py` (results now kept in `../scorer_validation_v9.json`; `../disagreements_v9.csv`). Where the two
 differ (task completion only), S. Yadav's label is the reference (the authors' choice); the scorer is also compared
 with each labeller alone.
+
+Since 17 Dec 2026 (fourth review, point B1) the 11 task-completion disagreements are settled by the two labellers'
+joint decision after discussion (`../adjudication_v10/`), and `../score_labels_v10.py` writes the results the paper
+uses (`../scorer_validation.json`, version v10). The two sheets in `received/` are unchanged.

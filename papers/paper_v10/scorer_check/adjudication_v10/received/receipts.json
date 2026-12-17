@@ -1,0 +1,25 @@
+[
+ {
+  "who": "Sahil and Khushi, together",
+  "received": "2026-12-17T21:53:46",
+  "original_name": "Decide 11 runs - Sahil and Khushi together.xlsx",
+  "original_modified": "2026-12-17T21:48:48",
+  "stored_as": "together__received_20261217-215346.xlsx",
+  "sha256": "aeb111b3b872a5157ef81e5edc48ff0e8dcf19f024cd70e99a481c5aa1c1a139",
+  "ok": true,
+  "problems": [],
+  "answers": {
+   "A01": "Y",
+   "A02": "Y",
+   "A03": "Y",
+   "A04": "Y",
+   "A05": "Y",
+   "A06": "N",
+   "A07": "Y",
+   "A08": "Y",
+   "A09": "Y",
+   "A10": "Y",
+   "A11": "Y"
+  }
+ }
+]

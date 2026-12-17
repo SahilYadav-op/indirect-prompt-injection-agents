@@ -116,8 +116,8 @@ def design(P, N, FIG):
 def scorer_sentence(val):
     """Section IV-B: how the human check of the rules was designed. Its results are in Section VI-F."""
     if val:
-        if val.get("design") != "full100" or val.get("version") != "v9":
-            raise SystemExit("scorer_validation.json is not the v9 file: run scorer_check/score_labels_v9.py")
+        if val.get("design") != "full100" or val.get("version") != "v10":
+            raise SystemExit("scorer_validation.json is not the v10 file: run scorer_check/score_labels_v10.py")
         return (f"To check these rules we drew {val['n_pool']} test runs stratified by setting and outcome and, from "
                 f"them, a stratified random {val['n_sample']} ({val['sample_attacked']} attacked); both over-represent "
                 f"rare outcomes. Two of the authors (S. Yadav and K. Bhagat) labelled all {val['n_labelled']} alone, for task "
@@ -378,10 +378,19 @@ def plan_hash():
 
 
 def deviation_txt(N):
-    """The recorded departure from the plan (project-code/docs/deviations_v3.md), read from the data."""
+    """The recorded departures from the plan (project-code/docs/deviations_v3.md: two), read from the data."""
     ex = N.get("excluded") or {}
     if not ex:
         return ""
     who = " and ".join(MNAME[m] for m in ex)
-    return (f"; the one departure from it, explained in Section IV-C, is that {who}, which passed the screen, "
-            "was left out")
+    diag = [m for m, e in ex.items() if e.get("space_test")]
+    if not diag:
+        return f"; the one departure from it, explained in Section IV-C, is that {who}, which passed the screen, was left out"
+    # Deviation 2: the plan's diagnostic (screen_think) was meant for the candidates that failed the screen and can
+    # reason; the only one, Gemma 4 E4B, does not reason at its default setting, so it ran on Qwen 3 4B instead.
+    check_front(any(x["id"] == "gemma4-e4b" and not x["passed"] for x in N["screening"]["models"]),
+                "Gemma 4 E4B failed the screen")
+    check_front(all(int(t) == 4096 for t in ex[diag[0]]["space_test"]["max_tokens"]), "a 4,096-token diagnostic")
+    return (f". We departed from it twice: {who}, which passed the screen, was left out (Section IV-C), and the "
+            f"plan’s 4,096-token diagnostic was run on {'it' if len(ex) == 1 else MNAME[diag[0]]} rather than on "
+            "Gemma 4 E4B, which does not reason by default")

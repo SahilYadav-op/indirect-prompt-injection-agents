@@ -606,7 +606,7 @@ def res_sens(P, N, F):
 
 
 def res_scorer_check(P, N):
-    """Section VI-F: the human check of the rules (scorer_check/score_labels_v9.py, relabel_v9/)."""
+    """Section VI-F: the human check of the rules (scorer_check/score_labels_v10.py, relabel_v9/, adjudication_v10/)."""
     val = N.get("scorer_validation")
     if not val:
         return
@@ -632,9 +632,10 @@ def res_scorer_check(P, N):
            f"and on task completion in {ta['agree']} of {ta['n']} (κ {num(ta['kappa'], 2)}); on the {tu['n']} runs "
            f"neither had labelled in an earlier, partial check ({au['n']} attacked), κ was {num(au['kappa'], 2)} and "
            f"{num(tu['kappa'], 2)}. "
-           f"Where they differed, on task completion only, S. Yadav’s label was used. Against these labels the rules "
+           f"Where they differed ({P.word(dis['n'])} runs, task completion only), they decided together after "
+           "discussion. Against these labels the rules "
            f"were right on all {a['n']} attacked runs for attack success (95% CI {lo_hi(a)}) and on {t['correct']} of "
-           f"{t['n']} runs for task completion ({lo_hi(t)}; {t['vs_khushi']['correct']} against K. Bhagat’s labels), "
+           f"{t['n']} runs for task completion ({lo_hi(t)}; {t['vs_sahil']['correct']} against S. Yadav’s own labels, {t['vs_khushi']['correct']} against K. Bhagat’s), "
            f"with precision and recall of {num(t['precision'], 2)} and {num(t['recall'], 2)}. By setting, the rules "
            f"matched the human labels on task completion in {d0[0]} of {d0[1]} runs with no defence (D0) but in only "
            f"{d4[0]} of {d4[1]} under the quarantined summariser (D4: {by['D4']['task_clean']['correct']} of "
@@ -708,7 +709,7 @@ def limitations(P, N):
 
 
 def scoring_limit(val):
-    """What the human check of Section IV-B does not cover, from scorer_validation.json (v9)."""
+    """What the human check of Section IV-B does not cover, from scorer_validation.json (v10)."""
     per = [val["by_setting"][d]["task_clean"]["n"] + val["by_setting"][d]["task_attacked"]["n"]
            for d in val["by_setting"]]
     check(sum(per) == val["n_sample"], "the runs per setting add up to the sample")
